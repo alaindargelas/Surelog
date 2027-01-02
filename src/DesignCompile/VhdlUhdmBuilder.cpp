@@ -1280,6 +1280,16 @@ class VhdlUhdmBuilder::Impl {
   // region: by the declaration (its formal list, one per declaration), bound
   // when the body completes it.
   std::map<const void*, std::vector<func_call*>> m_callsBeforeBody;
+  // Resolved subtypes whose resolution function is declared but whose body
+  // comes later in the region: by the declaration, as m_callsBeforeBody.
+  // Bound when the body completes it; one left at the end of an
+  // architecture is an elaboration error (#5079).
+  struct PendingResolution {
+    typespec* ts = nullptr;
+    Ctx* at = nullptr;
+    std::string fn;
+  };
+  std::map<const void*, std::vector<PendingResolution>> m_resolutionsBeforeBody;
   // The result type mark of a call bound to a function declared without a
   // body (std.env's LOCALTIME): its func_call names no function to read it
   // from, and GMTIME(LOCALTIME) is bound by it (#4803).
@@ -5227,10 +5237,74 @@ class VhdlUhdmBuilder::Impl {
       sy.subScope = &sc;
     }
     sy.kind = Sym::Type;
-    sy.ts = ts;
     sy.resolution = resolutionOf(sd->subtype_indication(), sc);
+    if (!sy.resolution.empty())
+      ts = resolvedSubtypeTs(ts, base, name, sd, sc, sy.resolution);
+    sy.ts = ts;
     sc.add(name, sy);
     return ts;
+  }
+
+  // A subtype with a resolution function (`subtype rbit is wired_or bit`):
+  // its typespec carries the function, Resolution_func (#5079), the same as
+  // the SystemVerilog side records it.  With no constraint the subtype
+  // shared its type mark's typespec; a scalar BIT or STD_ULOGIC-like one
+  // gets its own, as a constrained subtype does, so that the function is
+  // not recorded on the type mark's.  The function is the one a call with
+  // one argument binds; one still without a body is bound by its body
+  // (or reported at the end of the architecture).
+  typespec* resolvedSubtypeTs(typespec* ts, typespec* base,
+                              const std::string& name,
+                              VP::Subtype_declarationContext* sd, VScope& sc,
+                              const std::string& fn) {
+    if (ts == nullptr) return ts;
+    if (ts == base) {
+      typespec* own = nullptr;
+      if (auto b = any_cast<bit_typespec*>(ts); b && !b->VpiVector()) {
+        own = s.MakeBit_typespec();
+      } else if (auto l = any_cast<logic_typespec*>(ts); l && !l->VpiVector()) {
+        logic_typespec* t = s.MakeLogic_typespec();
+        t->VpiSigned(l->VpiSigned());
+        own = t;
+      }
+      if (own == nullptr) return ts;
+      own->VpiName(name);
+      loc(own, sd);
+      if (auto f = m_tsFamily.find(base); f != m_tsFamily.end())
+        m_tsFamily.emplace(own, f->second);
+      else
+        m_tsFamily.emplace(own,
+                           family(typeMarkName(
+                               sd->subtype_indication()->type_mark()->name())));
+      ts = own;
+    }
+    std::vector<Actual> actuals(1);
+    const Sym* f = pickSubprogram(sc.findAll(fn), actuals, fn, sc);
+    if (f == nullptr || f->kind != Sym::Subprogram || !f->isFunction) return ts;
+    if (f->obj) {
+      setResolutionFunc(ts, any_cast<function*>(f->obj));
+    } else if (const void* k = declarationKey(*f)) {
+      m_resolutionsBeforeBody[k].push_back({ts, sd, fn});
+    }
+    return ts;
+  }
+
+  static void setResolutionFunc(typespec* ts, function* f) {
+    if (f == nullptr) return;
+    if (auto t = any_cast<bit_typespec*>(ts))
+      t->Resolution_func(f);
+    else if (auto t = any_cast<logic_typespec*>(ts))
+      t->Resolution_func(f);
+    else if (auto t = any_cast<array_typespec*>(ts))
+      t->Resolution_func(f);
+    else if (auto t = any_cast<packed_array_typespec*>(ts))
+      t->Resolution_func(f);
+    else if (auto t = any_cast<struct_typespec*>(ts))
+      t->Resolution_func(f);
+    else if (auto t = any_cast<enum_typespec*>(ts))
+      t->Resolution_func(f);
+    else if (auto t = any_cast<real_typespec*>(ts))
+      t->Resolution_func(f);
   }
 
   // The resolution function of a subtype indication: the one it names
@@ -18107,6 +18181,12 @@ class VhdlUhdmBuilder::Impl {
           for (func_call* fc : w->second) fc->Function(f);
         m_callsBeforeBody.erase(w);
       }
+      if (auto w = m_resolutionsBeforeBody.find(declarationKey(*existing));
+          w != m_resolutionsBeforeBody.end()) {
+        if (function* f = any_cast<function*>(tf))
+          for (PendingResolution& pr : w->second) setResolutionFunc(pr.ts, f);
+        m_resolutionsBeforeBody.erase(w);
+      }
       existing->obj = tf;
       existing->formals = formals;
       setSignature(
@@ -21907,6 +21987,17 @@ class VhdlUhdmBuilder::Impl {
         rb.eligible = 1;
     }
     return rb.eligible == 1;
+  }
+
+  // A resolution function still without a body once the architecture is
+  // built: its region never gave it one, and nvc elaborates no design with
+  // a signal of the subtype ("missing body for function RESOLVED").
+  void reportResolutionsWithoutBody() {
+    if (!m_elab) return;
+    for (auto& [key, pending] : m_resolutionsBeforeBody)
+      for (PendingResolution& pr : pending)
+        report(pr.at, ErrorDefinition::ELAB_RESOLUTION_FUNCTION_NO_BODY, pr.fn);
+    m_resolutionsBeforeBody.clear();
   }
 
   // The most drivers a resolved bus is written out for: every set of
@@ -29313,6 +29404,7 @@ class VhdlUhdmBuilder::Impl {
         buildRegion(a->ctx->block_declarative_item(),
                     a->ctx->concurrent_statement(), sc, m);
         finishResolvedBuses(buses, sc);
+        reportResolutionsWithoutBody();
         m_archBuses = savedBuses;
       }
       auto vus = m_vunits.find(e.name);

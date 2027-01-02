@@ -502,9 +502,10 @@ Processing: -cd elab -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm toplev
 [WARNING] : 0
 [   NOTE] : 0
 Processing: -cd eopt -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm arrayref1.cob.vhd -l arrayref1.cob.vhd.log
+[ERR:EL0593] ${SURELOG_DIR}/third_party/tests/NvcUnitCob/eopt/arrayref1.cob.vhd:12:4: Resolution function has no body: resolved.
 [  FATAL] : 0
 [ SYNTAX] : 0
-[  ERROR] : 0
+[  ERROR] : 1
 [WARNING] : 0
 [   NOTE] : 0
 Processing: -cd eopt -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm arrayref2.cob.vhd -l arrayref2.cob.vhd.log
@@ -1855,9 +1856,11 @@ Processing: -cd sem -parse -synth -nocache -nobuiltin -nonote -noinfo -elabuhdm 
 [ERR:UH0701] ${SURELOG_DIR}/third_party/tests/NvcUnitCob/sem/signal.cob.vhd:85:8: Unsupported statement "disconnect'x':characterafter1ns;".
 [ERR:UH0701] ${SURELOG_DIR}/third_party/tests/NvcUnitCob/sem/signal.cob.vhd:86:8: Unsupported statement "disconnectv:bit_vectorafter1ns;".
 [ERR:UH0701] ${SURELOG_DIR}/third_party/tests/NvcUnitCob/sem/signal.cob.vhd:118:8: Unsupported statement "withtselects<=guarded'1'when'0','0'whenothers;".
+[ERR:EL0593] ${SURELOG_DIR}/third_party/tests/NvcUnitCob/sem/signal.cob.vhd:82:8: Resolution function has no body: resolved.
+[ERR:EL0593] ${SURELOG_DIR}/third_party/tests/NvcUnitCob/sem/signal.cob.vhd:112:8: Resolution function has no body: resolved.
 [  FATAL] : 0
 [ SYNTAX] : 0
-[  ERROR] : 4
+[  ERROR] : 6
 [WARNING] : 0
 [   NOTE] : 0
 Processing: -cd sem -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm tc251.cob.vhd -l tc251.cob.vhd.log
@@ -2154,6 +2157,6 @@ Processing: -cd simp -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm ../../
 Processed 336 tests.
 [  FATAL] : 0
 [ SYNTAX] : 36
-[  ERROR] : 57
+[  ERROR] : 60
 [WARNING] : 40
 [   NOTE] : 0

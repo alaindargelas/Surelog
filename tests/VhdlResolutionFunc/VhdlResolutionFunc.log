@@ -1,0 +1,1369 @@
+[INF:CM0023] Creating log file "${SURELOG_DIR}/build/regression/VhdlResolutionFunc/slpp_all/surelog.log".
+[INF:CP0300] Compilation...
+[INF:EL0526] Design Elaboration...
+[NTE:EL0503] Top level module "work@rs".
+[NTE:EL0508] Nb Top level modules: 1.
+[NTE:EL0509] Max instance depth: 0.
+[NTE:EL0510] Nb instances: 0.
+[NTE:EL0511] Nb leaf instances: 0.
+[INF:UH0706] Creating UHDM Model...
+=== UHDM Object Stats Begin (Non-Elaborated Model) ===
+array_net                                              2
+array_typespec                                         4
+attribute_name                                         4
+begin                                                  4
+bit_select                                             4
+bit_typespec                                           8
+bit_var                                                4
+constant                                               8
+cont_assign                                           14
+design                                                 1
+function                                               4
+int_typespec                                           1
+io_decl                                                4
+logic_net                                             16
+module_inst                                            2
+operation                                              6
+port                                                   8
+range                                                  4
+ref_obj                                               42
+ref_typespec                                          42
+return_stmt                                            4
+=== UHDM Object Stats End ===
+[INF:UH0707] Elaborating UHDM...
+=== UHDM Object Stats Begin (Elaborated Model) ===
+array_net                                              2
+array_typespec                                         4
+attribute_name                                         4
+begin                                                  4
+bit_select                                             4
+bit_typespec                                           8
+bit_var                                                4
+constant                                               8
+cont_assign                                           14
+design                                                 1
+function                                               4
+int_typespec                                           1
+io_decl                                                4
+logic_net                                             16
+module_inst                                            2
+operation                                              6
+port                                                   8
+range                                                  4
+ref_obj                                               42
+ref_typespec                                          42
+return_stmt                                            4
+=== UHDM Object Stats End ===
+[INF:UH0708] Writing UHDM DB: ${SURELOG_DIR}/build/regression/VhdlResolutionFunc/slpp_all/surelog.uhdm ...
+[INF:UH0709] Writing UHDM Html Coverage: ${SURELOG_DIR}/build/regression/VhdlResolutionFunc/slpp_all/checker/surelog.chk.html ...
+[INF:UH0710] Loading UHDM DB: ${SURELOG_DIR}/build/regression/VhdlResolutionFunc/slpp_all/surelog.uhdm ...
+[INF:UH0711] Decompiling UHDM...
+====== UHDM =======
+design: (rs)
+|vpiElaborated:1
+|vpiName:rs
+|uhdmallModules:
+\_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+  |vpiParent:
+  \_design: (rs)
+  |vpiName:work@rs
+  |vpiTypedef:
+  \_bit_typespec: (bit_vector), line:5:45, endln:5:67
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:bit_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:5:56, endln:5:66
+      |vpiParent:
+      \_bit_typespec: (bit_vector), line:5:45, endln:5:67
+      |vpiSize:2
+      |vpiLeftRange:
+      \_constant: , line:5:56, endln:5:57
+        |vpiParent:
+        \_range: , line:5:56, endln:5:66
+        |vpiDecompile:1
+        |vpiSize:64
+        |UINT:1
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:5:65, endln:5:66
+        |vpiParent:
+        \_range: , line:5:56, endln:5:66
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
+  |vpiTypedef:
+  \_bit_typespec: (rbit), line:13:3, endln:13:31
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:rbit
+    |vpiFunction:
+    \_function: (work@rs.inv_res), line:8:3, endln:11:16
+      |vpiParent:
+      \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+      |vpiName:inv_res
+      |vpiFullName:work@rs.inv_res
+      |vpiReturn:
+      \_bit_var: (work@rs.inv_res.inv_res), line:8:3, endln:8:47
+        |vpiParent:
+        \_function: (work@rs.inv_res), line:8:3, endln:11:16
+        |vpiTypespec:
+        \_ref_typespec: (work@rs.inv_res.inv_res.bit)
+          |vpiParent:
+          \_bit_var: (work@rs.inv_res.inv_res), line:8:3, endln:8:47
+          |vpiName:bit
+          |vpiFullName:work@rs.inv_res.inv_res.bit
+          |vpiActual:
+          \_bit_typespec: (bit)
+        |vpiName:inv_res
+        |vpiFullName:work@rs.inv_res.inv_res
+      |vpiIODecl:
+      \_io_decl: (v), line:8:21, endln:8:22
+        |vpiParent:
+        \_function: (work@rs.inv_res), line:8:3, endln:11:16
+        |vpiDirection:1
+        |vpiName:v
+        |vpiTypedef:
+        \_ref_typespec: (work@rs.inv_res.v.bit_vector)
+          |vpiParent:
+          \_io_decl: (v), line:8:21, endln:8:22
+          |vpiName:bit_vector
+          |vpiFullName:work@rs.inv_res.v.bit_vector
+          |vpiActual:
+          \_bit_typespec: (bit_vector)
+        |vpiObjectClass:1
+      |vpiStmt:
+      \_begin: (work@rs.inv_res), line:8:3, endln:11:16
+        |vpiParent:
+        \_function: (work@rs.inv_res), line:8:3, endln:11:16
+        |vpiFullName:work@rs.inv_res
+        |vpiStmt:
+        \_return_stmt: , line:10:5, endln:10:25
+          |vpiParent:
+          \_begin: (work@rs.inv_res), line:8:3, endln:11:16
+          |vpiCondition:
+          \_operation: , line:10:12, endln:10:24
+            |vpiParent:
+            \_return_stmt: , line:10:5, endln:10:25
+            |vpiOpType:4
+            |vpiOperand:
+            \_bit_select: (work@rs.inv_res.v), line:10:16, endln:10:24
+              |vpiParent:
+              \_operation: , line:10:12, endln:10:24
+              |vpiName:v
+              |vpiFullName:work@rs.inv_res.v
+              |vpiActual:
+              \_io_decl: (v), line:8:21, endln:8:22
+              |vpiIndex:
+              \_attribute_name: (low), line:10:18, endln:10:23
+                |vpiParent:
+                \_bit_select: (work@rs.inv_res.v), line:10:16, endln:10:24
+                |vpiName:low
+                |vpiPrefix:
+                \_ref_obj: (work@rs.inv_res.v), line:10:18, endln:10:19
+                  |vpiParent:
+                  \_attribute_name: (low), line:10:18, endln:10:23
+                  |vpiName:v
+                  |vpiFullName:work@rs.inv_res.v
+                  |vpiActual:
+                  \_io_decl: (v), line:8:21, endln:8:22
+      |vhpiIsPureP:1
+  |vpiTypedef:
+  \_bit_typespec: (lbit), line:14:3, endln:14:32
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:lbit
+    |vpiFunction:
+    \_function: (work@rs.late_res), line:16:3, endln:19:16
+      |vpiParent:
+      \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+      |vpiName:late_res
+      |vpiFullName:work@rs.late_res
+      |vpiReturn:
+      \_bit_var: (work@rs.late_res.late_res), line:16:3, endln:16:48
+        |vpiParent:
+        \_function: (work@rs.late_res), line:16:3, endln:19:16
+        |vpiTypespec:
+        \_ref_typespec: (work@rs.late_res.late_res.bit)
+          |vpiParent:
+          \_bit_var: (work@rs.late_res.late_res), line:16:3, endln:16:48
+          |vpiName:bit
+          |vpiFullName:work@rs.late_res.late_res.bit
+          |vpiActual:
+          \_bit_typespec: (bit)
+        |vpiName:late_res
+        |vpiFullName:work@rs.late_res.late_res
+      |vpiIODecl:
+      \_io_decl: (v), line:16:22, endln:16:23
+        |vpiParent:
+        \_function: (work@rs.late_res), line:16:3, endln:19:16
+        |vpiDirection:1
+        |vpiName:v
+        |vpiTypedef:
+        \_ref_typespec: (work@rs.late_res.v.bit_vector)
+          |vpiParent:
+          \_io_decl: (v), line:16:22, endln:16:23
+          |vpiName:bit_vector
+          |vpiFullName:work@rs.late_res.v.bit_vector
+          |vpiActual:
+          \_bit_typespec: (bit_vector)
+        |vpiObjectClass:1
+      |vpiStmt:
+      \_begin: (work@rs.late_res), line:16:3, endln:19:16
+        |vpiParent:
+        \_function: (work@rs.late_res), line:16:3, endln:19:16
+        |vpiFullName:work@rs.late_res
+        |vpiStmt:
+        \_return_stmt: , line:18:5, endln:18:21
+          |vpiParent:
+          \_begin: (work@rs.late_res), line:16:3, endln:19:16
+          |vpiCondition:
+          \_bit_select: (work@rs.late_res.v), line:18:12, endln:18:20
+            |vpiParent:
+            \_return_stmt: , line:18:5, endln:18:21
+            |vpiName:v
+            |vpiFullName:work@rs.late_res.v
+            |vpiActual:
+            \_io_decl: (v), line:16:22, endln:16:23
+            |vpiIndex:
+            \_attribute_name: (low), line:18:14, endln:18:19
+              |vpiParent:
+              \_bit_select: (work@rs.late_res.v), line:18:12, endln:18:20
+              |vpiName:low
+              |vpiPrefix:
+              \_ref_obj: (work@rs.late_res.v), line:18:14, endln:18:15
+                |vpiParent:
+                \_attribute_name: (low), line:18:14, endln:18:19
+                |vpiName:v
+                |vpiFullName:work@rs.late_res.v
+                |vpiActual:
+                \_io_decl: (v), line:16:22, endln:16:23
+      |vhpiIsPureP:1
+  |vpiTypedef:
+  \_array_typespec: (rbit_vector), line:15:3, endln:15:56
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:rbit_vector
+    |vpiArrayType:1
+    |vpiElemTypespec:
+    \_ref_typespec: (work@rs.rbit_vector.rbit)
+      |vpiParent:
+      \_array_typespec: (rbit_vector), line:15:3, endln:15:56
+      |vpiName:rbit
+      |vpiFullName:work@rs.rbit_vector.rbit
+      |vpiActual:
+      \_bit_typespec: (rbit), line:13:3, endln:13:31
+    |vhpiIsUnconstrainedP:1
+    |vpiIndexTypespecs:
+    \_ref_typespec: (work@rs.rbit_vector.natural)
+      |vpiParent:
+      \_array_typespec: (rbit_vector), line:15:3, endln:15:56
+      |vpiName:natural
+      |vpiFullName:work@rs.rbit_vector.natural
+      |vpiActual:
+      \_int_typespec: (natural)
+  |vpiTypedef:
+  \_array_typespec: (rbit_vector), line:22:14, endln:22:37
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:rbit_vector
+    |vpiArrayType:1
+    |vpiRange:
+    \_range: , line:22:26, endln:22:36
+      |vpiParent:
+      \_array_typespec: (rbit_vector), line:22:14, endln:22:37
+      |vpiSize:2
+      |vpiLeftRange:
+      \_constant: , line:22:26, endln:22:27
+        |vpiParent:
+        \_range: , line:22:26, endln:22:36
+        |vpiDecompile:1
+        |vpiSize:64
+        |UINT:1
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:22:35, endln:22:36
+        |vpiParent:
+        \_range: , line:22:26, endln:22:36
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
+    |vpiElemTypespec:
+    \_ref_typespec: (work@rs.rbit_vector.rbit)
+      |vpiParent:
+      \_array_typespec: (rbit_vector), line:22:14, endln:22:37
+      |vpiName:rbit
+      |vpiFullName:work@rs.rbit_vector.rbit
+      |vpiActual:
+      \_bit_typespec: (rbit), line:13:3, endln:13:31
+  |vpiDefName:work@rs
+  |vpiLibrary:work
+  |vpiTaskFunc:
+  \_function: (work@rs.inv_res), line:8:3, endln:11:16
+  |vpiTaskFunc:
+  \_function: (work@rs.late_res), line:16:3, endln:19:16
+  |vpiNet:
+  \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.a.bit)
+      |vpiParent:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+      |vpiName:bit
+      |vpiFullName:work@rs.a.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vpiName:a
+    |vpiFullName:work@rs.a
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.y), line:5:21, endln:5:22
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.y.bit)
+      |vpiParent:
+      \_logic_net: (work@rs.y), line:5:21, endln:5:22
+      |vpiName:bit
+      |vpiFullName:work@rs.y.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vpiName:y
+    |vpiFullName:work@rs.y
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.z), line:5:24, endln:5:25
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.z.bit)
+      |vpiParent:
+      \_logic_net: (work@rs.z), line:5:24, endln:5:25
+      |vpiName:bit
+      |vpiFullName:work@rs.z.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vpiName:z
+    |vpiFullName:work@rs.z
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.v), line:5:37, endln:5:38
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.v.bit_vector)
+      |vpiParent:
+      \_logic_net: (work@rs.v), line:5:37, endln:5:38
+      |vpiName:bit_vector
+      |vpiFullName:work@rs.v.bit_vector
+      |vpiActual:
+      \_bit_typespec: (bit_vector), line:5:45, endln:5:67
+    |vpiName:v
+    |vpiFullName:work@rs.v
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.s), line:20:10, endln:20:11
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.s.rbit)
+      |vpiParent:
+      \_logic_net: (work@rs.s), line:20:10, endln:20:11
+      |vpiName:rbit
+      |vpiFullName:work@rs.s.rbit
+      |vpiActual:
+      \_bit_typespec: (rbit), line:13:3, endln:13:31
+    |vpiName:s
+    |vpiFullName:work@rs.s
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.l), line:21:10, endln:21:11
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.l.lbit)
+      |vpiParent:
+      \_logic_net: (work@rs.l), line:21:10, endln:21:11
+      |vpiName:lbit
+      |vpiFullName:work@rs.l.lbit
+      |vpiActual:
+      \_bit_typespec: (lbit), line:14:3, endln:14:32
+    |vpiName:l
+    |vpiFullName:work@rs.l
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.p), line:23:10, endln:23:11
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.p.bit)
+      |vpiParent:
+      \_logic_net: (work@rs.p), line:23:10, endln:23:11
+      |vpiName:bit
+      |vpiFullName:work@rs.p.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vpiName:p
+    |vpiFullName:work@rs.p
+    |vpiNetType:36
+  |vpiArrayNet:
+  \_array_net: (work@rs.w), line:22:10, endln:22:11
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.w.rbit_vector)
+      |vpiParent:
+      \_array_net: (work@rs.w), line:22:10, endln:22:11
+      |vpiName:rbit_vector
+      |vpiFullName:work@rs.w.rbit_vector
+      |vpiActual:
+      \_array_typespec: (rbit_vector), line:22:14, endln:22:37
+    |vpiName:w
+    |vpiFullName:work@rs.w
+    |vpiRange:
+    \_range: , line:22:26, endln:22:36
+    |vpiNet:
+    \_logic_net: (work@rs.w), line:22:10, endln:22:11
+      |vpiParent:
+      \_array_net: (work@rs.w), line:22:10, endln:22:11
+      |vpiTypespec:
+      \_ref_typespec: (work@rs.w.w.rbit)
+        |vpiParent:
+        \_logic_net: (work@rs.w), line:22:10, endln:22:11
+        |vpiName:rbit
+        |vpiFullName:work@rs.w.w.rbit
+        |vpiActual:
+        \_bit_typespec: (rbit), line:13:3, endln:13:31
+      |vpiName:w
+      |vpiFullName:work@rs.w
+  |vpiLanguage:1
+  |vhpiLibLogicalNameP:work
+  |vpiPort:
+  \_port: (a), line:5:9, endln:5:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:a
+    |vpiDirection:1
+    |vpiLowConn:
+    \_ref_obj: (work@rs.a), line:5:9, endln:5:10
+      |vpiParent:
+      \_port: (a), line:5:9, endln:5:10
+      |vpiName:a
+      |vpiFullName:work@rs.a
+      |vpiActual:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiTypedef:
+    \_ref_typespec: (work@rs.a.bit)
+      |vpiParent:
+      \_port: (a), line:5:9, endln:5:10
+      |vpiName:bit
+      |vpiFullName:work@rs.a.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vhpiModeP:1001
+  |vpiPort:
+  \_port: (y), line:5:21, endln:5:22
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:y
+    |vpiDirection:2
+    |vpiLowConn:
+    \_ref_obj: (work@rs.y), line:5:21, endln:5:22
+      |vpiParent:
+      \_port: (y), line:5:21, endln:5:22
+      |vpiName:y
+      |vpiFullName:work@rs.y
+      |vpiActual:
+      \_logic_net: (work@rs.y), line:5:21, endln:5:22
+    |vpiTypedef:
+    \_ref_typespec: (work@rs.y.bit)
+      |vpiParent:
+      \_port: (y), line:5:21, endln:5:22
+      |vpiName:bit
+      |vpiFullName:work@rs.y.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vhpiModeP:1002
+  |vpiPort:
+  \_port: (z), line:5:24, endln:5:25
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:z
+    |vpiDirection:2
+    |vpiLowConn:
+    \_ref_obj: (work@rs.z), line:5:24, endln:5:25
+      |vpiParent:
+      \_port: (z), line:5:24, endln:5:25
+      |vpiName:z
+      |vpiFullName:work@rs.z
+      |vpiActual:
+      \_logic_net: (work@rs.z), line:5:24, endln:5:25
+    |vpiTypedef:
+    \_ref_typespec: (work@rs.z.bit)
+      |vpiParent:
+      \_port: (z), line:5:24, endln:5:25
+      |vpiName:bit
+      |vpiFullName:work@rs.z.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vhpiModeP:1002
+  |vpiPort:
+  \_port: (v), line:5:37, endln:5:38
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:v
+    |vpiDirection:2
+    |vpiLowConn:
+    \_ref_obj: (work@rs.v), line:5:37, endln:5:38
+      |vpiParent:
+      \_port: (v), line:5:37, endln:5:38
+      |vpiName:v
+      |vpiFullName:work@rs.v
+      |vpiActual:
+      \_logic_net: (work@rs.v), line:5:37, endln:5:38
+    |vpiTypedef:
+    \_ref_typespec: (work@rs.v.bit_vector)
+      |vpiParent:
+      \_port: (v), line:5:37, endln:5:38
+      |vpiName:bit_vector
+      |vpiFullName:work@rs.v.bit_vector
+      |vpiActual:
+      \_bit_typespec: (bit_vector), line:5:45, endln:5:67
+    |vhpiModeP:1002
+  |vpiContAssign:
+  \_cont_assign: , line:25:3, endln:25:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.a), line:25:8, endln:25:9
+      |vpiParent:
+      \_cont_assign: , line:25:3, endln:25:10
+      |vpiName:a
+      |vpiFullName:work@rs.a
+      |vpiActual:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiLhs:
+    \_ref_obj: (work@rs.s), line:25:3, endln:25:4
+      |vpiParent:
+      \_cont_assign: , line:25:3, endln:25:10
+      |vpiName:s
+      |vpiFullName:work@rs.s
+      |vpiActual:
+      \_logic_net: (work@rs.s), line:20:10, endln:20:11
+  |vpiContAssign:
+  \_cont_assign: , line:26:3, endln:26:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.a), line:26:8, endln:26:9
+      |vpiParent:
+      \_cont_assign: , line:26:3, endln:26:10
+      |vpiName:a
+      |vpiFullName:work@rs.a
+      |vpiActual:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiLhs:
+    \_ref_obj: (work@rs.l), line:26:3, endln:26:4
+      |vpiParent:
+      \_cont_assign: , line:26:3, endln:26:10
+      |vpiName:l
+      |vpiFullName:work@rs.l
+      |vpiActual:
+      \_logic_net: (work@rs.l), line:21:10, endln:21:11
+  |vpiContAssign:
+  \_cont_assign: , line:27:3, endln:27:15
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_operation: , line:27:8, endln:27:14
+      |vpiParent:
+      \_cont_assign: , line:27:3, endln:27:15
+      |vpiOpType:75
+      |vpiFlattened:1
+      |vpiOperand:
+      \_ref_obj: (work@rs.a), line:27:9, endln:27:10
+        |vpiParent:
+        \_operation: , line:27:8, endln:27:14
+        |vpiName:a
+        |vpiFullName:work@rs.a
+        |vpiActual:
+        \_logic_net: (work@rs.a), line:5:9, endln:5:10
+      |vpiOperand:
+      \_ref_obj: (work@rs.a), line:27:12, endln:27:13
+        |vpiParent:
+        \_operation: , line:27:8, endln:27:14
+        |vpiName:a
+        |vpiFullName:work@rs.a
+        |vpiActual:
+        \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiLhs:
+    \_ref_obj: (work@rs.w), line:27:3, endln:27:4
+      |vpiParent:
+      \_cont_assign: , line:27:3, endln:27:15
+      |vpiName:w
+      |vpiFullName:work@rs.w
+      |vpiActual:
+      \_array_net: (work@rs.w), line:22:10, endln:22:11
+  |vpiContAssign:
+  \_cont_assign: , line:28:3, endln:28:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.a), line:28:8, endln:28:9
+      |vpiParent:
+      \_cont_assign: , line:28:3, endln:28:10
+      |vpiName:a
+      |vpiFullName:work@rs.a
+      |vpiActual:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiLhs:
+    \_ref_obj: (work@rs.p), line:28:3, endln:28:4
+      |vpiParent:
+      \_cont_assign: , line:28:3, endln:28:10
+      |vpiName:p
+      |vpiFullName:work@rs.p
+      |vpiActual:
+      \_logic_net: (work@rs.p), line:23:10, endln:23:11
+  |vpiContAssign:
+  \_cont_assign: , line:29:3, endln:29:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.s), line:29:8, endln:29:9
+      |vpiParent:
+      \_cont_assign: , line:29:3, endln:29:10
+      |vpiName:s
+      |vpiFullName:work@rs.s
+      |vpiActual:
+      \_logic_net: (work@rs.s), line:20:10, endln:20:11
+    |vpiLhs:
+    \_ref_obj: (work@rs.y), line:29:3, endln:29:4
+      |vpiParent:
+      \_cont_assign: , line:29:3, endln:29:10
+      |vpiName:y
+      |vpiFullName:work@rs.y
+      |vpiActual:
+      \_logic_net: (work@rs.y), line:5:21, endln:5:22
+  |vpiContAssign:
+  \_cont_assign: , line:30:3, endln:30:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.l), line:30:8, endln:30:9
+      |vpiParent:
+      \_cont_assign: , line:30:3, endln:30:10
+      |vpiName:l
+      |vpiFullName:work@rs.l
+      |vpiActual:
+      \_logic_net: (work@rs.l), line:21:10, endln:21:11
+    |vpiLhs:
+    \_ref_obj: (work@rs.z), line:30:3, endln:30:4
+      |vpiParent:
+      \_cont_assign: , line:30:3, endln:30:10
+      |vpiName:z
+      |vpiFullName:work@rs.z
+      |vpiActual:
+      \_logic_net: (work@rs.z), line:5:24, endln:5:25
+  |vpiContAssign:
+  \_cont_assign: , line:31:3, endln:31:22
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_operation: , line:31:8, endln:31:21
+      |vpiParent:
+      \_cont_assign: , line:31:3, endln:31:22
+      |vpiTypespec:
+      \_ref_typespec: (work@rs.bit_vector)
+        |vpiParent:
+        \_operation: , line:31:8, endln:31:21
+        |vpiName:bit_vector
+        |vpiFullName:work@rs.bit_vector
+        |vpiActual:
+        \_bit_typespec: (bit_vector)
+      |vpiOpType:67
+      |vpiOperand:
+      \_ref_obj: (work@rs.w), line:31:19, endln:31:20
+        |vpiParent:
+        \_operation: , line:31:8, endln:31:21
+        |vpiName:w
+        |vpiFullName:work@rs.w
+        |vpiActual:
+        \_array_net: (work@rs.w), line:22:10, endln:22:11
+    |vpiLhs:
+    \_ref_obj: (work@rs.v), line:31:3, endln:31:4
+      |vpiParent:
+      \_cont_assign: , line:31:3, endln:31:22
+      |vpiName:v
+      |vpiFullName:work@rs.v
+      |vpiActual:
+      \_logic_net: (work@rs.v), line:5:37, endln:5:38
+  |vpiArchitectureName:t
+|vpiTypedef:
+\_bit_typespec: (bit)
+  |vpiParent:
+  \_design: (rs)
+  |vpiName:bit
+|vpiTypedef:
+\_bit_typespec: (bit_vector)
+  |vpiParent:
+  \_design: (rs)
+  |vpiName:bit_vector
+  |vpiVector:1
+|vpiTypedef:
+\_int_typespec: (natural)
+  |vpiParent:
+  \_design: (rs)
+  |vpiName:natural
+  |vpiSigned:1
+|uhdmtopModules:
+\_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+  |vpiParent:
+  \_design: (rs)
+  |vpiName:work@rs
+  |vpiTypedef:
+  \_bit_typespec: (bit_vector), line:5:45, endln:5:67
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:bit_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:5:56, endln:5:66
+      |vpiParent:
+      \_bit_typespec: (bit_vector), line:5:45, endln:5:67
+      |vpiSize:2
+      |vpiLeftRange:
+      \_constant: , line:5:56, endln:5:57
+        |vpiParent:
+        \_range: , line:5:56, endln:5:66
+        |vpiDecompile:1
+        |vpiSize:64
+        |UINT:1
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:5:65, endln:5:66
+        |vpiParent:
+        \_range: , line:5:56, endln:5:66
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
+  |vpiTypedef:
+  \_bit_typespec: (rbit), line:13:3, endln:13:31
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:rbit
+    |vpiFunction:
+    \_function: (work@rs.inv_res), line:8:3, endln:11:16
+      |vpiParent:
+      \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+      |vpiName:inv_res
+      |vpiFullName:work@rs.inv_res
+      |vpiReturn:
+      \_bit_var: (work@rs.inv_res.inv_res), line:8:3, endln:8:47
+        |vpiParent:
+        \_function: (work@rs.inv_res), line:8:3, endln:11:16
+        |vpiTypespec:
+        \_ref_typespec: (work@rs.inv_res.inv_res.bit)
+          |vpiParent:
+          \_bit_var: (work@rs.inv_res.inv_res), line:8:3, endln:8:47
+          |vpiName:bit
+          |vpiFullName:work@rs.inv_res.inv_res.bit
+          |vpiActual:
+          \_bit_typespec: (bit)
+        |vpiName:inv_res
+        |vpiFullName:work@rs.inv_res.inv_res
+      |vpiIODecl:
+      \_io_decl: (v), line:8:21, endln:8:22
+        |vpiParent:
+        \_function: (work@rs.inv_res), line:8:3, endln:11:16
+        |vpiDirection:1
+        |vpiName:v
+        |vpiTypedef:
+        \_ref_typespec: (work@rs.inv_res.v.bit_vector)
+          |vpiParent:
+          \_io_decl: (v), line:8:21, endln:8:22
+          |vpiName:bit_vector
+          |vpiFullName:work@rs.inv_res.v.bit_vector
+          |vpiActual:
+          \_bit_typespec: (bit_vector)
+        |vpiObjectClass:1
+      |vpiStmt:
+      \_begin: (work@rs.inv_res), line:8:3, endln:11:16
+        |vpiParent:
+        \_function: (work@rs.inv_res), line:8:3, endln:11:16
+        |vpiFullName:work@rs.inv_res
+        |vpiStmt:
+        \_return_stmt: , line:10:5, endln:10:25
+          |vpiParent:
+          \_begin: (work@rs.inv_res), line:8:3, endln:11:16
+          |vpiCondition:
+          \_operation: , line:10:12, endln:10:24
+            |vpiParent:
+            \_return_stmt: , line:10:5, endln:10:25
+            |vpiOpType:4
+            |vpiOperand:
+            \_bit_select: (work@rs.inv_res.v), line:10:16, endln:10:24
+              |vpiParent:
+              \_operation: , line:10:12, endln:10:24
+              |vpiName:v
+              |vpiFullName:work@rs.inv_res.v
+              |vpiActual:
+              \_io_decl: (v), line:8:21, endln:8:22
+              |vpiIndex:
+              \_attribute_name: (low), line:10:18, endln:10:23
+                |vpiParent:
+                \_bit_select: (work@rs.inv_res.v), line:10:16, endln:10:24
+                |vpiName:low
+                |vpiPrefix:
+                \_ref_obj: (work@rs.inv_res.v), line:10:18, endln:10:19
+                  |vpiParent:
+                  \_attribute_name: (low), line:10:18, endln:10:23
+                  |vpiName:v
+                  |vpiFullName:work@rs.inv_res.v
+                  |vpiActual:
+                  \_io_decl: (v), line:8:21, endln:8:22
+      |vhpiIsPureP:1
+  |vpiTypedef:
+  \_bit_typespec: (lbit), line:14:3, endln:14:32
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:lbit
+    |vpiFunction:
+    \_function: (work@rs.late_res), line:16:3, endln:19:16
+      |vpiParent:
+      \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+      |vpiName:late_res
+      |vpiFullName:work@rs.late_res
+      |vpiReturn:
+      \_bit_var: (work@rs.late_res.late_res), line:16:3, endln:16:48
+        |vpiParent:
+        \_function: (work@rs.late_res), line:16:3, endln:19:16
+        |vpiTypespec:
+        \_ref_typespec: (work@rs.late_res.late_res.bit)
+          |vpiParent:
+          \_bit_var: (work@rs.late_res.late_res), line:16:3, endln:16:48
+          |vpiName:bit
+          |vpiFullName:work@rs.late_res.late_res.bit
+          |vpiActual:
+          \_bit_typespec: (bit)
+        |vpiName:late_res
+        |vpiFullName:work@rs.late_res.late_res
+      |vpiIODecl:
+      \_io_decl: (v), line:16:22, endln:16:23
+        |vpiParent:
+        \_function: (work@rs.late_res), line:16:3, endln:19:16
+        |vpiDirection:1
+        |vpiName:v
+        |vpiTypedef:
+        \_ref_typespec: (work@rs.late_res.v.bit_vector)
+          |vpiParent:
+          \_io_decl: (v), line:16:22, endln:16:23
+          |vpiName:bit_vector
+          |vpiFullName:work@rs.late_res.v.bit_vector
+          |vpiActual:
+          \_bit_typespec: (bit_vector)
+        |vpiObjectClass:1
+      |vpiStmt:
+      \_begin: (work@rs.late_res), line:16:3, endln:19:16
+        |vpiParent:
+        \_function: (work@rs.late_res), line:16:3, endln:19:16
+        |vpiFullName:work@rs.late_res
+        |vpiStmt:
+        \_return_stmt: , line:18:5, endln:18:21
+          |vpiParent:
+          \_begin: (work@rs.late_res), line:16:3, endln:19:16
+          |vpiCondition:
+          \_bit_select: (work@rs.late_res.v), line:18:12, endln:18:20
+            |vpiParent:
+            \_return_stmt: , line:18:5, endln:18:21
+            |vpiName:v
+            |vpiFullName:work@rs.late_res.v
+            |vpiActual:
+            \_io_decl: (v), line:16:22, endln:16:23
+            |vpiIndex:
+            \_attribute_name: (low), line:18:14, endln:18:19
+              |vpiParent:
+              \_bit_select: (work@rs.late_res.v), line:18:12, endln:18:20
+              |vpiName:low
+              |vpiPrefix:
+              \_ref_obj: (work@rs.late_res.v), line:18:14, endln:18:15
+                |vpiParent:
+                \_attribute_name: (low), line:18:14, endln:18:19
+                |vpiName:v
+                |vpiFullName:work@rs.late_res.v
+                |vpiActual:
+                \_io_decl: (v), line:16:22, endln:16:23
+      |vhpiIsPureP:1
+  |vpiTypedef:
+  \_array_typespec: (rbit_vector), line:15:3, endln:15:56
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:rbit_vector
+    |vpiArrayType:1
+    |vpiElemTypespec:
+    \_ref_typespec: (work@rs.rbit_vector.rbit)
+      |vpiParent:
+      \_array_typespec: (rbit_vector), line:15:3, endln:15:56
+      |vpiName:rbit
+      |vpiFullName:work@rs.rbit_vector.rbit
+      |vpiActual:
+      \_bit_typespec: (rbit), line:13:3, endln:13:31
+    |vhpiIsUnconstrainedP:1
+    |vpiIndexTypespecs:
+    \_ref_typespec: (work@rs.rbit_vector.natural)
+      |vpiParent:
+      \_array_typespec: (rbit_vector), line:15:3, endln:15:56
+      |vpiName:natural
+      |vpiFullName:work@rs.rbit_vector.natural
+      |vpiActual:
+      \_int_typespec: (natural)
+  |vpiTypedef:
+  \_array_typespec: (rbit_vector), line:22:14, endln:22:37
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:rbit_vector
+    |vpiArrayType:1
+    |vpiRange:
+    \_range: , line:22:26, endln:22:36
+      |vpiParent:
+      \_array_typespec: (rbit_vector), line:22:14, endln:22:37
+      |vpiSize:2
+      |vpiLeftRange:
+      \_constant: , line:22:26, endln:22:27
+        |vpiParent:
+        \_range: , line:22:26, endln:22:36
+        |vpiDecompile:1
+        |vpiSize:64
+        |UINT:1
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:22:35, endln:22:36
+        |vpiParent:
+        \_range: , line:22:26, endln:22:36
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
+    |vpiElemTypespec:
+    \_ref_typespec: (work@rs.rbit_vector.rbit)
+      |vpiParent:
+      \_array_typespec: (rbit_vector), line:22:14, endln:22:37
+      |vpiName:rbit
+      |vpiFullName:work@rs.rbit_vector.rbit
+      |vpiActual:
+      \_bit_typespec: (rbit), line:13:3, endln:13:31
+  |vpiDefName:work@rs
+  |vpiLibrary:work
+  |vpiTop:1
+  |vpiTaskFunc:
+  \_function: (work@rs.inv_res), line:8:3, endln:11:16
+  |vpiTaskFunc:
+  \_function: (work@rs.late_res), line:16:3, endln:19:16
+  |vpiNet:
+  \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.a.bit)
+      |vpiParent:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+      |vpiName:bit
+      |vpiFullName:work@rs.a.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vpiName:a
+    |vpiFullName:work@rs.a
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.y), line:5:21, endln:5:22
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.y.bit)
+      |vpiParent:
+      \_logic_net: (work@rs.y), line:5:21, endln:5:22
+      |vpiName:bit
+      |vpiFullName:work@rs.y.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vpiName:y
+    |vpiFullName:work@rs.y
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.z), line:5:24, endln:5:25
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.z.bit)
+      |vpiParent:
+      \_logic_net: (work@rs.z), line:5:24, endln:5:25
+      |vpiName:bit
+      |vpiFullName:work@rs.z.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vpiName:z
+    |vpiFullName:work@rs.z
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.v), line:5:37, endln:5:38
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.v.bit_vector)
+      |vpiParent:
+      \_logic_net: (work@rs.v), line:5:37, endln:5:38
+      |vpiName:bit_vector
+      |vpiFullName:work@rs.v.bit_vector
+      |vpiActual:
+      \_bit_typespec: (bit_vector), line:5:45, endln:5:67
+    |vpiName:v
+    |vpiFullName:work@rs.v
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.s), line:20:10, endln:20:11
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.s.rbit)
+      |vpiParent:
+      \_logic_net: (work@rs.s), line:20:10, endln:20:11
+      |vpiName:rbit
+      |vpiFullName:work@rs.s.rbit
+      |vpiActual:
+      \_bit_typespec: (rbit), line:13:3, endln:13:31
+    |vpiName:s
+    |vpiFullName:work@rs.s
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.l), line:21:10, endln:21:11
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.l.lbit)
+      |vpiParent:
+      \_logic_net: (work@rs.l), line:21:10, endln:21:11
+      |vpiName:lbit
+      |vpiFullName:work@rs.l.lbit
+      |vpiActual:
+      \_bit_typespec: (lbit), line:14:3, endln:14:32
+    |vpiName:l
+    |vpiFullName:work@rs.l
+    |vpiNetType:36
+  |vpiNet:
+  \_logic_net: (work@rs.p), line:23:10, endln:23:11
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.p.bit)
+      |vpiParent:
+      \_logic_net: (work@rs.p), line:23:10, endln:23:11
+      |vpiName:bit
+      |vpiFullName:work@rs.p.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vpiName:p
+    |vpiFullName:work@rs.p
+    |vpiNetType:36
+  |vpiArrayNet:
+  \_array_net: (work@rs.w), line:22:10, endln:22:11
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiTypespec:
+    \_ref_typespec: (work@rs.w.rbit_vector)
+      |vpiParent:
+      \_array_net: (work@rs.w), line:22:10, endln:22:11
+      |vpiName:rbit_vector
+      |vpiFullName:work@rs.w.rbit_vector
+      |vpiActual:
+      \_array_typespec: (rbit_vector), line:22:14, endln:22:37
+    |vpiName:w
+    |vpiFullName:work@rs.w
+    |vpiRange:
+    \_range: , line:22:26, endln:22:36
+    |vpiNet:
+    \_logic_net: (work@rs.w), line:22:10, endln:22:11
+      |vpiParent:
+      \_array_net: (work@rs.w), line:22:10, endln:22:11
+      |vpiTypespec:
+      \_ref_typespec: (work@rs.w.w.rbit)
+        |vpiParent:
+        \_logic_net: (work@rs.w), line:22:10, endln:22:11
+        |vpiName:rbit
+        |vpiFullName:work@rs.w.w.rbit
+        |vpiActual:
+        \_bit_typespec: (rbit), line:13:3, endln:13:31
+      |vpiName:w
+      |vpiFullName:work@rs.w
+  |vpiLanguage:1
+  |vhpiLibLogicalNameP:work
+  |vpiTopModule:1
+  |vpiPort:
+  \_port: (a), line:5:9, endln:5:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:a
+    |vpiDirection:1
+    |vpiLowConn:
+    \_ref_obj: (work@rs.a), line:5:9, endln:5:10
+      |vpiParent:
+      \_port: (a), line:5:9, endln:5:10
+      |vpiName:a
+      |vpiFullName:work@rs.a
+      |vpiActual:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiTypedef:
+    \_ref_typespec: (work@rs.a.bit)
+      |vpiParent:
+      \_port: (a), line:5:9, endln:5:10
+      |vpiName:bit
+      |vpiFullName:work@rs.a.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vhpiModeP:1001
+  |vpiPort:
+  \_port: (y), line:5:21, endln:5:22
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:y
+    |vpiDirection:2
+    |vpiLowConn:
+    \_ref_obj: (work@rs.y), line:5:21, endln:5:22
+      |vpiParent:
+      \_port: (y), line:5:21, endln:5:22
+      |vpiName:y
+      |vpiFullName:work@rs.y
+      |vpiActual:
+      \_logic_net: (work@rs.y), line:5:21, endln:5:22
+    |vpiTypedef:
+    \_ref_typespec: (work@rs.y.bit)
+      |vpiParent:
+      \_port: (y), line:5:21, endln:5:22
+      |vpiName:bit
+      |vpiFullName:work@rs.y.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vhpiModeP:1002
+  |vpiPort:
+  \_port: (z), line:5:24, endln:5:25
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:z
+    |vpiDirection:2
+    |vpiLowConn:
+    \_ref_obj: (work@rs.z), line:5:24, endln:5:25
+      |vpiParent:
+      \_port: (z), line:5:24, endln:5:25
+      |vpiName:z
+      |vpiFullName:work@rs.z
+      |vpiActual:
+      \_logic_net: (work@rs.z), line:5:24, endln:5:25
+    |vpiTypedef:
+    \_ref_typespec: (work@rs.z.bit)
+      |vpiParent:
+      \_port: (z), line:5:24, endln:5:25
+      |vpiName:bit
+      |vpiFullName:work@rs.z.bit
+      |vpiActual:
+      \_bit_typespec: (bit)
+    |vhpiModeP:1002
+  |vpiPort:
+  \_port: (v), line:5:37, endln:5:38
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiName:v
+    |vpiDirection:2
+    |vpiLowConn:
+    \_ref_obj: (work@rs.v), line:5:37, endln:5:38
+      |vpiParent:
+      \_port: (v), line:5:37, endln:5:38
+      |vpiName:v
+      |vpiFullName:work@rs.v
+      |vpiActual:
+      \_logic_net: (work@rs.v), line:5:37, endln:5:38
+    |vpiTypedef:
+    \_ref_typespec: (work@rs.v.bit_vector)
+      |vpiParent:
+      \_port: (v), line:5:37, endln:5:38
+      |vpiName:bit_vector
+      |vpiFullName:work@rs.v.bit_vector
+      |vpiActual:
+      \_bit_typespec: (bit_vector), line:5:45, endln:5:67
+    |vhpiModeP:1002
+  |vpiContAssign:
+  \_cont_assign: , line:25:3, endln:25:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.a), line:25:8, endln:25:9
+      |vpiParent:
+      \_cont_assign: , line:25:3, endln:25:10
+      |vpiName:a
+      |vpiFullName:work@rs.a
+      |vpiActual:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiLhs:
+    \_ref_obj: (work@rs.s), line:25:3, endln:25:4
+      |vpiParent:
+      \_cont_assign: , line:25:3, endln:25:10
+      |vpiName:s
+      |vpiFullName:work@rs.s
+      |vpiActual:
+      \_logic_net: (work@rs.s), line:20:10, endln:20:11
+  |vpiContAssign:
+  \_cont_assign: , line:26:3, endln:26:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.a), line:26:8, endln:26:9
+      |vpiParent:
+      \_cont_assign: , line:26:3, endln:26:10
+      |vpiName:a
+      |vpiFullName:work@rs.a
+      |vpiActual:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiLhs:
+    \_ref_obj: (work@rs.l), line:26:3, endln:26:4
+      |vpiParent:
+      \_cont_assign: , line:26:3, endln:26:10
+      |vpiName:l
+      |vpiFullName:work@rs.l
+      |vpiActual:
+      \_logic_net: (work@rs.l), line:21:10, endln:21:11
+  |vpiContAssign:
+  \_cont_assign: , line:27:3, endln:27:15
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_operation: , line:27:8, endln:27:14
+      |vpiParent:
+      \_cont_assign: , line:27:3, endln:27:15
+      |vpiOpType:75
+      |vpiFlattened:1
+      |vpiOperand:
+      \_ref_obj: (work@rs.a), line:27:9, endln:27:10
+        |vpiParent:
+        \_operation: , line:27:8, endln:27:14
+        |vpiName:a
+        |vpiFullName:work@rs.a
+        |vpiActual:
+        \_logic_net: (work@rs.a), line:5:9, endln:5:10
+      |vpiOperand:
+      \_ref_obj: (work@rs.a), line:27:12, endln:27:13
+        |vpiParent:
+        \_operation: , line:27:8, endln:27:14
+        |vpiName:a
+        |vpiFullName:work@rs.a
+        |vpiActual:
+        \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiLhs:
+    \_ref_obj: (work@rs.w), line:27:3, endln:27:4
+      |vpiParent:
+      \_cont_assign: , line:27:3, endln:27:15
+      |vpiName:w
+      |vpiFullName:work@rs.w
+      |vpiActual:
+      \_array_net: (work@rs.w), line:22:10, endln:22:11
+  |vpiContAssign:
+  \_cont_assign: , line:28:3, endln:28:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.a), line:28:8, endln:28:9
+      |vpiParent:
+      \_cont_assign: , line:28:3, endln:28:10
+      |vpiName:a
+      |vpiFullName:work@rs.a
+      |vpiActual:
+      \_logic_net: (work@rs.a), line:5:9, endln:5:10
+    |vpiLhs:
+    \_ref_obj: (work@rs.p), line:28:3, endln:28:4
+      |vpiParent:
+      \_cont_assign: , line:28:3, endln:28:10
+      |vpiName:p
+      |vpiFullName:work@rs.p
+      |vpiActual:
+      \_logic_net: (work@rs.p), line:23:10, endln:23:11
+  |vpiContAssign:
+  \_cont_assign: , line:29:3, endln:29:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.s), line:29:8, endln:29:9
+      |vpiParent:
+      \_cont_assign: , line:29:3, endln:29:10
+      |vpiName:s
+      |vpiFullName:work@rs.s
+      |vpiActual:
+      \_logic_net: (work@rs.s), line:20:10, endln:20:11
+    |vpiLhs:
+    \_ref_obj: (work@rs.y), line:29:3, endln:29:4
+      |vpiParent:
+      \_cont_assign: , line:29:3, endln:29:10
+      |vpiName:y
+      |vpiFullName:work@rs.y
+      |vpiActual:
+      \_logic_net: (work@rs.y), line:5:21, endln:5:22
+  |vpiContAssign:
+  \_cont_assign: , line:30:3, endln:30:10
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_ref_obj: (work@rs.l), line:30:8, endln:30:9
+      |vpiParent:
+      \_cont_assign: , line:30:3, endln:30:10
+      |vpiName:l
+      |vpiFullName:work@rs.l
+      |vpiActual:
+      \_logic_net: (work@rs.l), line:21:10, endln:21:11
+    |vpiLhs:
+    \_ref_obj: (work@rs.z), line:30:3, endln:30:4
+      |vpiParent:
+      \_cont_assign: , line:30:3, endln:30:10
+      |vpiName:z
+      |vpiFullName:work@rs.z
+      |vpiActual:
+      \_logic_net: (work@rs.z), line:5:24, endln:5:25
+  |vpiContAssign:
+  \_cont_assign: , line:31:3, endln:31:22
+    |vpiParent:
+    \_module_inst: work@rs (work@rs), file:${SURELOG_DIR}/tests/VhdlResolutionFunc/dut.vhd, line:4:1, endln:6:5
+    |vpiRhs:
+    \_operation: , line:31:8, endln:31:21
+      |vpiParent:
+      \_cont_assign: , line:31:3, endln:31:22
+      |vpiTypespec:
+      \_ref_typespec: (work@rs.bit_vector)
+        |vpiParent:
+        \_operation: , line:31:8, endln:31:21
+        |vpiName:bit_vector
+        |vpiFullName:work@rs.bit_vector
+        |vpiActual:
+        \_bit_typespec: (bit_vector)
+      |vpiOpType:67
+      |vpiOperand:
+      \_ref_obj: (work@rs.w), line:31:19, endln:31:20
+        |vpiParent:
+        \_operation: , line:31:8, endln:31:21
+        |vpiName:w
+        |vpiFullName:work@rs.w
+        |vpiActual:
+        \_array_net: (work@rs.w), line:22:10, endln:22:11
+    |vpiLhs:
+    \_ref_obj: (work@rs.v), line:31:3, endln:31:4
+      |vpiParent:
+      \_cont_assign: , line:31:3, endln:31:22
+      |vpiName:v
+      |vpiFullName:work@rs.v
+      |vpiActual:
+      \_logic_net: (work@rs.v), line:5:37, endln:5:38
+  |vpiArchitectureName:t
+===================
+[  FATAL] : 0
+[ SYNTAX] : 0
+[  ERROR] : 0
+[WARNING] : 0
+[   NOTE] : 5

@@ -1187,9 +1187,10 @@ Processing: -cd eopt -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm array3
 [WARNING] : 0
 [   NOTE] : 0
 Processing: -cd eopt -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm arrayref1.vhd -l arrayref1.vhd.log
+[ERR:EL0593] ${SURELOG_DIR}/third_party/tests/NvcUnit/eopt/arrayref1.vhd:7:4: Resolution function has no body: resolved.
 [  FATAL] : 0
 [ SYNTAX] : 0
-[  ERROR] : 0
+[  ERROR] : 1
 [WARNING] : 0
 [   NOTE] : 0
 Processing: -cd eopt -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm arrayref2.vhd -l arrayref2.vhd.log
@@ -1321,9 +1322,10 @@ Processing: -cd eopt -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm recref
 [WARNING] : 0
 [   NOTE] : 0
 Processing: -cd eopt -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm slice1.vhd -l slice1.vhd.log
+[ERR:EL0593] ${SURELOG_DIR}/third_party/tests/NvcUnit/eopt/slice1.vhd:7:4: Resolution function has no body: resolved.
 [  FATAL] : 0
 [ SYNTAX] : 0
-[  ERROR] : 0
+[  ERROR] : 1
 [WARNING] : 0
 [   NOTE] : 0
 Processing: -cd eopt -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm slice2.vhd -l slice2.vhd.log
@@ -5329,9 +5331,11 @@ Processing: -cd sem -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm signal.
 [ERR:UH0701] ${SURELOG_DIR}/third_party/tests/NvcUnit/sem/signal.vhd:78:8: Unsupported statement "disconnect'x':characterafter1ns;".
 [ERR:UH0701] ${SURELOG_DIR}/third_party/tests/NvcUnit/sem/signal.vhd:79:8: Unsupported statement "disconnectv:bit_vectorafter1ns;".
 [ERR:UH0701] ${SURELOG_DIR}/third_party/tests/NvcUnit/sem/signal.vhd:111:8: Unsupported statement "withtselects<=guarded'1'when'0','0'whenothers;".
+[ERR:EL0593] ${SURELOG_DIR}/third_party/tests/NvcUnit/sem/signal.vhd:75:8: Resolution function has no body: resolved.
+[ERR:EL0593] ${SURELOG_DIR}/third_party/tests/NvcUnit/sem/signal.vhd:105:8: Resolution function has no body: resolved.
 [  FATAL] : 0
 [ SYNTAX] : 0
-[  ERROR] : 4
+[  ERROR] : 6
 [WARNING] : 0
 [   NOTE] : 0
 Processing: -cd sem -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm spec1.vhd -l spec1.vhd.log
@@ -5923,6 +5927,6 @@ Processing: -cd simp -parse -nocache -nobuiltin -nonote -noinfo -elabuhdm table.
 Processed 910 tests.
 [  FATAL] : 0
 [ SYNTAX] : 130
-[  ERROR] : 207
+[  ERROR] : 211
 [WARNING] : 112
 [   NOTE] : 0

@@ -4191,6 +4191,374 @@ design: (dut)
     |vpiParent:
     \_package: ieee@std_logic_1164 (ieee@std_logic_1164), file:${SURELOG_DIR}/build/bin/pkg/ieee/src/std_logic_1164.vhdl, line:56:1, endln:309:28
     |vpiName:x01
+    |vpiFunction:
+    \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
+      |vpiParent:
+      \_package: ieee@std_logic_1164 (ieee@std_logic_1164), file:${SURELOG_DIR}/build/bin/pkg/ieee/src/std_logic_1164.vhdl, line:56:1, endln:309:28
+      |vpiName:resolved
+      |vpiFullName:ieee@std_logic_1164.resolved
+      |vpiVariables:
+      \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
+        |vpiParent:
+        \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
+        |vpiTypespec:
+        \_ref_typespec: (std_logic_1164::resolved::result::std_ulogic)
+          |vpiParent:
+          \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
+          |vpiName:std_ulogic
+          |vpiFullName:std_logic_1164::resolved::result::std_ulogic
+          |vpiActual:
+          \_logic_typespec: (std_ulogic)
+        |vpiName:result
+        |vpiFullName:ieee@std_logic_1164.resolved.result
+        |vpiExpr:
+        \_constant: , line:80:37, endln:80:40
+          |vpiParent:
+          \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
+          |vpiDecompile:'Z'
+          |vpiSize:1
+          |BIN:z
+          |vpiConstType:3
+      |vpiReturn:
+      \_logic_var: (ieee@std_logic_1164.resolved.resolved), line:79:3, endln:79:62
+        |vpiParent:
+        \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
+        |vpiTypespec:
+        \_ref_typespec: (std_logic_1164::resolved::resolved::std_ulogic)
+          |vpiParent:
+          \_logic_var: (ieee@std_logic_1164.resolved.resolved), line:79:3, endln:79:62
+          |vpiName:std_ulogic
+          |vpiFullName:std_logic_1164::resolved::resolved::std_ulogic
+          |vpiActual:
+          \_logic_typespec: (std_ulogic)
+        |vpiName:resolved
+        |vpiFullName:ieee@std_logic_1164.resolved.resolved
+      |vpiIODecl:
+      \_io_decl: (s), line:79:22, endln:79:23
+        |vpiParent:
+        \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
+        |vpiDirection:1
+        |vpiName:s
+        |vpiTypedef:
+        \_ref_typespec: (std_logic_1164::resolved::s::std_ulogic_vector)
+          |vpiParent:
+          \_io_decl: (s), line:79:22, endln:79:23
+          |vpiName:std_ulogic_vector
+          |vpiFullName:std_logic_1164::resolved::s::std_ulogic_vector
+          |vpiActual:
+          \_logic_typespec: (std_ulogic_vector)
+        |vpiObjectClass:1
+      |vpiStmt:
+      \_begin: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
+        |vpiParent:
+        \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
+        |vpiFullName:ieee@std_logic_1164.resolved
+        |vpiStmt:
+        \_if_else: , line:86:5, endln:91:12
+          |vpiParent:
+          \_begin: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
+          |vpiCondition:
+          \_operation: , line:86:9, endln:86:21
+            |vpiParent:
+            \_if_else: , line:86:5, endln:91:12
+            |vpiOpType:14
+            |vpiOperand:
+            \_attribute_name: (length), line:86:9, endln:86:17
+              |vpiParent:
+              \_operation: , line:86:9, endln:86:21
+              |vpiName:length
+              |vpiPrefix:
+              \_ref_obj: (ieee@std_logic_1164.resolved.s), line:86:9, endln:86:10
+                |vpiParent:
+                \_attribute_name: (length), line:86:9, endln:86:17
+                |vpiName:s
+                |vpiFullName:ieee@std_logic_1164.resolved.s
+                |vpiActual:
+                \_io_decl: (s), line:79:22, endln:79:23
+            |vpiOperand:
+            \_constant: , line:86:20, endln:86:21
+              |vpiParent:
+              \_operation: , line:86:9, endln:86:21
+              |vpiDecompile:1
+              |vpiSize:64
+              |UINT:1
+              |vpiConstType:9
+          |vpiStmt:
+          \_begin: (ieee@std_logic_1164.resolved), line:86:28, endln:86:44
+            |vpiParent:
+            \_if_else: , line:86:5, endln:91:12
+            |vpiFullName:ieee@std_logic_1164.resolved
+            |vpiStmt:
+            \_return_stmt: , line:86:28, endln:86:44
+              |vpiParent:
+              \_begin: (ieee@std_logic_1164.resolved), line:86:28, endln:86:44
+              |vpiCondition:
+              \_bit_select: (ieee@std_logic_1164.resolved.s), line:86:35, endln:86:43
+                |vpiParent:
+                \_return_stmt: , line:86:28, endln:86:44
+                |vpiName:s
+                |vpiFullName:ieee@std_logic_1164.resolved.s
+                |vpiActual:
+                \_io_decl: (s), line:79:22, endln:79:23
+                |vpiIndex:
+                \_attribute_name: (low), line:86:37, endln:86:42
+                  |vpiParent:
+                  \_bit_select: (ieee@std_logic_1164.resolved.s), line:86:35, endln:86:43
+                  |vpiName:low
+                  |vpiPrefix:
+                  \_ref_obj: (ieee@std_logic_1164.resolved.s), line:86:37, endln:86:38
+                    |vpiParent:
+                    \_attribute_name: (low), line:86:37, endln:86:42
+                    |vpiName:s
+                    |vpiFullName:ieee@std_logic_1164.resolved.s
+                    |vpiActual:
+                    \_io_decl: (s), line:79:22, endln:79:23
+          |vpiElseStmt:
+          \_begin: (ieee@std_logic_1164.resolved), line:88:7, endln:90:16
+            |vpiParent:
+            \_if_else: , line:86:5, endln:91:12
+            |vpiFullName:ieee@std_logic_1164.resolved
+            |vpiStmt:
+            \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
+              |vpiParent:
+              \_begin: (ieee@std_logic_1164.resolved), line:88:7, endln:90:16
+              |vpiFullName:std_logic_1164::resolved
+              |vpiForInitStmt:
+              \_assignment: , line:88:11, endln:88:23
+                |vpiParent:
+                \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
+                |vpiOpType:82
+                |vpiBlocking:1
+                |vpiRhs:
+                \_attribute_name: (left), line:88:16, endln:88:23
+                  |vpiParent:
+                  \_assignment: , line:88:11, endln:88:23
+                  |vpiName:left
+                  |vpiPrefix:
+                  \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
+                    |vpiParent:
+                    \_attribute_name: (left), line:88:16, endln:88:23
+                    |vpiName:s
+                    |vpiFullName:ieee@std_logic_1164.resolved.s
+                    |vpiActual:
+                    \_io_decl: (s), line:79:22, endln:79:23
+                |vpiLhs:
+                \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                  |vpiParent:
+                  \_assignment: , line:88:11, endln:88:23
+                  |vpiName:i
+                  |vpiFullName:ieee@std_logic_1164.resolved.i
+                  |vpiActual:
+                  \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+              |vpiCondition:
+              \_operation: , line:88:11, endln:88:23
+                |vpiParent:
+                \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
+                |vpiOpType:26
+                |vpiOperand:
+                \_operation: , line:88:11, endln:88:23
+                  |vpiParent:
+                  \_operation: , line:88:11, endln:88:23
+                  |vpiOpType:19
+                  |vpiOperand:
+                  \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                    |vpiParent:
+                    \_operation: , line:88:11, endln:88:23
+                    |vpiName:i
+                    |vpiFullName:ieee@std_logic_1164.resolved.i
+                    |vpiActual:
+                    \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                  |vpiOperand:
+                  \_attribute_name: (low), line:88:16, endln:88:23
+                    |vpiParent:
+                    \_operation: , line:88:11, endln:88:23
+                    |vpiName:low
+                    |vpiPrefix:
+                    \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
+                      |vpiParent:
+                      \_attribute_name: (low), line:88:16, endln:88:23
+                      |vpiName:s
+                      |vpiFullName:ieee@std_logic_1164.resolved.s
+                      |vpiActual:
+                      \_io_decl: (s), line:79:22, endln:79:23
+                |vpiOperand:
+                \_operation: , line:88:11, endln:88:23
+                  |vpiParent:
+                  \_operation: , line:88:11, endln:88:23
+                  |vpiOpType:21
+                  |vpiOperand:
+                  \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                    |vpiParent:
+                    \_operation: , line:88:11, endln:88:23
+                    |vpiName:i
+                    |vpiFullName:ieee@std_logic_1164.resolved.i
+                    |vpiActual:
+                    \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                  |vpiOperand:
+                  \_attribute_name: (high), line:88:16, endln:88:23
+                    |vpiParent:
+                    \_operation: , line:88:11, endln:88:23
+                    |vpiName:high
+                    |vpiPrefix:
+                    \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
+                      |vpiParent:
+                      \_attribute_name: (high), line:88:16, endln:88:23
+                      |vpiName:s
+                      |vpiFullName:ieee@std_logic_1164.resolved.s
+                      |vpiActual:
+                      \_io_decl: (s), line:79:22, endln:79:23
+              |vpiForIncStmt:
+              \_assignment: , line:88:11, endln:88:23
+                |vpiParent:
+                \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
+                |vpiOpType:82
+                |vpiBlocking:1
+                |vpiRhs:
+                \_operation: , line:88:11, endln:88:23
+                  |vpiParent:
+                  \_assignment: , line:88:11, endln:88:23
+                  |vpiOpType:24
+                  |vpiOperand:
+                  \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                    |vpiParent:
+                    \_operation: , line:88:11, endln:88:23
+                    |vpiName:i
+                    |vpiFullName:ieee@std_logic_1164.resolved.i
+                    |vpiActual:
+                    \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                  |vpiOperand:
+                  \_operation: , line:88:11, endln:88:23
+                    |vpiParent:
+                    \_operation: , line:88:11, endln:88:23
+                    |vpiOpType:32
+                    |vpiOperand:
+                    \_attribute_name: (ascending), line:88:16, endln:88:23
+                      |vpiParent:
+                      \_operation: , line:88:11, endln:88:23
+                      |vpiName:ascending
+                      |vpiPrefix:
+                      \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
+                        |vpiParent:
+                        \_attribute_name: (ascending), line:88:16, endln:88:23
+                        |vpiName:s
+                        |vpiFullName:ieee@std_logic_1164.resolved.s
+                        |vpiActual:
+                        \_io_decl: (s), line:79:22, endln:79:23
+                    |vpiOperand:
+                    \_constant: , line:88:11, endln:88:23
+                      |vpiParent:
+                      \_operation: , line:88:11, endln:88:23
+                      |vpiDecompile:1
+                      |vpiSize:64
+                      |UINT:1
+                      |vpiConstType:9
+                    |vpiOperand:
+                    \_constant: , line:88:11, endln:88:23
+                      |vpiParent:
+                      \_operation: , line:88:11, endln:88:23
+                      |vpiDecompile:-1
+                      |vpiSize:64
+                      |INT:-1
+                      |vpiConstType:7
+                |vpiLhs:
+                \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                  |vpiParent:
+                  \_assignment: , line:88:11, endln:88:23
+                  |vpiName:i
+                  |vpiFullName:ieee@std_logic_1164.resolved.i
+                  |vpiActual:
+                  \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+              |vpiStmt:
+              \_begin: (ieee@std_logic_1164.resolved), line:89:9, endln:89:50
+                |vpiParent:
+                \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
+                |vpiFullName:ieee@std_logic_1164.resolved
+                |vpiStmt:
+                \_assignment: , line:89:9, endln:89:50
+                  |vpiParent:
+                  \_begin: (ieee@std_logic_1164.resolved), line:89:9, endln:89:50
+                  |vpiOpType:82
+                  |vpiBlocking:1
+                  |vpiRhs:
+                  \_var_select: (ieee@std_logic_1164.resolved.resolution_table), line:89:19, endln:89:49
+                    |vpiParent:
+                    \_assignment: , line:89:9, endln:89:50
+                    |vpiName:resolution_table
+                    |vpiFullName:ieee@std_logic_1164.resolved.resolution_table
+                    |vpiActual:
+                    \_parameter: (ieee@std_logic_1164.resolution_table), line:64:12, endln:64:28
+                    |vpiIndex:
+                    \_ref_obj: (ieee@std_logic_1164.resolved.result), line:89:36, endln:89:42
+                      |vpiParent:
+                      \_var_select: (ieee@std_logic_1164.resolved.resolution_table), line:89:19, endln:89:49
+                      |vpiName:result
+                      |vpiFullName:ieee@std_logic_1164.resolved.result
+                      |vpiActual:
+                      \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
+                    |vpiIndex:
+                    \_bit_select: (ieee@std_logic_1164.resolved.s), line:89:44, endln:89:48
+                      |vpiParent:
+                      \_var_select: (ieee@std_logic_1164.resolved.resolution_table), line:89:19, endln:89:49
+                      |vpiName:s
+                      |vpiFullName:ieee@std_logic_1164.resolved.s
+                      |vpiActual:
+                      \_io_decl: (s), line:79:22, endln:79:23
+                      |vpiIndex:
+                      \_ref_obj: (ieee@std_logic_1164.resolved.i), line:89:46, endln:89:47
+                        |vpiParent:
+                        \_bit_select: (ieee@std_logic_1164.resolved.s), line:89:44, endln:89:48
+                        |vpiName:i
+                        |vpiFullName:ieee@std_logic_1164.resolved.i
+                        |vpiActual:
+                        \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                  |vpiLhs:
+                  \_ref_obj: (ieee@std_logic_1164.resolved.result), line:89:9, endln:89:15
+                    |vpiParent:
+                    \_assignment: , line:89:9, endln:89:50
+                    |vpiName:result
+                    |vpiFullName:ieee@std_logic_1164.resolved.result
+                    |vpiActual:
+                    \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
+              |vpiLoopVars:
+              \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                |vpiParent:
+                \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
+                |vpiTypespec:
+                \_ref_typespec: (std_logic_1164::resolved::i::integer)
+                  |vpiParent:
+                  \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
+                  |vpiName:integer
+                  |vpiFullName:std_logic_1164::resolved::i::integer
+                  |vpiActual:
+                  \_int_typespec: (integer)
+                |vpiName:i
+                |vpiFullName:ieee@std_logic_1164.resolved.i
+              |vpiRange:
+              \_attribute_name: (range), line:88:16, endln:88:23
+                |vpiParent:
+                \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
+                |vpiName:range
+                |vpiPrefix:
+                \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
+                  |vpiParent:
+                  \_attribute_name: (range), line:88:16, endln:88:23
+                  |vpiName:s
+                  |vpiFullName:ieee@std_logic_1164.resolved.s
+                  |vpiActual:
+                  \_io_decl: (s), line:79:22, endln:79:23
+        |vpiStmt:
+        \_return_stmt: , line:92:5, endln:92:19
+          |vpiParent:
+          \_begin: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
+          |vpiCondition:
+          \_ref_obj: (ieee@std_logic_1164.resolved.result), line:92:12, endln:92:18
+            |vpiParent:
+            \_return_stmt: , line:92:5, endln:92:19
+            |vpiName:result
+            |vpiFullName:ieee@std_logic_1164.resolved.result
+            |vpiActual:
+            \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
+      |vhpiIsPureP:1
   |vpiTypedef:
   \_logic_typespec: (x01), line:97:3, endln:97:55
   |vpiTypedef:
@@ -4198,6 +4566,8 @@ design: (dut)
     |vpiParent:
     \_package: ieee@std_logic_1164 (ieee@std_logic_1164), file:${SURELOG_DIR}/build/bin/pkg/ieee/src/std_logic_1164.vhdl, line:56:1, endln:309:28
     |vpiName:x01z
+    |vpiFunction:
+    \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
   |vpiTypedef:
   \_logic_typespec: (x01z), line:98:3, endln:98:56
   |vpiTypedef:
@@ -4205,6 +4575,8 @@ design: (dut)
     |vpiParent:
     \_package: ieee@std_logic_1164 (ieee@std_logic_1164), file:${SURELOG_DIR}/build/bin/pkg/ieee/src/std_logic_1164.vhdl, line:56:1, endln:309:28
     |vpiName:ux01
+    |vpiFunction:
+    \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
   |vpiTypedef:
   \_logic_typespec: (ux01), line:99:3, endln:99:56
   |vpiTypedef:
@@ -4212,6 +4584,8 @@ design: (dut)
     |vpiParent:
     \_package: ieee@std_logic_1164 (ieee@std_logic_1164), file:${SURELOG_DIR}/build/bin/pkg/ieee/src/std_logic_1164.vhdl, line:56:1, endln:309:28
     |vpiName:ux01z
+    |vpiFunction:
+    \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
   |vpiTypedef:
   \_logic_typespec: (ux01z), line:100:3, endln:100:57
   |vpiTypedef:
@@ -8054,26 +8428,8 @@ design: (dut)
       |vpiFullName:ieee@std_logic_1164.resolved.result
       |vpiExpr:
       \_constant: , line:80:37, endln:80:40
-        |vpiParent:
-        \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
-        |vpiDecompile:'Z'
-        |vpiSize:1
-        |BIN:z
-        |vpiConstType:3
     |vpiReturn:
     \_logic_var: (ieee@std_logic_1164.resolved.resolved), line:79:3, endln:79:62
-      |vpiParent:
-      \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
-      |vpiTypespec:
-      \_ref_typespec: (std_logic_1164::resolved::resolved::std_ulogic)
-        |vpiParent:
-        \_logic_var: (ieee@std_logic_1164.resolved.resolved), line:79:3, endln:79:62
-        |vpiName:std_ulogic
-        |vpiFullName:std_logic_1164::resolved::resolved::std_ulogic
-        |vpiActual:
-        \_logic_typespec: (std_ulogic)
-      |vpiName:resolved
-      |vpiFullName:ieee@std_logic_1164.resolved.resolved
     |vpiIODecl:
     \_io_decl: (s), line:79:22, endln:79:23
       |vpiParent:
@@ -8118,12 +8474,6 @@ design: (dut)
               \_io_decl: (s), line:79:22, endln:79:23
           |vpiOperand:
           \_constant: , line:86:20, endln:86:21
-            |vpiParent:
-            \_operation: , line:86:9, endln:86:21
-            |vpiDecompile:1
-            |vpiSize:64
-            |UINT:1
-            |vpiConstType:9
         |vpiStmt:
         \_begin: (ieee@std_logic_1164.resolved), line:86:28, endln:86:44
           |vpiParent:
@@ -8287,20 +8637,8 @@ design: (dut)
                       \_io_decl: (s), line:79:22, endln:79:23
                   |vpiOperand:
                   \_constant: , line:88:11, endln:88:23
-                    |vpiParent:
-                    \_operation: , line:88:11, endln:88:23
-                    |vpiDecompile:1
-                    |vpiSize:64
-                    |UINT:1
-                    |vpiConstType:9
                   |vpiOperand:
                   \_constant: , line:88:11, endln:88:23
-                    |vpiParent:
-                    \_operation: , line:88:11, endln:88:23
-                    |vpiDecompile:-1
-                    |vpiSize:64
-                    |INT:-1
-                    |vpiConstType:7
               |vpiLhs:
               \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
                 |vpiParent:
@@ -41553,337 +41891,6 @@ design: (dut)
   |vpiSigned:1
 \_int_typespec: , line:66:26, endln:66:29
   |vpiSigned:1
-\_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
-  |vpiParent:
-  \_package: ieee@std_logic_1164 (ieee@std_logic_1164), file:${SURELOG_DIR}/build/bin/pkg/ieee/src/std_logic_1164.vhdl, line:56:1, endln:309:28
-  |vpiName:resolved
-  |vpiFullName:ieee@std_logic_1164.resolved
-  |vpiVariables:
-  \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
-    |vpiParent:
-    \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
-    |vpiTypespec:
-    \_ref_typespec: (std_logic_1164::resolved::result::std_ulogic)
-      |vpiParent:
-      \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
-      |vpiName:std_ulogic
-      |vpiFullName:std_logic_1164::resolved::result::std_ulogic
-      |vpiActual:
-      \_logic_typespec: (std_ulogic)
-    |vpiName:result
-    |vpiFullName:ieee@std_logic_1164.resolved.result
-    |vpiExpr:
-    \_constant: , line:80:37, endln:80:40
-  |vpiReturn:
-  \_logic_var: (ieee@std_logic_1164.resolved.resolved), line:79:3, endln:79:62
-  |vpiIODecl:
-  \_io_decl: (s), line:79:22, endln:79:23
-    |vpiParent:
-    \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
-    |vpiDirection:1
-    |vpiName:s
-    |vpiTypedef:
-    \_ref_typespec: (std_logic_1164::resolved::s::std_ulogic_vector)
-      |vpiParent:
-      \_io_decl: (s), line:79:22, endln:79:23
-      |vpiName:std_ulogic_vector
-      |vpiFullName:std_logic_1164::resolved::s::std_ulogic_vector
-      |vpiActual:
-      \_logic_typespec: (std_ulogic_vector)
-    |vpiObjectClass:1
-  |vpiStmt:
-  \_begin: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
-    |vpiParent:
-    \_function: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
-    |vpiFullName:ieee@std_logic_1164.resolved
-    |vpiStmt:
-    \_if_else: , line:86:5, endln:91:12
-      |vpiParent:
-      \_begin: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
-      |vpiCondition:
-      \_operation: , line:86:9, endln:86:21
-        |vpiParent:
-        \_if_else: , line:86:5, endln:91:12
-        |vpiOpType:14
-        |vpiOperand:
-        \_attribute_name: (length), line:86:9, endln:86:17
-          |vpiParent:
-          \_operation: , line:86:9, endln:86:21
-          |vpiName:length
-          |vpiPrefix:
-          \_ref_obj: (ieee@std_logic_1164.resolved.s), line:86:9, endln:86:10
-            |vpiParent:
-            \_attribute_name: (length), line:86:9, endln:86:17
-            |vpiName:s
-            |vpiFullName:ieee@std_logic_1164.resolved.s
-            |vpiActual:
-            \_io_decl: (s), line:79:22, endln:79:23
-        |vpiOperand:
-        \_constant: , line:86:20, endln:86:21
-      |vpiStmt:
-      \_begin: (ieee@std_logic_1164.resolved), line:86:28, endln:86:44
-        |vpiParent:
-        \_if_else: , line:86:5, endln:91:12
-        |vpiFullName:ieee@std_logic_1164.resolved
-        |vpiStmt:
-        \_return_stmt: , line:86:28, endln:86:44
-          |vpiParent:
-          \_begin: (ieee@std_logic_1164.resolved), line:86:28, endln:86:44
-          |vpiCondition:
-          \_bit_select: (ieee@std_logic_1164.resolved.s), line:86:35, endln:86:43
-            |vpiParent:
-            \_return_stmt: , line:86:28, endln:86:44
-            |vpiName:s
-            |vpiFullName:ieee@std_logic_1164.resolved.s
-            |vpiActual:
-            \_io_decl: (s), line:79:22, endln:79:23
-            |vpiIndex:
-            \_attribute_name: (low), line:86:37, endln:86:42
-              |vpiParent:
-              \_bit_select: (ieee@std_logic_1164.resolved.s), line:86:35, endln:86:43
-              |vpiName:low
-              |vpiPrefix:
-              \_ref_obj: (ieee@std_logic_1164.resolved.s), line:86:37, endln:86:38
-                |vpiParent:
-                \_attribute_name: (low), line:86:37, endln:86:42
-                |vpiName:s
-                |vpiFullName:ieee@std_logic_1164.resolved.s
-                |vpiActual:
-                \_io_decl: (s), line:79:22, endln:79:23
-      |vpiElseStmt:
-      \_begin: (ieee@std_logic_1164.resolved), line:88:7, endln:90:16
-        |vpiParent:
-        \_if_else: , line:86:5, endln:91:12
-        |vpiFullName:ieee@std_logic_1164.resolved
-        |vpiStmt:
-        \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
-          |vpiParent:
-          \_begin: (ieee@std_logic_1164.resolved), line:88:7, endln:90:16
-          |vpiFullName:std_logic_1164::resolved
-          |vpiForInitStmt:
-          \_assignment: , line:88:11, endln:88:23
-            |vpiParent:
-            \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
-            |vpiOpType:82
-            |vpiBlocking:1
-            |vpiRhs:
-            \_attribute_name: (left), line:88:16, endln:88:23
-              |vpiParent:
-              \_assignment: , line:88:11, endln:88:23
-              |vpiName:left
-              |vpiPrefix:
-              \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
-                |vpiParent:
-                \_attribute_name: (left), line:88:16, endln:88:23
-                |vpiName:s
-                |vpiFullName:ieee@std_logic_1164.resolved.s
-                |vpiActual:
-                \_io_decl: (s), line:79:22, endln:79:23
-            |vpiLhs:
-            \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-              |vpiParent:
-              \_assignment: , line:88:11, endln:88:23
-              |vpiName:i
-              |vpiFullName:ieee@std_logic_1164.resolved.i
-              |vpiActual:
-              \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-          |vpiCondition:
-          \_operation: , line:88:11, endln:88:23
-            |vpiParent:
-            \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
-            |vpiOpType:26
-            |vpiOperand:
-            \_operation: , line:88:11, endln:88:23
-              |vpiParent:
-              \_operation: , line:88:11, endln:88:23
-              |vpiOpType:19
-              |vpiOperand:
-              \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-                |vpiParent:
-                \_operation: , line:88:11, endln:88:23
-                |vpiName:i
-                |vpiFullName:ieee@std_logic_1164.resolved.i
-                |vpiActual:
-                \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-              |vpiOperand:
-              \_attribute_name: (low), line:88:16, endln:88:23
-                |vpiParent:
-                \_operation: , line:88:11, endln:88:23
-                |vpiName:low
-                |vpiPrefix:
-                \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
-                  |vpiParent:
-                  \_attribute_name: (low), line:88:16, endln:88:23
-                  |vpiName:s
-                  |vpiFullName:ieee@std_logic_1164.resolved.s
-                  |vpiActual:
-                  \_io_decl: (s), line:79:22, endln:79:23
-            |vpiOperand:
-            \_operation: , line:88:11, endln:88:23
-              |vpiParent:
-              \_operation: , line:88:11, endln:88:23
-              |vpiOpType:21
-              |vpiOperand:
-              \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-                |vpiParent:
-                \_operation: , line:88:11, endln:88:23
-                |vpiName:i
-                |vpiFullName:ieee@std_logic_1164.resolved.i
-                |vpiActual:
-                \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-              |vpiOperand:
-              \_attribute_name: (high), line:88:16, endln:88:23
-                |vpiParent:
-                \_operation: , line:88:11, endln:88:23
-                |vpiName:high
-                |vpiPrefix:
-                \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
-                  |vpiParent:
-                  \_attribute_name: (high), line:88:16, endln:88:23
-                  |vpiName:s
-                  |vpiFullName:ieee@std_logic_1164.resolved.s
-                  |vpiActual:
-                  \_io_decl: (s), line:79:22, endln:79:23
-          |vpiForIncStmt:
-          \_assignment: , line:88:11, endln:88:23
-            |vpiParent:
-            \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
-            |vpiOpType:82
-            |vpiBlocking:1
-            |vpiRhs:
-            \_operation: , line:88:11, endln:88:23
-              |vpiParent:
-              \_assignment: , line:88:11, endln:88:23
-              |vpiOpType:24
-              |vpiOperand:
-              \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-                |vpiParent:
-                \_operation: , line:88:11, endln:88:23
-                |vpiName:i
-                |vpiFullName:ieee@std_logic_1164.resolved.i
-                |vpiActual:
-                \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-              |vpiOperand:
-              \_operation: , line:88:11, endln:88:23
-                |vpiParent:
-                \_operation: , line:88:11, endln:88:23
-                |vpiOpType:32
-                |vpiOperand:
-                \_attribute_name: (ascending), line:88:16, endln:88:23
-                  |vpiParent:
-                  \_operation: , line:88:11, endln:88:23
-                  |vpiName:ascending
-                  |vpiPrefix:
-                  \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
-                    |vpiParent:
-                    \_attribute_name: (ascending), line:88:16, endln:88:23
-                    |vpiName:s
-                    |vpiFullName:ieee@std_logic_1164.resolved.s
-                    |vpiActual:
-                    \_io_decl: (s), line:79:22, endln:79:23
-                |vpiOperand:
-                \_constant: , line:88:11, endln:88:23
-                |vpiOperand:
-                \_constant: , line:88:11, endln:88:23
-            |vpiLhs:
-            \_ref_obj: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-              |vpiParent:
-              \_assignment: , line:88:11, endln:88:23
-              |vpiName:i
-              |vpiFullName:ieee@std_logic_1164.resolved.i
-              |vpiActual:
-              \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-          |vpiStmt:
-          \_begin: (ieee@std_logic_1164.resolved), line:89:9, endln:89:50
-            |vpiParent:
-            \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
-            |vpiFullName:ieee@std_logic_1164.resolved
-            |vpiStmt:
-            \_assignment: , line:89:9, endln:89:50
-              |vpiParent:
-              \_begin: (ieee@std_logic_1164.resolved), line:89:9, endln:89:50
-              |vpiOpType:82
-              |vpiBlocking:1
-              |vpiRhs:
-              \_var_select: (ieee@std_logic_1164.resolved.resolution_table), line:89:19, endln:89:49
-                |vpiParent:
-                \_assignment: , line:89:9, endln:89:50
-                |vpiName:resolution_table
-                |vpiFullName:ieee@std_logic_1164.resolved.resolution_table
-                |vpiActual:
-                \_parameter: (ieee@std_logic_1164.resolution_table), line:64:12, endln:64:28
-                |vpiIndex:
-                \_ref_obj: (ieee@std_logic_1164.resolved.result), line:89:36, endln:89:42
-                  |vpiParent:
-                  \_var_select: (ieee@std_logic_1164.resolved.resolution_table), line:89:19, endln:89:49
-                  |vpiName:result
-                  |vpiFullName:ieee@std_logic_1164.resolved.result
-                  |vpiActual:
-                  \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
-                |vpiIndex:
-                \_bit_select: (ieee@std_logic_1164.resolved.s), line:89:44, endln:89:48
-                  |vpiParent:
-                  \_var_select: (ieee@std_logic_1164.resolved.resolution_table), line:89:19, endln:89:49
-                  |vpiName:s
-                  |vpiFullName:ieee@std_logic_1164.resolved.s
-                  |vpiActual:
-                  \_io_decl: (s), line:79:22, endln:79:23
-                  |vpiIndex:
-                  \_ref_obj: (ieee@std_logic_1164.resolved.i), line:89:46, endln:89:47
-                    |vpiParent:
-                    \_bit_select: (ieee@std_logic_1164.resolved.s), line:89:44, endln:89:48
-                    |vpiName:i
-                    |vpiFullName:ieee@std_logic_1164.resolved.i
-                    |vpiActual:
-                    \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-              |vpiLhs:
-              \_ref_obj: (ieee@std_logic_1164.resolved.result), line:89:9, endln:89:15
-                |vpiParent:
-                \_assignment: , line:89:9, endln:89:50
-                |vpiName:result
-                |vpiFullName:ieee@std_logic_1164.resolved.result
-                |vpiActual:
-                \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
-          |vpiLoopVars:
-          \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-            |vpiParent:
-            \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
-            |vpiTypespec:
-            \_ref_typespec: (std_logic_1164::resolved::i::integer)
-              |vpiParent:
-              \_int_var: (ieee@std_logic_1164.resolved.i), line:88:11, endln:88:12
-              |vpiName:integer
-              |vpiFullName:std_logic_1164::resolved::i::integer
-              |vpiActual:
-              \_int_typespec: (integer)
-            |vpiName:i
-            |vpiFullName:ieee@std_logic_1164.resolved.i
-          |vpiRange:
-          \_attribute_name: (range), line:88:16, endln:88:23
-            |vpiParent:
-            \_for_stmt: (std_logic_1164::resolved), line:88:7, endln:90:16
-            |vpiName:range
-            |vpiPrefix:
-            \_ref_obj: (ieee@std_logic_1164.resolved.s), line:88:16, endln:88:17
-              |vpiParent:
-              \_attribute_name: (range), line:88:16, endln:88:23
-              |vpiName:s
-              |vpiFullName:ieee@std_logic_1164.resolved.s
-              |vpiActual:
-              \_io_decl: (s), line:79:22, endln:79:23
-    |vpiStmt:
-    \_return_stmt: , line:92:5, endln:92:19
-      |vpiParent:
-      \_begin: (ieee@std_logic_1164.resolved), line:79:3, endln:93:25
-      |vpiCondition:
-      \_ref_obj: (ieee@std_logic_1164.resolved.result), line:92:12, endln:92:18
-        |vpiParent:
-        \_return_stmt: , line:92:5, endln:92:19
-        |vpiName:result
-        |vpiFullName:ieee@std_logic_1164.resolved.result
-        |vpiActual:
-        \_logic_var: (ieee@std_logic_1164.resolved.result), line:80:14, endln:80:20
-  |vhpiIsPureP:1
 \_function: (ieee@std_logic_1164.and), line:158:3, endln:161:22
   |vpiParent:
   \_package: ieee@std_logic_1164 (ieee@std_logic_1164), file:${SURELOG_DIR}/build/bin/pkg/ieee/src/std_logic_1164.vhdl, line:56:1, endln:309:28

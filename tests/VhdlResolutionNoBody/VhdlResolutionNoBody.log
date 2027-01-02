@@ -1,0 +1,43 @@
+[INF:CM0023] Creating log file "${SURELOG_DIR}/build/regression/VhdlResolutionNoBody/slpp_all/surelog.log".
+[INF:CP0300] Compilation...
+[INF:EL0526] Design Elaboration...
+[NTE:EL0503] Top level module "work@arrayref".
+[NTE:EL0508] Nb Top level modules: 1.
+[NTE:EL0509] Max instance depth: 0.
+[NTE:EL0510] Nb instances: 0.
+[NTE:EL0511] Nb leaf instances: 0.
+[INF:UH0706] Creating UHDM Model...
+=== UHDM Object Stats Begin (Non-Elaborated Model) ===
+bit_typespec                                           3
+constant                                               2
+cont_assign                                            2
+design                                                 1
+int_typespec                                           1
+integer_net                                            2
+logic_net                                              2
+module_inst                                            2
+port                                                   2
+ref_obj                                                4
+ref_typespec                                           6
+=== UHDM Object Stats End ===
+[ERR:EL0593] ${SURELOG_DIR}/tests/VhdlResolutionNoBody/dut.vhd:10:2: Resolution function has no body: resolved.
+[INF:UH0707] Elaborating UHDM...
+=== UHDM Object Stats Begin (Elaborated Model) ===
+bit_typespec                                           3
+constant                                               2
+cont_assign                                            2
+design                                                 1
+int_typespec                                           1
+integer_net                                            2
+logic_net                                              2
+module_inst                                            2
+port                                                   2
+ref_obj                                                4
+ref_typespec                                           6
+=== UHDM Object Stats End ===
+[INF:UH0708] Writing UHDM DB: ${SURELOG_DIR}/build/regression/VhdlResolutionNoBody/slpp_all/surelog.uhdm ...
+[  FATAL] : 0
+[ SYNTAX] : 0
+[  ERROR] : 1
+[WARNING] : 0
+[   NOTE] : 5
