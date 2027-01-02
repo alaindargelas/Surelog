@@ -26,7 +26,7 @@ case_stmt                                             21
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            2690
+constant                                            2696
 cont_assign                                           16
 design                                                 1
 enum_const                                            21
@@ -43,7 +43,7 @@ int_typespec                                          14
 int_var                                              111
 io_decl                                              679
 logic_net                                             39
-logic_typespec                                       401
+logic_typespec                                       404
 logic_var                                            528
 module_inst                                            5
 null_stmt                                              2
@@ -53,11 +53,11 @@ param_assign                                         303
 parameter                                            303
 part_select                                           73
 port                                                  35
-range                                                461
+range                                                464
 real_typespec                                          1
 ref_module                                             2
 ref_obj                                             3941
-ref_typespec                                        2112
+ref_typespec                                        2115
 return_stmt                                          607
 string_typespec                                       77
 sys_func_call                                        150
@@ -85,7 +85,7 @@ case_stmt                                             42
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            2690
+constant                                            2696
 cont_assign                                           16
 design                                                 1
 enum_const                                            26
@@ -102,7 +102,7 @@ int_typespec                                          14
 int_var                                              210
 io_decl                                             1353
 logic_net                                             39
-logic_typespec                                       401
+logic_typespec                                       404
 logic_var                                            804
 module_inst                                            5
 null_stmt                                              4
@@ -112,11 +112,11 @@ param_assign                                         584
 parameter                                            865
 part_select                                          143
 port                                                  35
-range                                                514
+range                                                517
 real_typespec                                          1
 ref_module                                             2
 ref_obj                                             7475
-ref_typespec                                        4002
+ref_typespec                                        4005
 return_stmt                                         1214
 string_typespec                                       77
 sys_func_call                                        300
@@ -131151,6 +131151,33 @@ design: (adder)
         |vpiSize:64
         |UINT:0
         |vpiConstType:9
+  |vpiTypedef:
+  \_logic_typespec: (unsigned), line:23:28, endln:23:51
+    |vpiParent:
+    \_module_inst: work@adder(rca) (work@adder(rca)), file:${SURELOG_DIR}/tests/VhdlConfigurationTop/dut.vhd, line:9:1, endln:15:12
+    |vpiName:unsigned
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:23:32, endln:23:50
+      |vpiParent:
+      \_logic_typespec: (unsigned), line:23:28, endln:23:51
+      |vpiSize:8
+      |vpiLeftRange:
+      \_constant: , line:23:32, endln:23:41
+        |vpiParent:
+        \_range: , line:23:32, endln:23:50
+        |vpiDecompile:7
+        |vpiSize:64
+        |UINT:7
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:23:49, endln:23:50
+        |vpiParent:
+        \_range: , line:23:32, endln:23:50
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
   |vpiDefName:work@adder(rca)
   |vpiLibrary:work
   |vpiNet:
@@ -131553,6 +131580,14 @@ design: (adder)
       \_part_select: (work@adder(rca).fin), line:23:28, endln:23:51
         |vpiParent:
         \_operation: , line:23:11, endln:23:52
+        |vpiTypespec:
+        \_ref_typespec: (work@adder(rca).fin.unsigned)
+          |vpiParent:
+          \_part_select: (work@adder(rca).fin), line:23:28, endln:23:51
+          |vpiName:unsigned
+          |vpiFullName:work@adder(rca).fin.unsigned
+          |vpiActual:
+          \_logic_typespec: (unsigned), line:23:28, endln:23:51
         |vpiName:fin
         |vpiFullName:work@adder(rca).fin
         |vpiActual:
@@ -132334,6 +132369,33 @@ design: (adder)
           |vpiSize:64
           |UINT:0
           |vpiConstType:9
+    |vpiTypedef:
+    \_logic_typespec: (unsigned), line:23:28, endln:23:51
+      |vpiParent:
+      \_module_inst: work@adder(rca) (work@adder.add0), file:${SURELOG_DIR}/tests/VhdlConfigurationTop/dut.vhd, line:38:3, endln:39:67
+      |vpiName:unsigned
+      |vpiVector:1
+      |vpiRange:
+      \_range: , line:23:32, endln:23:50
+        |vpiParent:
+        \_logic_typespec: (unsigned), line:23:28, endln:23:51
+        |vpiSize:8
+        |vpiLeftRange:
+        \_constant: , line:23:32, endln:23:41
+          |vpiParent:
+          \_range: , line:23:32, endln:23:50
+          |vpiDecompile:7
+          |vpiSize:64
+          |UINT:7
+          |vpiConstType:9
+        |vpiRightRange:
+        \_constant: , line:23:49, endln:23:50
+          |vpiParent:
+          \_range: , line:23:32, endln:23:50
+          |vpiDecompile:0
+          |vpiSize:64
+          |UINT:0
+          |vpiConstType:9
     |vpiDefName:work@adder(rca)
     |vpiLibrary:work
     |vpiNet:
@@ -132776,6 +132838,14 @@ design: (adder)
         \_part_select: (work@adder.add0.fin), line:23:28, endln:23:51
           |vpiParent:
           \_operation: , line:23:11, endln:23:52
+          |vpiTypespec:
+          \_ref_typespec: (work@adder.add0.fin.unsigned)
+            |vpiParent:
+            \_part_select: (work@adder.add0.fin), line:23:28, endln:23:51
+            |vpiName:unsigned
+            |vpiFullName:work@adder.add0.fin.unsigned
+            |vpiActual:
+            \_logic_typespec: (unsigned), line:23:28, endln:23:51
           |vpiName:fin
           |vpiFullName:work@adder.add0.fin
           |vpiActual:
@@ -132979,6 +133049,33 @@ design: (adder)
         \_constant: , line:19:39, endln:19:40
           |vpiParent:
           \_range: , line:19:26, endln:19:40
+          |vpiDecompile:0
+          |vpiSize:64
+          |UINT:0
+          |vpiConstType:9
+    |vpiTypedef:
+    \_logic_typespec: (unsigned), line:23:28, endln:23:51
+      |vpiParent:
+      \_module_inst: work@adder(rca) (work@adder.add1), file:${SURELOG_DIR}/tests/VhdlConfigurationTop/dut.vhd, line:40:3, endln:41:67
+      |vpiName:unsigned
+      |vpiVector:1
+      |vpiRange:
+      \_range: , line:23:32, endln:23:50
+        |vpiParent:
+        \_logic_typespec: (unsigned), line:23:28, endln:23:51
+        |vpiSize:8
+        |vpiLeftRange:
+        \_constant: , line:23:32, endln:23:41
+          |vpiParent:
+          \_range: , line:23:32, endln:23:50
+          |vpiDecompile:7
+          |vpiSize:64
+          |UINT:7
+          |vpiConstType:9
+        |vpiRightRange:
+        \_constant: , line:23:49, endln:23:50
+          |vpiParent:
+          \_range: , line:23:32, endln:23:50
           |vpiDecompile:0
           |vpiSize:64
           |UINT:0
@@ -133425,6 +133522,14 @@ design: (adder)
         \_part_select: (work@adder.add1.fin), line:23:28, endln:23:51
           |vpiParent:
           \_operation: , line:23:11, endln:23:52
+          |vpiTypespec:
+          \_ref_typespec: (work@adder.add1.fin.unsigned)
+            |vpiParent:
+            \_part_select: (work@adder.add1.fin), line:23:28, endln:23:51
+            |vpiName:unsigned
+            |vpiFullName:work@adder.add1.fin.unsigned
+            |vpiActual:
+            \_logic_typespec: (unsigned), line:23:28, endln:23:51
           |vpiName:fin
           |vpiFullName:work@adder.add1.fin
           |vpiActual:

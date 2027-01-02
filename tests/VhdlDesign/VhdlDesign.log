@@ -28,7 +28,7 @@ case_stmt                                             27
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            2740
+constant                                            2752
 cont_assign                                           12
 design                                                 1
 enum_const                                            24
@@ -50,7 +50,7 @@ int_typespec                                          15
 int_var                                              117
 io_decl                                              681
 logic_net                                             43
-logic_typespec                                       401
+logic_typespec                                       407
 logic_var                                            530
 module_inst                                            5
 null_stmt                                              5
@@ -60,11 +60,11 @@ param_assign                                         310
 parameter                                            310
 part_select                                           76
 port                                                  50
-range                                                464
+range                                                470
 real_typespec                                          1
 ref_module                                             2
 ref_obj                                             4057
-ref_typespec                                        2191
+ref_typespec                                        2197
 return_stmt                                          609
 string_typespec                                       83
 struct_net                                             2
@@ -97,7 +97,7 @@ case_stmt                                             48
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            2740
+constant                                            2752
 cont_assign                                           12
 design                                                 1
 enum_const                                            29
@@ -119,7 +119,7 @@ int_typespec                                          15
 int_var                                              217
 io_decl                                             1357
 logic_net                                             43
-logic_typespec                                       401
+logic_typespec                                       407
 logic_var                                            807
 module_inst                                            5
 null_stmt                                              7
@@ -129,11 +129,11 @@ param_assign                                         591
 parameter                                            872
 part_select                                          146
 port                                                  50
-range                                                517
+range                                                523
 real_typespec                                          1
 ref_module                                             2
 ref_obj                                             7606
-ref_typespec                                        4085
+ref_typespec                                        4091
 return_stmt                                         1218
 string_typespec                                       83
 struct_net                                             2
@@ -132106,6 +132106,87 @@ design: (top)
         |vpiSize:64
         |UINT:0
         |vpiConstType:9
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
+    |vpiParent:
+    \_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/VhdlDesign/top.vhd, line:12:1, endln:23:12
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:39:24, endln:39:46
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
+      |vpiSize:8
+      |vpiLeftRange:
+      \_constant: , line:39:24, endln:39:33
+        |vpiParent:
+        \_range: , line:39:24, endln:39:46
+        |vpiDecompile:7
+        |vpiSize:64
+        |UINT:7
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:39:41, endln:39:46
+        |vpiParent:
+        \_range: , line:39:24, endln:39:46
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
+    |vpiParent:
+    \_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/VhdlDesign/top.vhd, line:12:1, endln:23:12
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:39:24, endln:39:46
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
+      |vpiSize:8
+      |vpiLeftRange:
+      \_constant: , line:39:24, endln:39:33
+        |vpiParent:
+        \_range: , line:39:24, endln:39:46
+        |vpiDecompile:15
+        |vpiSize:64
+        |UINT:15
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:39:41, endln:39:46
+        |vpiParent:
+        \_range: , line:39:24, endln:39:46
+        |vpiDecompile:8
+        |vpiSize:64
+        |UINT:8
+        |vpiConstType:9
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:43:16, endln:43:29
+    |vpiParent:
+    \_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/VhdlDesign/top.vhd, line:12:1, endln:23:12
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:43:18, endln:43:28
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:43:16, endln:43:29
+      |vpiSize:8
+      |vpiLeftRange:
+      \_constant: , line:43:18, endln:43:19
+        |vpiParent:
+        \_range: , line:43:18, endln:43:28
+        |vpiDecompile:7
+        |vpiSize:64
+        |UINT:7
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:43:27, endln:43:28
+        |vpiParent:
+        \_range: , line:43:18, endln:43:28
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
   |vpiDefName:work@top
   |vpiLibrary:work
   |vpiNet:
@@ -133023,6 +133104,14 @@ design: (top)
           \_part_select: (work@top.gi.o), line:43:16, endln:43:29
             |vpiParent:
             \_operation: , line:43:16, endln:43:37
+            |vpiTypespec:
+            \_ref_typespec: (work@top.gi.gi.o.std_logic_vector)
+              |vpiParent:
+              \_part_select: (work@top.gi.o), line:43:16, endln:43:29
+              |vpiName:std_logic_vector
+              |vpiFullName:work@top.gi.gi.o.std_logic_vector
+              |vpiActual:
+              \_logic_typespec: (std_logic_vector), line:43:16, endln:43:29
             |vpiName:o
             |vpiFullName:work@top.gi.o
             |vpiActual:
@@ -133243,6 +133332,14 @@ design: (top)
       \_part_select: (work@top.g[0].o), line:39:22, endln:39:47
         |vpiParent:
         \_port: (q), line:39:17, endln:39:47
+        |vpiTypespec:
+        \_ref_typespec: (work@top.u.q.o.std_logic_vector)
+          |vpiParent:
+          \_part_select: (work@top.g[0].o), line:39:22, endln:39:47
+          |vpiName:std_logic_vector
+          |vpiFullName:work@top.u.q.o.std_logic_vector
+          |vpiActual:
+          \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
         |vpiName:o
         |vpiFullName:work@top.g[0].o
         |vpiActual:
@@ -133368,6 +133465,14 @@ design: (top)
       \_part_select: (work@top.g[1].o), line:39:22, endln:39:47
         |vpiParent:
         \_port: (q), line:39:17, endln:39:47
+        |vpiTypespec:
+        \_ref_typespec: (work@top.u.q.o.std_logic_vector)
+          |vpiParent:
+          \_part_select: (work@top.g[1].o), line:39:22, endln:39:47
+          |vpiName:std_logic_vector
+          |vpiFullName:work@top.u.q.o.std_logic_vector
+          |vpiActual:
+          \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
         |vpiName:o
         |vpiFullName:work@top.g[1].o
         |vpiActual:
@@ -133838,6 +133943,87 @@ design: (top)
       \_constant: , line:20:54, endln:20:55
         |vpiParent:
         \_range: , line:20:41, endln:20:55
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
+    |vpiParent:
+    \_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/VhdlDesign/top.vhd, line:12:1, endln:23:12
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:39:24, endln:39:46
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
+      |vpiSize:8
+      |vpiLeftRange:
+      \_constant: , line:39:24, endln:39:33
+        |vpiParent:
+        \_range: , line:39:24, endln:39:46
+        |vpiDecompile:7
+        |vpiSize:64
+        |UINT:7
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:39:41, endln:39:46
+        |vpiParent:
+        \_range: , line:39:24, endln:39:46
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
+    |vpiParent:
+    \_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/VhdlDesign/top.vhd, line:12:1, endln:23:12
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:39:24, endln:39:46
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
+      |vpiSize:8
+      |vpiLeftRange:
+      \_constant: , line:39:24, endln:39:33
+        |vpiParent:
+        \_range: , line:39:24, endln:39:46
+        |vpiDecompile:15
+        |vpiSize:64
+        |UINT:15
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:39:41, endln:39:46
+        |vpiParent:
+        \_range: , line:39:24, endln:39:46
+        |vpiDecompile:8
+        |vpiSize:64
+        |UINT:8
+        |vpiConstType:9
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:43:16, endln:43:29
+    |vpiParent:
+    \_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/VhdlDesign/top.vhd, line:12:1, endln:23:12
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:43:18, endln:43:28
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:43:16, endln:43:29
+      |vpiSize:8
+      |vpiLeftRange:
+      \_constant: , line:43:18, endln:43:19
+        |vpiParent:
+        \_range: , line:43:18, endln:43:28
+        |vpiDecompile:7
+        |vpiSize:64
+        |UINT:7
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:43:27, endln:43:28
+        |vpiParent:
+        \_range: , line:43:18, endln:43:28
         |vpiDecompile:0
         |vpiSize:64
         |UINT:0
@@ -135023,6 +135209,14 @@ design: (top)
           \_part_select: (work@top.g[0].o), line:39:22, endln:39:47
             |vpiParent:
             \_port: (q), line:12:9, endln:12:10
+            |vpiTypespec:
+            \_ref_typespec: (work@top.g[0].g[0].u.q.o.std_logic_vector)
+              |vpiParent:
+              \_part_select: (work@top.g[0].o), line:39:22, endln:39:47
+              |vpiName:std_logic_vector
+              |vpiFullName:work@top.g[0].g[0].u.q.o.std_logic_vector
+              |vpiActual:
+              \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
             |vpiName:o
             |vpiFullName:work@top.g[0].o
             |vpiActual:
@@ -136113,6 +136307,14 @@ design: (top)
           \_part_select: (work@top.g[1].o), line:39:22, endln:39:47
             |vpiParent:
             \_port: (q), line:12:9, endln:12:10
+            |vpiTypespec:
+            \_ref_typespec: (work@top.g[1].g[1].u.q.o.std_logic_vector)
+              |vpiParent:
+              \_part_select: (work@top.g[1].o), line:39:22, endln:39:47
+              |vpiName:std_logic_vector
+              |vpiFullName:work@top.g[1].g[1].u.q.o.std_logic_vector
+              |vpiActual:
+              \_logic_typespec: (std_logic_vector), line:39:22, endln:39:47
             |vpiName:o
             |vpiFullName:work@top.g[1].o
             |vpiActual:
@@ -136857,6 +137059,14 @@ design: (top)
           \_part_select: (work@top.gi.o), line:43:16, endln:43:29
             |vpiParent:
             \_operation: , line:43:16, endln:43:37
+            |vpiTypespec:
+            \_ref_typespec: (work@top.gi.gi.o.std_logic_vector)
+              |vpiParent:
+              \_part_select: (work@top.gi.o), line:43:16, endln:43:29
+              |vpiName:std_logic_vector
+              |vpiFullName:work@top.gi.gi.o.std_logic_vector
+              |vpiActual:
+              \_logic_typespec: (std_logic_vector), line:43:16, endln:43:29
             |vpiName:o
             |vpiFullName:work@top.gi.o
             |vpiActual:

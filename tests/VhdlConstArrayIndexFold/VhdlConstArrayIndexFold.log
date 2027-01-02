@@ -26,7 +26,7 @@ case_stmt                                             21
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            1350
+constant                                            1358
 cont_assign                                           76
 design                                                 1
 enum_const                                            27
@@ -44,7 +44,7 @@ int_var                                               55
 integer_net                                            2
 io_decl                                              157
 logic_net                                             74
-logic_typespec                                       108
+logic_typespec                                       112
 logic_var                                            127
 module_inst                                            2
 null_stmt                                              2
@@ -54,10 +54,10 @@ param_assign                                          95
 parameter                                             95
 part_select                                           30
 port                                                  76
-range                                                178
+range                                                182
 real_typespec                                          1
 ref_obj                                             1220
-ref_typespec                                         777
+ref_typespec                                         781
 return_stmt                                          106
 string_typespec                                       38
 sys_func_call                                         22
@@ -85,7 +85,7 @@ case_stmt                                             42
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            1350
+constant                                            1358
 cont_assign                                           76
 design                                                 1
 enum_const                                            32
@@ -103,7 +103,7 @@ int_var                                              106
 integer_net                                            2
 io_decl                                              309
 logic_net                                             74
-logic_typespec                                       108
+logic_typespec                                       112
 logic_var                                            193
 module_inst                                            2
 null_stmt                                              4
@@ -113,10 +113,10 @@ param_assign                                         150
 parameter                                            205
 part_select                                           56
 port                                                  76
-range                                                214
+range                                                218
 real_typespec                                          1
 ref_obj                                             2219
-ref_typespec                                        1206
+ref_typespec                                        1210
 return_stmt                                          212
 string_typespec                                       38
 sys_func_call                                         44
@@ -39953,6 +39953,61 @@ design: (enumfold)
       |vpiFullName:work@enumfold.t_bit2.bit
       |vpiActual:
       \_bit_typespec: (bit)
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:65:10, endln:65:19
+    |vpiParent:
+    \_module_inst: work@enumfold (work@enumfold), file:${SURELOG_DIR}/tests/VhdlConstArrayIndexFold/dut.vhd, line:18:1, endln:22:5
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:65:12, endln:65:18
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:65:10, endln:65:19
+      |vpiSize:2
+      |vpiLeftRange:
+      \_constant: , line:65:12, endln:65:13
+        |vpiParent:
+        \_range: , line:65:12, endln:65:18
+        |vpiDecompile:4
+        |vpiSize:64
+        |UINT:4
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:65:17, endln:65:18
+        |vpiParent:
+        \_range: , line:65:12, endln:65:18
+        |vpiDecompile:5
+        |vpiSize:64
+        |UINT:5
+        |vpiConstType:9
+      |vhpiIsUpP:1
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:66:10, endln:66:24
+    |vpiParent:
+    \_module_inst: work@enumfold (work@enumfold), file:${SURELOG_DIR}/tests/VhdlConstArrayIndexFold/dut.vhd, line:18:1, endln:22:5
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:66:13, endln:66:23
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:66:10, endln:66:24
+      |vpiSize:2
+      |vpiLeftRange:
+      \_constant: , line:66:13, endln:66:14
+        |vpiParent:
+        \_range: , line:66:13, endln:66:23
+        |vpiDecompile:7
+        |vpiSize:64
+        |UINT:7
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:66:22, endln:66:23
+        |vpiParent:
+        \_range: , line:66:13, endln:66:23
+        |vpiDecompile:6
+        |vpiSize:64
+        |UINT:6
+        |vpiConstType:9
   |vpiDefName:work@enumfold
   |vpiLibrary:work
   |vpiNet:
@@ -42252,6 +42307,14 @@ design: (enumfold)
       \_part_select: (work@enumfold.u), line:65:10, endln:65:19
         |vpiParent:
         \_operation: , line:65:10, endln:65:26
+        |vpiTypespec:
+        \_ref_typespec: (work@enumfold.u.std_logic_vector)
+          |vpiParent:
+          \_part_select: (work@enumfold.u), line:65:10, endln:65:19
+          |vpiName:std_logic_vector
+          |vpiFullName:work@enumfold.u.std_logic_vector
+          |vpiActual:
+          \_logic_typespec: (std_logic_vector), line:65:10, endln:65:19
         |vpiName:u
         |vpiFullName:work@enumfold.u
         |vpiActual:
@@ -42302,6 +42365,14 @@ design: (enumfold)
       \_part_select: (work@enumfold.ud), line:66:10, endln:66:24
         |vpiParent:
         \_operation: , line:66:10, endln:66:31
+        |vpiTypespec:
+        \_ref_typespec: (work@enumfold.ud.std_logic_vector)
+          |vpiParent:
+          \_part_select: (work@enumfold.ud), line:66:10, endln:66:24
+          |vpiName:std_logic_vector
+          |vpiFullName:work@enumfold.ud.std_logic_vector
+          |vpiActual:
+          \_logic_typespec: (std_logic_vector), line:66:10, endln:66:24
         |vpiName:ud
         |vpiFullName:work@enumfold.ud
         |vpiActual:
@@ -44761,6 +44832,61 @@ design: (enumfold)
       |vpiFullName:work@enumfold.t_bit2.bit
       |vpiActual:
       \_bit_typespec: (bit)
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:65:10, endln:65:19
+    |vpiParent:
+    \_module_inst: work@enumfold (work@enumfold), file:${SURELOG_DIR}/tests/VhdlConstArrayIndexFold/dut.vhd, line:18:1, endln:22:5
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:65:12, endln:65:18
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:65:10, endln:65:19
+      |vpiSize:2
+      |vpiLeftRange:
+      \_constant: , line:65:12, endln:65:13
+        |vpiParent:
+        \_range: , line:65:12, endln:65:18
+        |vpiDecompile:4
+        |vpiSize:64
+        |UINT:4
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:65:17, endln:65:18
+        |vpiParent:
+        \_range: , line:65:12, endln:65:18
+        |vpiDecompile:5
+        |vpiSize:64
+        |UINT:5
+        |vpiConstType:9
+      |vhpiIsUpP:1
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:66:10, endln:66:24
+    |vpiParent:
+    \_module_inst: work@enumfold (work@enumfold), file:${SURELOG_DIR}/tests/VhdlConstArrayIndexFold/dut.vhd, line:18:1, endln:22:5
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:66:13, endln:66:23
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:66:10, endln:66:24
+      |vpiSize:2
+      |vpiLeftRange:
+      \_constant: , line:66:13, endln:66:14
+        |vpiParent:
+        \_range: , line:66:13, endln:66:23
+        |vpiDecompile:7
+        |vpiSize:64
+        |UINT:7
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:66:22, endln:66:23
+        |vpiParent:
+        \_range: , line:66:13, endln:66:23
+        |vpiDecompile:6
+        |vpiSize:64
+        |UINT:6
+        |vpiConstType:9
   |vpiDefName:work@enumfold
   |vpiLibrary:work
   |vpiTop:1
@@ -46547,6 +46673,14 @@ design: (enumfold)
       \_part_select: (work@enumfold.u), line:65:10, endln:65:19
         |vpiParent:
         \_operation: , line:65:10, endln:65:26
+        |vpiTypespec:
+        \_ref_typespec: (work@enumfold.u.std_logic_vector)
+          |vpiParent:
+          \_part_select: (work@enumfold.u), line:65:10, endln:65:19
+          |vpiName:std_logic_vector
+          |vpiFullName:work@enumfold.u.std_logic_vector
+          |vpiActual:
+          \_logic_typespec: (std_logic_vector), line:65:10, endln:65:19
         |vpiName:u
         |vpiFullName:work@enumfold.u
         |vpiActual:
@@ -46597,6 +46731,14 @@ design: (enumfold)
       \_part_select: (work@enumfold.ud), line:66:10, endln:66:24
         |vpiParent:
         \_operation: , line:66:10, endln:66:31
+        |vpiTypespec:
+        \_ref_typespec: (work@enumfold.ud.std_logic_vector)
+          |vpiParent:
+          \_part_select: (work@enumfold.ud), line:66:10, endln:66:24
+          |vpiName:std_logic_vector
+          |vpiFullName:work@enumfold.ud.std_logic_vector
+          |vpiActual:
+          \_logic_typespec: (std_logic_vector), line:66:10, endln:66:24
         |vpiName:ud
         |vpiFullName:work@enumfold.ud
         |vpiActual:

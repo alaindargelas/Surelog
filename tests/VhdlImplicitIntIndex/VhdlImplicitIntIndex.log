@@ -27,7 +27,7 @@ case_stmt                                             21
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            1116
+constant                                            1120
 cont_assign                                            8
 design                                                 1
 enum_const                                            21
@@ -46,7 +46,7 @@ int_var                                               65
 integer_net                                            4
 io_decl                                              161
 logic_net                                             18
-logic_typespec                                       102
+logic_typespec                                       104
 logic_var                                            127
 module_inst                                            2
 null_stmt                                              2
@@ -56,10 +56,10 @@ param_assign                                          67
 parameter                                             67
 part_select                                           28
 port                                                  18
-range                                                158
+range                                                160
 real_typespec                                          1
 ref_obj                                             1124
-ref_typespec                                         583
+ref_typespec                                         585
 return_stmt                                          110
 string_typespec                                       38
 sys_func_call                                         22
@@ -88,7 +88,7 @@ case_stmt                                             42
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            1116
+constant                                            1120
 cont_assign                                            8
 design                                                 1
 enum_const                                            26
@@ -107,7 +107,7 @@ int_var                                              116
 integer_net                                            4
 io_decl                                              313
 logic_net                                             18
-logic_typespec                                       102
+logic_typespec                                       104
 logic_var                                            193
 module_inst                                            2
 null_stmt                                              4
@@ -117,10 +117,10 @@ param_assign                                         122
 parameter                                            177
 part_select                                           54
 port                                                  18
-range                                                194
+range                                                196
 real_typespec                                          1
 ref_obj                                             2123
-ref_typespec                                        1012
+ref_typespec                                        1014
 return_stmt                                          216
 string_typespec                                       38
 sys_func_call                                         44
@@ -38875,6 +38875,34 @@ design: (dut)
           |vpiFullName:work@dut.lft.x
           |vpiActual:
           \_io_decl: (x), line:21:17, endln:21:18
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:39:18, endln:39:29
+    |vpiParent:
+    \_module_inst: work@dut (work@dut), file:${SURELOG_DIR}/tests/VhdlImplicitIntIndex/dut.vhd, line:7:1, endln:12:12
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:39:20, endln:39:28
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:39:18, endln:39:29
+      |vpiSize:3
+      |vpiLeftRange:
+      \_constant: , line:39:20, endln:39:22
+        |vpiParent:
+        \_range: , line:39:20, endln:39:28
+        |vpiDecompile:16
+        |vpiSize:64
+        |UINT:16
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:39:26, endln:39:28
+        |vpiParent:
+        \_range: , line:39:20, endln:39:28
+        |vpiDecompile:18
+        |vpiSize:64
+        |UINT:18
+        |vpiConstType:9
+      |vhpiIsUpP:1
   |vpiDefName:work@dut
   |vpiLibrary:work
   |vpiTaskFunc:
@@ -39771,6 +39799,14 @@ design: (dut)
         \_part_select: (work@dut.a), line:39:18, endln:39:29
           |vpiParent:
           \_func_call: (len), line:39:14, endln:39:30
+          |vpiTypespec:
+          \_ref_typespec: (work@dut.a.std_logic_vector)
+            |vpiParent:
+            \_part_select: (work@dut.a), line:39:18, endln:39:29
+            |vpiName:std_logic_vector
+            |vpiFullName:work@dut.a.std_logic_vector
+            |vpiActual:
+            \_logic_typespec: (std_logic_vector), line:39:18, endln:39:29
           |vpiName:a
           |vpiFullName:work@dut.a
           |vpiActual:
@@ -40360,6 +40396,34 @@ design: (dut)
           |vpiFullName:work@dut.lft.x
           |vpiActual:
           \_io_decl: (x), line:21:17, endln:21:18
+  |vpiTypedef:
+  \_logic_typespec: (std_logic_vector), line:39:18, endln:39:29
+    |vpiParent:
+    \_module_inst: work@dut (work@dut), file:${SURELOG_DIR}/tests/VhdlImplicitIntIndex/dut.vhd, line:7:1, endln:12:12
+    |vpiName:std_logic_vector
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:39:20, endln:39:28
+      |vpiParent:
+      \_logic_typespec: (std_logic_vector), line:39:18, endln:39:29
+      |vpiSize:3
+      |vpiLeftRange:
+      \_constant: , line:39:20, endln:39:22
+        |vpiParent:
+        \_range: , line:39:20, endln:39:28
+        |vpiDecompile:16
+        |vpiSize:64
+        |UINT:16
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:39:26, endln:39:28
+        |vpiParent:
+        \_range: , line:39:20, endln:39:28
+        |vpiDecompile:18
+        |vpiSize:64
+        |UINT:18
+        |vpiConstType:9
+      |vhpiIsUpP:1
   |vpiDefName:work@dut
   |vpiLibrary:work
   |vpiTop:1
@@ -41258,6 +41322,14 @@ design: (dut)
         \_part_select: (work@dut.a), line:39:18, endln:39:29
           |vpiParent:
           \_func_call: (len), line:39:14, endln:39:30
+          |vpiTypespec:
+          \_ref_typespec: (work@dut.a.std_logic_vector)
+            |vpiParent:
+            \_part_select: (work@dut.a), line:39:18, endln:39:29
+            |vpiName:std_logic_vector
+            |vpiFullName:work@dut.a.std_logic_vector
+            |vpiActual:
+            \_logic_typespec: (std_logic_vector), line:39:18, endln:39:29
           |vpiName:a
           |vpiFullName:work@dut.a
           |vpiActual:

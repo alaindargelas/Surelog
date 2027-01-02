@@ -26,7 +26,7 @@ case_stmt                                             21
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            2680
+constant                                            2682
 cont_assign                                           12
 design                                                 1
 enum_const                                            21
@@ -43,7 +43,7 @@ int_typespec                                          14
 int_var                                              111
 io_decl                                              679
 logic_net                                             43
-logic_typespec                                       399
+logic_typespec                                       400
 logic_var                                            528
 module_inst                                            5
 null_stmt                                              2
@@ -53,11 +53,11 @@ param_assign                                         303
 parameter                                            303
 part_select                                           71
 port                                                  35
-range                                                459
+range                                                460
 real_typespec                                          1
 ref_module                                             2
 ref_obj                                             3937
-ref_typespec                                        2110
+ref_typespec                                        2111
 return_stmt                                          607
 string_typespec                                       77
 sys_func_call                                        150
@@ -87,7 +87,7 @@ case_stmt                                             42
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            2680
+constant                                            2682
 cont_assign                                           12
 design                                                 1
 enum_const                                            26
@@ -104,7 +104,7 @@ int_typespec                                          14
 int_var                                              210
 io_decl                                             1353
 logic_net                                             43
-logic_typespec                                       399
+logic_typespec                                       400
 logic_var                                            804
 module_inst                                            5
 null_stmt                                              4
@@ -114,11 +114,11 @@ param_assign                                         584
 parameter                                            865
 part_select                                          141
 port                                                  35
-range                                                512
+range                                                513
 real_typespec                                          1
 ref_module                                             2
 ref_obj                                             7471
-ref_typespec                                        4000
+ref_typespec                                        4001
 return_stmt                                         1214
 string_typespec                                       77
 sys_func_call                                        300
@@ -131153,6 +131153,33 @@ design: (adder)
         |vpiSize:64
         |UINT:0
         |vpiConstType:9
+  |vpiTypedef:
+  \_logic_typespec: (unsigned), line:23:28, endln:23:51
+    |vpiParent:
+    \_module_inst: work@adder(rca) (work@adder(rca)), file:${SURELOG_DIR}/tests/VhdlConfigurationPlainEntity/dut.vhd, line:9:1, endln:15:12
+    |vpiName:unsigned
+    |vpiVector:1
+    |vpiRange:
+    \_range: , line:23:32, endln:23:50
+      |vpiParent:
+      \_logic_typespec: (unsigned), line:23:28, endln:23:51
+      |vpiSize:8
+      |vpiLeftRange:
+      \_constant: , line:23:32, endln:23:41
+        |vpiParent:
+        \_range: , line:23:32, endln:23:50
+        |vpiDecompile:7
+        |vpiSize:64
+        |UINT:7
+        |vpiConstType:9
+      |vpiRightRange:
+      \_constant: , line:23:49, endln:23:50
+        |vpiParent:
+        \_range: , line:23:32, endln:23:50
+        |vpiDecompile:0
+        |vpiSize:64
+        |UINT:0
+        |vpiConstType:9
   |vpiDefName:work@adder(rca)
   |vpiLibrary:work
   |vpiNet:
@@ -131555,6 +131582,14 @@ design: (adder)
       \_part_select: (work@adder(rca).fin), line:23:28, endln:23:51
         |vpiParent:
         \_operation: , line:23:11, endln:23:52
+        |vpiTypespec:
+        \_ref_typespec: (work@adder(rca).fin.unsigned)
+          |vpiParent:
+          \_part_select: (work@adder(rca).fin), line:23:28, endln:23:51
+          |vpiName:unsigned
+          |vpiFullName:work@adder(rca).fin.unsigned
+          |vpiActual:
+          \_logic_typespec: (unsigned), line:23:28, endln:23:51
         |vpiName:fin
         |vpiFullName:work@adder(rca).fin
         |vpiActual:

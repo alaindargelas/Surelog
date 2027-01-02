@@ -26,7 +26,7 @@ case_stmt                                             21
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            1128
+constant                                            1130
 cont_assign                                            5
 design                                                 1
 enum_const                                            21
@@ -44,7 +44,7 @@ int_typespec                                          14
 int_var                                               55
 io_decl                                              157
 logic_net                                              7
-logic_typespec                                       111
+logic_typespec                                       112
 logic_var                                            128
 module_inst                                            2
 null_stmt                                              2
@@ -54,11 +54,11 @@ param_assign                                          75
 parameter                                             75
 part_select                                           27
 port                                                   6
-range                                                155
+range                                                156
 real_typespec                                          1
 ref_module                                             1
 ref_obj                                             1058
-ref_typespec                                         549
+ref_typespec                                         550
 return_stmt                                          106
 string_typespec                                       41
 sys_func_call                                         22
@@ -90,7 +90,7 @@ case_stmt                                             42
 class_defn                                             8
 class_typespec                                         3
 class_var                                              3
-constant                                            1128
+constant                                            1130
 cont_assign                                            5
 design                                                 1
 enum_const                                            26
@@ -108,7 +108,7 @@ int_typespec                                          14
 int_var                                              106
 io_decl                                              309
 logic_net                                              7
-logic_typespec                                       111
+logic_typespec                                       112
 logic_var                                            194
 module_inst                                            2
 null_stmt                                              4
@@ -118,11 +118,11 @@ param_assign                                         130
 parameter                                            185
 part_select                                           53
 port                                                   6
-range                                                191
+range                                                192
 real_typespec                                          1
 ref_module                                             1
 ref_obj                                             2057
-ref_typespec                                         978
+ref_typespec                                         979
 return_stmt                                          212
 string_typespec                                       41
 sys_func_call                                         44
