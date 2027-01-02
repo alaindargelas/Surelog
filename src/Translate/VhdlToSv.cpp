@@ -754,6 +754,21 @@ class VhdlToSv::Impl {
   std::map<std::string, std::string> m_specNames;  // of the unit
   std::vector<std::string> m_specs;                // their text
 
+  // A declared array type of no range (type t is array (natural range <>)
+  // of e), of no SystemVerilog typedef.
+  bool unconstrainedArray(const typespec* ts) {
+    if (!declaredType(ts)) return false;
+    if (const array_typespec* a = any_cast<const array_typespec*>(ts))
+      return a->Ranges() == nullptr || a->Ranges()->empty();
+    if (const logic_typespec* l = any_cast<const logic_typespec*>(ts))
+      return (l->Ranges() == nullptr || l->Ranges()->empty()) &&
+             l->VpiVector() && !actualTs(ts->Typedef_alias());
+    if (const bit_typespec* b = any_cast<const bit_typespec*>(ts))
+      return (b->Ranges() == nullptr || b->Ranges()->empty()) &&
+             b->VpiVector() && !actualTs(ts->Typedef_alias());
+    return false;
+  }
+
   // An array type of no range: of a formal, or a function's value, that
   // takes that of its actual.
   static bool unconstrainedTs(const typespec* ts) {
@@ -2527,6 +2542,10 @@ class VhdlToSv::Impl {
         if (a.k == Ty::Vec && b.k == Ty::Vec &&
             !(a.hasWidth && b.hasWidth && a.w == b.w))
           refuse(o, "logical operation on vectors of different lengths");
+        if (a.k == Ty::Arr || b.k == Ty::Arr)
+          refuse(o,
+                 "logical operation on arrays that are not vectors (not "
+                 "translated yet)");
         if (a.k == Ty::Bool) {
           const char* s = op == vpiBitAndOp  ? "&&"
                           : op == vpiBitOrOp ? "||"
@@ -2544,6 +2563,10 @@ class VhdlToSv::Impl {
         if (a.k == Ty::Vec && b.k == Ty::Vec &&
             !(a.hasWidth && b.hasWidth && a.w == b.w))
           refuse(o, "logical operation on vectors of different lengths");
+        if (a.k == Ty::Arr || b.k == Ty::Arr)
+          refuse(o,
+                 "logical operation on arrays that are not vectors (not "
+                 "translated yet)");
         const char* s = op == vpiBitXnorOp   ? "^"
                         : op == vpiBitNandOp ? "&"
                                              : "|";
@@ -3122,7 +3145,41 @@ class VhdlToSv::Impl {
           if (n == "length") return "int'(" + ex(p) + ".len())";
           refuse(x, "attribute '" + n + " of a line");
         }
-        const std::string ps = ex(p);
+        // Of a slice: of its bounds (a part select of SystemVerilog has
+        // no range of its own).
+        if (const part_select* sl = any_cast<const part_select*>(p);
+            sl && !lineTs(objTs(sl->Actual_group())) &&
+            tyOfTs(objTs(sl->Actual_group()), p).k != Ty::Str) {
+          // A slice runs in the direction of its array; bounds the
+          // other way round make it null.
+          const typespec* bts = objTs(sl->Actual_group());
+          const range* br = vecRange(bts);
+          if (const array_typespec* at = any_cast<const array_typespec*>(bts);
+              at && at->Ranges() && !at->Ranges()->empty())
+            br = at->Ranges()->front();
+          if (br == nullptr)
+            refuse(x, "attribute of a slice whose direction is not known");
+          const bool up = br->VhpiIsUpP();
+          int64_t l, r;
+          if (constEval(sl->Left_range(), l) &&
+              constEval(sl->Right_range(), r) && (up ? l > r : l < r))
+            refuse(sl, "null slice");
+          const std::string L = intOperand(sl->Left_range()),
+                            R = intOperand(sl->Right_range());
+          if (n == "left") return "(" + L + ")";
+          if (n == "right") return "(" + R + ")";
+          if (n == "high") return "(" + (up ? R : L) + ")";
+          if (n == "low") return "(" + (up ? L : R) + ")";
+          if (n == "length") {
+            const std::string d =
+                up ? "(" + R + ") - (" + L + ")" : "(" + L + ") - (" + R + ")";
+            return "(" + d + " < 0 ? 0 : " + d + " + 1)";
+          }
+        }
+        // Of an access value: of the value it designates.
+        std::string ps = ex(p);
+        if (const Ty pt = tyOrUnknown(p); pt.k == Ty::Ptr && ptrTs(pt.ts))
+          ps = qualName(pt.ts) + "::chk(" + ps + ").v";
         if (n == "length") return "$size(" + ps + ")";
         if (n == "high") return "$high(" + ps + ")";
         if (n == "low") return "$low(" + ps + ")";
@@ -3332,14 +3389,17 @@ class VhdlToSv::Impl {
          ts->UhdmType() == uhdmunion_typespec ||
          ts->VpiName().find("::") != std::string_view::npos))
       return std::string(ts->VpiName());
-    if (declaredType(ts) && ts->UhdmType() != uhdmlogic_typespec)
+    if (declaredType(ts) && ts->UhdmType() != uhdmlogic_typespec &&
+        !unconstrainedArray(ts))
       return qualName(ts);
-    if (declaredType(ts) && !actualTs(ts->Typedef_alias())) return qualName(ts);
-    if (declaredType(ts)) {
+    if (declaredType(ts) && !actualTs(ts->Typedef_alias()) &&
+        !unconstrainedArray(ts))
+      return qualName(ts);
+    if (declaredType(ts) && !unconstrainedArray(ts)) {
       // A subtype: by its name, unless it is an integer one, whose objects
       // the model holds as vectors.
       const typespec* alias = actualTs(ts->Typedef_alias());
-      if (alias->UhdmType() != uhdmint_typespec) return qualName(ts);
+      if (alias && alias->UhdmType() != uhdmint_typespec) return qualName(ts);
     }
     switch (ts->UhdmType()) {
       case uhdmlogic_typespec: {
@@ -6184,6 +6244,9 @@ class VhdlToSv::Impl {
       case uhdmarray_typespec:
       case uhdmlogic_typespec:
       case uhdmbit_typespec: {
+        // An unconstrained array type: no SystemVerilog type; an object of
+        // a constrained subtype of it is of its own structure.
+        if (unconstrainedArray(ts)) return "";
         // svType names the declared type; write its structure.
         m_declared[ts] = false;
         std::string s = decl(ts, ts, n);
