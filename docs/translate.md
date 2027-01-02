@@ -345,6 +345,23 @@ refusal of that unit ("internal error of the translator"), not a crash.
     each value;
   - an access type declared in a subprogram: a class cannot be declared in
     a function, so the class would have to move to the module.
+- **Unconstrained array types** (Surelog #5056). `type t is array
+  (natural range <>) of e` gets no SystemVerilog type. An object or a
+  subtype of a constrained subtype of it (`t(1 to 6)`) takes its own
+  structure.
+  - An attribute of a slice (`v(2 to 4)'low`) uses the slice's bounds in
+    the direction of its array, since a SystemVerilog part select has no
+    range of its own. A null slice of static bounds is refused, as
+    elsewhere.
+  - An attribute of an access value (`h'high`) is of the value it
+    designates.
+  - Not yet:
+    - a logical operation on arrays that are not vectors (`array of
+      boolean`). These were translated before, to SystemVerilog that
+      truncated `nand` and `nor` to one bit;
+    - ports and record elements of an unconstrained type, which take the
+      range of the actual, per instance;
+    - arrays of an unconstrained element type (VHDL-2008).
 - **Characters and scalar attributes** (Surelog #5056).
   - A `character` is a `byte unsigned`: its position in ISO 8859-1. A
     character literal is its position (`8'd97`). An array of characters

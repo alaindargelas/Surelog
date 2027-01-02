@@ -372,6 +372,15 @@ TEST(Translator, Vhd2SvNamedRefusals) {
     const char* error;
   };
   const Case cases[] = {
+      // A logical operation on arrays of booleans (of no SystemVerilog
+      // operator on unpacked arrays).
+      {"la.vhd",
+       "entity la is\nend;\narchitecture t of la is\nbegin\n  process\n"
+       "    type ab is array (positive range <>) of boolean;\n"
+       "    variable x, y : ab(1 to 2);\n  begin\n    x := x and y;\n"
+       "    wait;\n  end process;\nend;\n",
+       "la.vhd:9:10: Cannot translate into the target language: logical "
+       "operation on arrays that are not vectors (not translated yet)"},
       // A variable of a process named as a type of the architecture:
       // SystemVerilog has one name space of a module's types and objects.
       {"vt.vhd",
@@ -5207,4 +5216,26 @@ TEST(Translator, Vhd2SvCharTestbench) {
     ASSERT_TRUE(fs::exists(out / f)) << log;
     EXPECT_EQ(readFile(out / f), readFile(src / "expected" / f));
   }
+}
+
+// An unconstrained array type (Surelog #5056) has no SystemVerilog type:
+// an object of a constrained subtype of it is of its own structure.  An
+// attribute of a slice is of the slice's bounds (a part select has no
+// range of its own); of an access value, of the value it designates.
+TEST(Translator, UnconstrainedArrayTypes) {
+  const fs::path d = scratch();
+  std::string sv;
+  std::string log = vhd2sv(
+      d, "ua.vhd",
+      "entity ua is\nend;\narchitecture t of ua is\nbegin\n  process\n"
+      "    type mem is array (integer range <>) of integer;\n"
+      "    subtype m6 is mem(1 to 6);\n    type link is access m6;\n"
+      "    variable v : mem(0 to 3);\n    variable h : link := new m6;\n"
+      "    variable k : integer;\n  begin\n"
+      "    k := v(1 to 2)'low + h'high;\n    wait;\n  end process;\nend;\n",
+      sv);
+  for (const char* want : {"  typedef int m6 [1:6];\n", "  int v [0:3] = ",
+                           "    k = ((1) + $high(link::chk(h).v));\n"})
+    EXPECT_NE(sv.find(want), std::string::npos) << want << "\n" << sv << log;
+  EXPECT_EQ(sv.find("typedef int mem"), std::string::npos) << sv;
 }
