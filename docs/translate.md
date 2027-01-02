@@ -396,8 +396,27 @@ refusal of that unit ("internal error of the translator"), not a crash.
   - Refused by name: a process variable with the name of a type of the
     unit. SystemVerilog has one name space for a module's types and
     objects, while in VHDL the variable hides the type.
-  - Not yet: range checks of assignments to a subtype (VHDL's error when
-    a value leaves the subtype's range), which apply beyond characters.
+  - Not yet: the range check of an assignment to a character or
+    enumeration subtype. The model keeps no range for such a subtype.
+- **Run-time checks** (Surelog #5056). VHDL stops a simulation on these
+  errors. The SystemVerilog calls a function that stops with a `$fatal` at
+  the same point; without the check it would go on with a wrong value:
+  - an assignment to an object of an integer subtype (`natural`,
+    `positive`, `range 1 to 10`), or a conversion to one (`t(i)`, `t(r)`),
+    against the subtype's range (`vhd2sv_in_range`);
+  - the index of an element of an array, a vector or a string, against the
+    array's range, when that range is static;
+  - the divisor of `/`, `mod` and `rem` of integers, times and reals
+    (`vhd2sv_div_i`, `vhd2sv_div_t`, `vhd2sv_div_r`).
+  - There is no check of a static value within the range, of an object of
+    the same subtype, of a static divisor other than 0, or of an index that
+    is a loop variable whose static range lies within the array's.
+  - Not yet:
+    - an integer subtype held as a vector of its width (a signal `integer
+      range 0 to 7`), whose range the model does not keep;
+    - a slice's bounds;
+    - a signal assignment with a delay;
+    - the initial value of an object.
 - **Variables of a combinational process.** A VHDL variable keeps its value
   from one run of its process to the next; tools read an `always_comb` as
   logic, and the initializer of a variable declared in it runs once. So a

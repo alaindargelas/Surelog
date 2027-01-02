@@ -2446,18 +2446,22 @@ class VhdlToSv::Impl {
         // operator (a time / an integer truncates, as VHDL's).
         // A time by a real: in double, rounded to the femtosecond, a half
         // away from 0 (nvc's; SystemVerilog's conversion, 6.24.1).
+        const bool div = op == vpiDivOp || op == vpiModOp || op == vpiVhdlModOp;
+        auto den = [&](const std::string& v) {
+          return div ? divisor(ops.at(1), v) : v;
+        };
         if (t.k == Ty::Time &&
             (tyOf(ops.at(0)).k == Ty::Real || tyOf(ops.at(1)).k == Ty::Real)) {
           auto side = [&](const any* y) {
             return tyOf(y).k == Ty::Time ? "real'(" + ex(y) + ")" : ex(y);
           };
           return "longint'(" + side(ops.at(0)) + " " + s + " " +
-                 side(ops.at(1)) + ")";
+                 den(side(ops.at(1))) + ")";
         }
         // mod of times: of the sign of the right operand; rem (%), of the
         // left, as SystemVerilog's.
         if (t.k == Ty::Time && op == vpiVhdlModOp) {
-          const std::string a = ex(ops.at(0)), b = ex(ops.at(1));
+          const std::string a = ex(ops.at(0)), b = den(ex(ops.at(1)));
           return "(((" + a + " % " + b + ") + " + b + ") % " + b + ")";
         }
         // A real by a universal integer (T'POS(x) * 2.0): the integer a
@@ -2465,22 +2469,27 @@ class VhdlToSv::Impl {
         if (t.k == Ty::Real &&
             (tyOf(ops.at(0)).k == Ty::Int || tyOf(ops.at(1)).k == Ty::Int)) {
           auto side = [&](const any* y) {
-            return tyOf(y).k == Ty::Int ? "real'(" + intOperand(y) + ")"
-                                        : ex(y);
+            const std::string v = tyOf(y).k == Ty::Int ? intOperand(y) : ex(y);
+            const std::string d = y == ops.at(1) ? den(v) : v;
+            return tyOf(y).k == Ty::Int ? "real'(" + d + ")" : d;
           };
           return "(" + side(ops.at(0)) + " " + s + " " + side(ops.at(1)) + ")";
         }
-        if (t.k == Ty::Time || t.k == Ty::Real) return binary(o, s);
+        auto quotient = [&]() {
+          return "(" + intOperand(ops.at(0)) + " " + s + " " +
+                 den(intOperand(ops.at(1))) + ")";
+        };
+        if (t.k == Ty::Time || t.k == Ty::Real) return quotient();
         // A time / a time: the 64-bit quotient, an integer (an int where
         // it is assigned).
-        if (t.k == Ty::Int && tyOf(ops.at(0)).k == Ty::Time)
-          return binary(o, s);
+        if (t.k == Ty::Int && tyOf(ops.at(0)).k == Ty::Time) return quotient();
         if (t.k == Ty::Int) {
           if (op == vpiVhdlModOp) {
-            std::string a = intOperand(ops.at(0)), b = intOperand(ops.at(1));
+            std::string a = intOperand(ops.at(0)),
+                        b = den(intOperand(ops.at(1)));
             return "(((" + a + " % " + b + ") + " + b + ") % " + b + ")";
           }
-          return binary(o, s);
+          return quotient();
         }
         if (op == vpiVhdlModOp && t.sign) refuse(o, "mod of signed vectors");
         return sizeCast(t.w, binary(o, s).substr(0));
@@ -2616,13 +2625,15 @@ class VhdlToSv::Impl {
           if (tt.numeric && tt.sign) return "$signed(" + ex(ops.at(0)) + ")";
           return "$unsigned(" + ex(ops.at(0)) + ")";
         }
+        if (tt.k == Ty::Int && inner.k == Ty::Int && !tt.rangedInt)
+          return rangeChecked(to, ops.at(0), intOperand(ops.at(0)));
         if (tt.k == Ty::Int && inner.k == Ty::Int) return intOperand(ops.at(0));
         // REAL(i), exact; INTEGER(r), to the nearest, a half away from 0
         // (LRM 9.3.6), as SystemVerilog's cast (6.24.1).
         if (tt.k == Ty::Real && inner.k == Ty::Int)
           return "real'(" + intOperand(ops.at(0)) + ")";
         if (tt.k == Ty::Int && inner.k == Ty::Real)
-          return "int'(" + ex(ops.at(0)) + ")";
+          return rangeChecked(to, ops.at(0), "int'(" + ex(ops.at(0)) + ")");
         // An integer as a numeric vector of a known length: its low bits,
         // as std_logic_arith's comparison with an integer reads it
         // (CONV_SIGNED(R, L'length + 1), the builder's conversion).
@@ -3032,10 +3043,11 @@ class VhdlToSv::Impl {
         const any* a = b->Actual_group();
         if (a == nullptr) refuse(x, "index of an unresolved name");
         // Of a string: of the byte its index is from the left.
+        const std::string i = indexChecked(a, objTs(a), b->VpiIndex());
         if (tyOfTs(objTs(a), x).k == Ty::Str)
-          return declName(a) + "[(" + intOperand(b->VpiIndex()) + ") - " +
+          return declName(a) + "[(" + i + ") - " +
                  std::to_string(strLeft(b, a)) + "]";
-        return declName(a) + "[" + intOperand(b->VpiIndex()) + "]";
+        return declName(a) + "[" + i + "]";
       }
       case uhdmpart_select: {
         const part_select* p = any_cast<const part_select*>(x);
@@ -3201,6 +3213,146 @@ class VhdlToSv::Impl {
     if (const ref_typespec* r = any_cast<const ref_typespec*>(p))
       return actualTs(r);
     return p ? objTs(target(p)) : nullptr;
+  }
+
+  // The range of an integer subtype narrower than INTEGER: its low and
+  // high bounds, and their values when static (`lv`, `hv`). False for
+  // INTEGER, for a subtype held as a vector (of its width, not its range),
+  // and for a range not known.
+  struct IntRange {
+    std::string lo, hi;
+    bool isStatic = false;
+    int64_t lv = 0, hv = 0;
+  };
+  bool intRange(const typespec* ts, IntRange& r) {
+    const int_typespec* it = any_cast<const int_typespec*>(ts);
+    if (it == nullptr) return false;
+    if (it->Ranges() == nullptr || it->Ranges()->empty()) {
+      if (declaredType(ts)) return false;
+      const std::string n = lower(ts->VpiName());
+      if (n != "natural" && n != "positive") return false;
+      r.lo = n == "natural" ? "0" : "1";
+      r.hi = "2147483647";
+      r.isStatic = true;
+      r.lv = n == "natural" ? 0 : 1;
+      r.hv = INT32_MAX;
+      return true;
+    }
+    const range* rg = it->Ranges()->front();
+    const bool down = !rg->VhpiIsUpP();
+    const expr* l = down ? rg->Right_expr() : rg->Left_expr();
+    const expr* h = down ? rg->Left_expr() : rg->Right_expr();
+    r.isStatic = constEval(l, r.lv) && constEval(h, r.hv);
+    if (r.isStatic) {
+      // Of bounds past INTEGER's (the 64-bit universal integers of
+      // INTEGER'HIGH), INTEGER's: the values are ints.
+      r.lv = std::max<int64_t>(r.lv, INT32_MIN);
+      r.hv = std::min<int64_t>(r.hv, INT32_MAX);
+      if (r.lv == INT32_MIN && r.hv == INT32_MAX) return false;
+      r.lo = std::to_string(r.lv);
+      r.hi = std::to_string(r.hv);
+      return true;
+    }
+    // Bounds that cannot be written (an attribute of a type): not checked.
+    try {
+      r.lo = intOperand(l);
+      r.hi = intOperand(h);
+    } catch (const Refusal&) {
+      return false;
+    }
+    return true;
+  }
+
+  // A value `v` of `x` that takes the integer subtype `ts` (assigned to an
+  // object of it, converted to it): checked against the subtype's range,
+  // an error out of it (LRM 14.7.3.1, 10.6.2.1). Not of a static value in
+  // the range, nor of an object of that subtype.
+  std::string rangeChecked(const typespec* ts, const any* x,
+                           const std::string& v) {
+    IntRange r;
+    if (!intRange(ts, r)) return v;
+    if (int64_t n; r.isStatic && constEval(x, n) && n >= r.lv && n <= r.hv)
+      return v;
+    if (const ref_obj* ro = any_cast<const ref_obj*>(x))
+      if (const typespec* xt = objTs(target(ro)); xt == ts) return v;
+    // A conversion to the subtype: checked by the conversion.
+    if (const operation* o = any_cast<const operation*>(x);
+        o && o->VpiOpType() == vpiCastOp && actualTs(o->Typespec()) == ts)
+      return v;
+    m_rangeFn = true;
+    return "vhd2sv_in_range(" + v + ", " + r.lo + ", " + r.hi + ")";
+  }
+
+  // The index `idx` of an element of the array, vector or string `a`:
+  // checked against the array's index range, an error out of it (LRM
+  // 8.4). Not of a static index, nor of an object of a subtype within the
+  // range; of an array whose range is not static, not checked.
+  std::string indexChecked(const any* a, const typespec* ts, const any* idx) {
+    const std::string v = intOperand(idx);
+    if (int64_t n; constEval(idx, n)) return v;
+    int64_t lo = 0, hi = 0;
+    std::string hiText;
+    const range* rg = nullptr;
+    if (lineTs(ts)) {
+      lo = 1;
+      hiText = declName(a) + ".len()";
+    } else if (const string_typespec* st =
+                   any_cast<const string_typespec*>(ts)) {
+      if (st->Ranges() && st->Ranges()->size() == 1) rg = st->Ranges()->front();
+    } else if (const array_typespec* at = any_cast<const array_typespec*>(ts)) {
+      if (at->Ranges() && at->Ranges()->size() == 1) rg = at->Ranges()->front();
+    } else {
+      rg = vecRange(ts);
+    }
+    if (hiText.empty()) {
+      if (rg == nullptr || !constEval(rg->Left_expr(), lo) ||
+          !constEval(rg->Right_expr(), hi))
+        return v;
+      if (lo > hi) std::swap(lo, hi);
+      hiText = std::to_string(hi);
+      if (const ref_obj* ro = any_cast<const ref_obj*>(idx)) {
+        if (auto it = m_loopRange.find(target(ro)); it != m_loopRange.end() &&
+                                                    it->second.first >= lo &&
+                                                    it->second.second <= hi)
+          return v;
+        IntRange r;
+        if (const any* o = target(ro); o && intRange(objTs(o), r) &&
+                                       r.isStatic && r.lv >= lo && r.hv <= hi)
+          return v;
+      }
+    }
+    m_rangeFn = true;
+    return "vhd2sv_in_range(" + v + ", " + std::to_string(lo) + ", " + hiText +
+           ")";
+  }
+
+  // The divisor `v` of `y` of a division, mod or rem: checked not 0 (an
+  // error, LRM 9.2.7), unless a static value other than 0.
+  std::string divisor(const any* y, const std::string& v) {
+    if (int64_t n; constEval(y, n) && n != 0) return v;
+    const Ty t = tyOf(y);
+    if (t.k == Ty::Real) {
+      // A real literal other than 0.0.
+      if (const constant* c = any_cast<const constant*>(y);
+          c && c->VpiConstType() == vpiRealConst) {
+        std::string d;
+        for (char ch : c->VpiDecompile())
+          if (ch != '_') d += ch;
+        if (d.find('#') == std::string::npos &&
+            d.find_first_of("123456789") < d.find_first_of("eE"))
+          return v;
+      }
+      m_divFns |= kDivR;
+      return "vhd2sv_div_r(" + v + ")";
+    }
+    if (t.k == Ty::Time) {
+      if (int64_t fs; timeEval(y, fs) && fs != 0) return v;
+      m_divFns |= kDivT;
+      return "vhd2sv_div_t(" + v + ")";
+    }
+    if (t.k != Ty::Int) return v;
+    m_divFns |= kDivI;
+    return "vhd2sv_div_i(" + v + ")";
   }
 
   // T'POS(x), T'VAL(n), T'SUCC(x), T'PRED(x), T'LEFTOF(x), T'RIGHTOF(x) of a
@@ -3658,6 +3810,9 @@ class VhdlToSv::Impl {
         const any* tgt = target(a->Lhs());
         Ty lt = tyOf(a->Lhs());
         std::string rhs = ex(a->Rhs(), &lt);
+        if (lt.k == Ty::Int && !lt.rangedInt &&
+            a->Lhs()->UhdmType() == uhdmref_obj)
+          rhs = rangeChecked(objTs(tgt), a->Rhs(), rhs);
         if (lt.rangedInt && tyOf(a->Rhs()).k == Ty::Int &&
             !tyOf(a->Rhs()).rangedInt && lt.hasWidth)
           rhs = sizeCast(lt.w, rhs);
@@ -3756,6 +3911,27 @@ class VhdlToSv::Impl {
             refuse(s, "loop whose body writes " + declName(b) +
                           ", a variable of its range (VHDL evaluates the "
                           "range once)");
+        // A static range: the loop variable's values, for index checks.
+        // (Of a range of the direction known at run time: `i >= l && i <=
+        // r`.)
+        if (const operation* c = any_cast<const operation*>(f->VpiCondition());
+            c && c->Operands() && c->Operands()->size() == 2) {
+          int64_t a = 0, b = 0;
+          const operation* c0 =
+              any_cast<const operation*>(c->Operands()->at(0));
+          const operation* c1 =
+              any_cast<const operation*>(c->Operands()->at(1));
+          if (c->VpiOpType() == vpiLogAndOp && c0 && c1 && c0->Operands() &&
+              c1->Operands() && c0->Operands()->size() == 2 &&
+              c1->Operands()->size() == 2) {
+            if (constEval(c0->Operands()->at(1), a) &&
+                constEval(c1->Operands()->at(1), b))
+              m_loopRange[va] = {std::min(a, b), std::max(a, b)};
+          } else if (constEval(init->Rhs(), a) &&
+                     constEval(c->Operands()->at(1), b)) {
+            m_loopRange[va] = {std::min(a, b), std::max(a, b)};
+          }
+        }
         ind(out, depth);
         out += "for (int " + v + " = " + intOperand(init->Rhs()) + "; " +
                condition(f->VpiCondition()) + "; " + v + " = " +
@@ -6786,6 +6962,7 @@ class VhdlToSv::Impl {
     m_ptrTypes.clear();
     m_ptrAfter.clear();
     m_rangeFn = false;
+    m_divFns = 0;
     m_specs.clear();
     m_specNames.clear();
     struct Reset {
@@ -6844,6 +7021,7 @@ class VhdlToSv::Impl {
     if (m_upper) out += kUpperFn;
     if (m_textio) out += kTextioFns;
     if (m_rangeFn) out += kRangeFn;
+    divFns(out);
     for (const Item& i : items) out += i.text;
     for (const std::string& sp : m_specs) out += sp;
     return out + "endpackage\n";
@@ -6858,6 +7036,7 @@ class VhdlToSv::Impl {
     m_ptrTypes.clear();
     m_ptrAfter.clear();
     m_rangeFn = false;
+    m_divFns = 0;
     m_specs.clear();
     m_specNames.clear();
     m_moduleTypes.clear();
@@ -7234,6 +7413,7 @@ class VhdlToSv::Impl {
     if (m_upper) out += kUpperFn;
     if (m_textio) out += kTextioFns;
     if (m_rangeFn) out += kRangeFn;
+    divFns(out);
     for (const Item& i : items) out += i.text;
     for (const std::string& sp : m_specs) out += sp;
     return out + "endmodule\n";
@@ -7312,6 +7492,31 @@ class VhdlToSv::Impl {
   bool m_upper = false;                   // the unit declares vhd2sv_upper
   bool m_textio = false;                  // the unit declares kTextioFns
   bool m_rangeFn = false;                 // the unit declares kRangeFn
+  // The divisor checks the unit declares: kDivI, kDivT, kDivR.
+  enum { kDivI = 1, kDivT = 2, kDivR = 4 };
+  int m_divFns = 0;
+  // The loop variables of a static range: their lowest and highest values.
+  std::map<const any*, std::pair<int64_t, int64_t>> m_loopRange;
+  void divFns(std::string& out) const {
+    static constexpr const char* kFns[] = {
+        R"(  function automatic int vhd2sv_div_i(input int d);
+    if (d == 0) $fatal(1, "division by zero");
+    return d;
+  endfunction
+)",
+        R"(  function automatic longint vhd2sv_div_t(input longint d);
+    if (d == 0) $fatal(1, "division by zero");
+    return d;
+  endfunction
+)",
+        R"(  function automatic real vhd2sv_div_r(input real d);
+    if (d == 0.0) $fatal(1, "division by zero");
+    return d;
+  endfunction
+)"};
+    for (int k = 0; k < 3; k++)
+      if (m_divFns & (1 << k)) out += kFns[k];
+  }
   // A value of a scalar type T'VAL, T'SUCC... give: an error out of the
   // range of T (LRM 16.2.2).
   static constexpr const char* kRangeFn =

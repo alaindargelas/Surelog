@@ -5,6 +5,10 @@ module tb (
   timeunit 1fs;
   timeprecision 1fs;
   logic vhd2sv_tick = 1'b0;
+  function automatic int vhd2sv_in_range(input int v, input int lo, input int hi);
+    if (v < lo || v > hi) $fatal(1, "value %0d outside of range %0d to %0d", v, lo, hi);
+    return v;
+  endfunction
   localparam longint PERIOD = 64'sd10000000;
   localparam longint HALF = (PERIOD / 2);
   typedef enum logic [1:0] {Idle, Run, Done} state;
@@ -30,7 +34,7 @@ module tb (
   always begin
     if ((clk === 1'b1))
       begin
-        ticks <= (ticks + 1);
+        ticks <= vhd2sv_in_range((ticks + 1), 0, 2147483647);
       end
     @(clk);
   end
@@ -49,7 +53,7 @@ module tb (
     t1 = longint'($time);
     $display("elapsed %0d fs = %0d ps", (t1 - t0), ((t1 - t0) / 64'sd1000));
     r = ((real'(i) / 2.0) + 0.125);
-    n = int'((r * 4.0));
+    n = vhd2sv_in_range(int'((r * 4.0)), 0, 2147483647);
     $display("r %.15g n %0d rounded 3 -3", r, n);
     $display("scaled %0d fs %0d fs %0d fs", longint'(real'(PERIOD) * 0.25), longint'(real'(64'sd3) * 0.5), (((t0 - t1) < 0) ? -(t0 - t1) : (t0 - t1)));
     level <= ((level * 3.0) - 1.0);

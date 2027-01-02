@@ -5355,3 +5355,37 @@ TEST(Translator, UnconstrainedArrayTypes) {
     EXPECT_NE(sv.find(want), std::string::npos) << want << "\n" << sv << log;
   EXPECT_EQ(sv.find("typedef int mem"), std::string::npos) << sv;
 }
+
+// VHDL's errors of a value out of its subtype: an assignment to an object
+// of an integer subtype, a conversion to one, an index out of its array's
+// range and a division by zero are checked and $fatal as the VHDL
+// simulator stops. A static value in range, an object of the same subtype
+// and a loop variable of a static range within the array are not checked.
+TEST(Translator, RangeChecks) {
+  const fs::path d = scratch();
+  std::string sv;
+  std::string log = vhd2sv(
+      d, "rc.vhd",
+      "entity rc is\nend;\narchitecture t of rc is\nbegin\n  process\n"
+      "    type mc is range 0 to 7;\n    subtype sm is integer range 1 to 5;\n"
+      "    type arr is array (1 to 4) of integer;\n"
+      "    variable a : arr := (1, 2, 3, 4);\n    variable m : mc;\n"
+      "    variable s, s2 : sm := 2;\n    variable n : natural := 3;\n"
+      "    variable i : integer := 7;\n    variable r : real := 2.0;\n"
+      "  begin\n    s := 4;\n    s := s2;\n    m := mc(i);\n    s := i;\n"
+      "    n := i - 9;\n    i := i / n;\n    i := i mod 3;\n"
+      "    r := 1.0 / r;\n    a(i) := 5;\n"
+      "    for j in 1 to 4 loop\n      i := i + a(j);\n    end loop;\n"
+      "    wait;\n  end process;\nend;\n",
+      sv);
+  for (const char* want :
+       {"    s = 4;\n", "    s = s2;\n", "    m = vhd2sv_in_range(i, 0, 7);\n",
+        "    s = vhd2sv_in_range(i, 1, 5);\n",
+        "    n = vhd2sv_in_range((i - 9), 0, 2147483647);\n",
+        "    i = (i / vhd2sv_div_i(n));\n", "    i = (((i % 3) + 3) % 3);\n",
+        "    r = (1.0 / vhd2sv_div_r(r));\n",
+        "    a[vhd2sv_in_range(i, 1, 4)] = 5;\n", "i = (i + a[j]);\n",
+        "function automatic int vhd2sv_div_i(input int d);\n",
+        "if (d == 0.0) $fatal(1, \"division by zero\");\n"})
+    EXPECT_NE(sv.find(want), std::string::npos) << want << "\n" << sv << log;
+}

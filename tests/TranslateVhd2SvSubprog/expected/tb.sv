@@ -12,6 +12,10 @@ module tb
 );
   timeunit 1fs;
   timeprecision 1fs;
+  function automatic int vhd2sv_in_range(input int v, input int lo, input int hi);
+    if (v < lo || v > hi) $fatal(1, "value %0d outside of range %0d to %0d", v, lo, hi);
+    return v;
+  endfunction
   typedef struct packed {
     int a;
     logic b;
@@ -125,7 +129,7 @@ module tb
     int r = b;
     for (int i = 3; ((i >= 0) && (i <= 3)); i = (i + (1'b0 ? 1 : -1)))
       begin
-        if ((a[i] === 1'b1))
+        if ((a[vhd2sv_in_range(i, 0, 3)] === 1'b1))
           begin
             r = (r + 1);
           end
@@ -136,7 +140,7 @@ module tb
     logic [3:0] r = '0;
     for (int i = 3; ((i >= 0) && (i <= 3)); i = (i + (1'b0 ? 1 : -1)))
       begin
-        r[i] = x[((3 + 0) - i)];
+        r[i] = x[vhd2sv_in_range(((3 + 0) - i), 0, 3)];
       end
     return r;
   endfunction
@@ -144,7 +148,7 @@ module tb
     logic [0:7] r = '0;
     for (int i = 0; ((i >= 0) && (i <= 7)); i = (i + (1'b1 ? 1 : -1)))
       begin
-        r[i] = x[((0 + 7) - i)];
+        r[i] = x[vhd2sv_in_range(((0 + 7) - i), 0, 7)];
       end
     return r;
   endfunction
