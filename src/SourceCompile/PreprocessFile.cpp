@@ -974,6 +974,22 @@ std::pair<bool, std::string> PreprocessFile::evaluateMacro_(
     }
   }
 
+  // The `" that opens a string of the body is marked, in a token of its own
+  // before the quote (a formal that is the whole string is still between
+  // two quote tokens); the mark goes after the quote in the joined body.
+  {
+    std::vector<std::string> marked;
+    marked.reserve(body_tokens.size());
+    bool open = false;
+    for (std::string& tok : body_tokens) {
+      if (tok == "`\"") {
+        if (!open) marked.emplace_back(1, StringExpandMark);
+        open = !open;
+      }
+      marked.push_back(std::move(tok));
+    }
+    body_tokens = std::move(marked);
+  }
   StringUtils::replaceInTokenVector(body_tokens, "`\"", "\"");
   StringUtils::replaceInTokenVector(body_tokens, "`\\`\"", "\\\"");
 
@@ -1154,6 +1170,11 @@ std::pair<bool, std::string> PreprocessFile::evaluateMacro_(
   for (const auto& token : body_tokens) {
     body += token;
   }
+  for (size_t m = body.find(StringExpandMark);
+       m != std::string::npos && m + 1 < body.size();
+       m = body.find(StringExpandMark, m + 2)) {
+    if (body[m + 1] == '"') std::swap(body[m], body[m + 1]);
+  }
   if (!actual_args.empty() && formal_args.empty()) {
     // The macro declares no formal arguments, so the parenthesized text that
     // follows it is not an argument list: it is ordinary source text that has
@@ -1281,6 +1302,9 @@ std::pair<bool, std::string> PreprocessFile::evaluateMacro_(
     result = body_short;
     found = true;
   }
+  // A marked string that its preprocessing did not see as one.
+  result.erase(std::remove(result.begin(), result.end(), StringExpandMark),
+               result.end());
   return std::make_pair(found, result);
 }
 

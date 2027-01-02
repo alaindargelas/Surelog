@@ -78,8 +78,31 @@ TEST(PreprocessTest, BackslashInStringWithMacro) {
   PreprocessHarness harness;
   EXPECT_EQ(harness.preprocess("$display(\"a [\\\\]^_`abc{|}~ b\");\n"),
             "$display(\"a [\\\\]^_`abc{|}~ b\");\n");
+  // A string literal is as written, its macro too (IEEE 1800-2023 22.5.1);
+  // a string a macro body builds with `" expands it.
   EXPECT_EQ(harness.preprocess("`define M m\n$display(\"\\\\q~S `M\");\n"),
+            "$display(\"\\\\q~S `M\");\n");
+  EXPECT_EQ(harness.preprocess(
+                "`define M m\n`define D `\"\\\\q~S `M`\"\n$display(`D);\n"),
             "$display(\"\\\\q~S m\");\n");
+}
+
+// Surelog #5081: a macro inside a string literal is not substituted, in the
+// source or in a macro body, and a formal is substituted only in a string
+// built with `".
+TEST(PreprocessTest, MacroInStringLiteral) {
+  PreprocessHarness harness;
+  EXPECT_EQ(harness.preprocess("`define HI Hello\n$display(\"`HI, w\");\n"),
+            "$display(\"`HI, w\");\n");
+  EXPECT_EQ(harness.preprocess(
+                "`define HI Hello\n`define LO \"`HI, w\"\n$display(`LO);\n"),
+            "$display(\"`HI, w\");\n");
+  EXPECT_EQ(harness.preprocess("`define H(x) \"x, w\"\n$display(`H(a));\n"),
+            "$display(\"x, w\");\n");
+  EXPECT_EQ(
+      harness.preprocess(
+          "`define HI Hello\n`define Q(x) `\"x `HI`\"\n$display(`Q(a));\n"),
+      "$display(\"a Hello\");\n");
 }
 
 TEST(PreprocessTest, PreprocessSingleParameterExpansion) {

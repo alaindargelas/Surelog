@@ -1,0 +1,258 @@
+[INF:CM0023] Creating log file "${SURELOG_DIR}/build/regression/MacroInString/slpp_all/surelog.log".
+[WRN:PP0113] ${SURELOG_DIR}/tests/MacroInString/dut.sv:6:9: Unused macro argument "x".
+AST_DEBUG_BEGIN
+LIB:  work
+FILE: ${SURELOG_DIR}/tests/MacroInString/dut.sv
+n<> u<0> t<_INVALID_> f<0> l<0:0>
+n<> u<1> t<Null_rule> p<78> s<77> l<9:1> el<4:6>
+n<module> u<2> t<Module_keyword> p<4> s<3> l<9:1> el<9:7>
+n<top> u<3> t<StringConst> p<4> l<9:8> el<9:11>
+n<> u<4> t<Module_ansi_header> p<75> c<2> s<73> l<9:1> el<9:12>
+n<> u<5> t<Dollar_keyword> p<12> s<6> l<11:5> el<11:6>
+n<display> u<6> t<StringConst> p<12> s<11> l<11:6> el<11:13>
+n<"`HI, world"> u<7> t<StringLiteral> p<8> l<11:14> el<11:26>
+n<> u<8> t<Primary_literal> p<9> c<7> l<11:14> el<11:26>
+n<> u<9> t<Primary> p<10> c<8> l<11:14> el<11:26>
+n<> u<10> t<Expression> p<11> c<9> l<11:14> el<11:26>
+n<> u<11> t<List_of_arguments> p<12> c<10> l<11:14> el<11:26>
+n<> u<12> t<Subroutine_call> p<13> c<5> l<11:5> el<11:27>
+n<> u<13> t<Subroutine_call_statement> p<14> c<12> l<11:5> el<11:28>
+n<> u<14> t<Statement_item> p<15> c<13> l<11:5> el<11:28>
+n<> u<15> t<Statement> p<16> c<14> l<11:5> el<11:28>
+n<> u<16> t<Statement_or_null> p<66> c<15> s<28> l<11:5> el<11:28>
+n<> u<17> t<Dollar_keyword> p<24> s<18> l<12:5> el<12:6>
+n<display> u<18> t<StringConst> p<24> s<23> l<12:6> el<12:13>
+n<"`HI, world"> u<19> t<StringLiteral> p<20> l<12:14> el<12:26>
+n<> u<20> t<Primary_literal> p<21> c<19> l<12:14> el<12:26>
+n<> u<21> t<Primary> p<22> c<20> l<12:14> el<12:26>
+n<> u<22> t<Expression> p<23> c<21> l<12:14> el<12:26>
+n<> u<23> t<List_of_arguments> p<24> c<22> l<12:14> el<12:26>
+n<> u<24> t<Subroutine_call> p<25> c<17> l<12:5> el<12:27>
+n<> u<25> t<Subroutine_call_statement> p<26> c<24> l<12:5> el<12:28>
+n<> u<26> t<Statement_item> p<27> c<25> l<12:5> el<12:28>
+n<> u<27> t<Statement> p<28> c<26> l<12:5> el<12:28>
+n<> u<28> t<Statement_or_null> p<66> c<27> s<40> l<12:5> el<12:28>
+n<> u<29> t<Dollar_keyword> p<36> s<30> l<13:5> el<13:6>
+n<display> u<30> t<StringConst> p<36> s<35> l<13:6> el<13:13>
+n<"Hello, x"> u<31> t<StringLiteral> p<32> l<13:14> el<13:24>
+n<> u<32> t<Primary_literal> p<33> c<31> l<13:14> el<13:24>
+n<> u<33> t<Primary> p<34> c<32> l<13:14> el<13:24>
+n<> u<34> t<Expression> p<35> c<33> l<13:14> el<13:24>
+n<> u<35> t<List_of_arguments> p<36> c<34> l<13:14> el<13:24>
+n<> u<36> t<Subroutine_call> p<37> c<29> l<13:5> el<13:25>
+n<> u<37> t<Subroutine_call_statement> p<38> c<36> l<13:5> el<13:26>
+n<> u<38> t<Statement_item> p<39> c<37> l<13:5> el<13:26>
+n<> u<39> t<Statement> p<40> c<38> l<13:5> el<13:26>
+n<> u<40> t<Statement_or_null> p<66> c<39> s<52> l<13:5> el<13:26>
+n<> u<41> t<Dollar_keyword> p<48> s<42> l<14:5> el<14:6>
+n<display> u<42> t<StringConst> p<48> s<47> l<14:6> el<14:13>
+n<"there Hello"> u<43> t<StringLiteral> p<44> l<14:14> el<14:27>
+n<> u<44> t<Primary_literal> p<45> c<43> l<14:14> el<14:27>
+n<> u<45> t<Primary> p<46> c<44> l<14:14> el<14:27>
+n<> u<46> t<Expression> p<47> c<45> l<14:14> el<14:27>
+n<> u<47> t<List_of_arguments> p<48> c<46> l<14:14> el<14:27>
+n<> u<48> t<Subroutine_call> p<49> c<41> l<14:5> el<14:28>
+n<> u<49> t<Subroutine_call_statement> p<50> c<48> l<14:5> el<14:29>
+n<> u<50> t<Statement_item> p<51> c<49> l<14:5> el<14:29>
+n<> u<51> t<Statement> p<52> c<50> l<14:5> el<14:29>
+n<> u<52> t<Statement_or_null> p<66> c<51> s<64> l<14:5> el<14:29>
+n<> u<53> t<Dollar_keyword> p<60> s<54> l<15:5> el<15:6>
+n<display> u<54> t<StringConst> p<60> s<59> l<15:6> el<15:13>
+n<"a \"q\" b"> u<55> t<StringLiteral> p<56> l<15:14> el<15:25>
+n<> u<56> t<Primary_literal> p<57> c<55> l<15:14> el<15:25>
+n<> u<57> t<Primary> p<58> c<56> l<15:14> el<15:25>
+n<> u<58> t<Expression> p<59> c<57> l<15:14> el<15:25>
+n<> u<59> t<List_of_arguments> p<60> c<58> l<15:14> el<15:25>
+n<> u<60> t<Subroutine_call> p<61> c<53> l<15:5> el<15:26>
+n<> u<61> t<Subroutine_call_statement> p<62> c<60> l<15:5> el<15:27>
+n<> u<62> t<Statement_item> p<63> c<61> l<15:5> el<15:27>
+n<> u<63> t<Statement> p<64> c<62> l<15:5> el<15:27>
+n<> u<64> t<Statement_or_null> p<66> c<63> s<65> l<15:5> el<15:27>
+n<> u<65> t<END> p<66> l<16:3> el<16:6>
+n<> u<66> t<Seq_block> p<67> c<16> l<10:11> el<16:6>
+n<> u<67> t<Statement_item> p<68> c<66> l<10:11> el<16:6>
+n<> u<68> t<Statement> p<69> c<67> l<10:11> el<16:6>
+n<> u<69> t<Statement_or_null> p<70> c<68> l<10:11> el<16:6>
+n<> u<70> t<Initial_construct> p<71> c<69> l<10:3> el<16:6>
+n<> u<71> t<Module_common_item> p<72> c<70> l<10:3> el<16:6>
+n<> u<72> t<Module_or_generate_item> p<73> c<71> l<10:3> el<16:6>
+n<> u<73> t<Non_port_module_item> p<75> c<72> s<74> l<10:3> el<16:6>
+n<> u<74> t<ENDMODULE> p<75> l<17:1> el<17:10>
+n<> u<75> t<Module_declaration> p<76> c<4> l<9:1> el<17:10>
+n<> u<76> t<Description> p<77> c<75> l<9:1> el<17:10>
+n<> u<77> t<Source_text> p<78> c<76> l<9:1> el<17:10>
+n<> u<78> t<Top_level_rule> c<1> l<9:1> el<18:1>
+AST_DEBUG_END
+[WRN:PA0205] ${SURELOG_DIR}/tests/MacroInString/dut.sv:9:1: No timescale set for "top".
+[INF:CP0300] Compilation...
+[INF:CP0303] ${SURELOG_DIR}/tests/MacroInString/dut.sv:9:1: Compile module "work@top".
+[INF:EL0526] Design Elaboration...
+[NTE:EL0503] ${SURELOG_DIR}/tests/MacroInString/dut.sv:9:1: Top level module "work@top".
+[NTE:EL0508] Nb Top level modules: 1.
+[NTE:EL0509] Max instance depth: 1.
+[NTE:EL0510] Nb instances: 1.
+[NTE:EL0511] Nb leaf instances: 0.
+[INF:UH0706] Creating UHDM Model...
+=== UHDM Object Stats Begin (Non-Elaborated Model) ===
+begin                                                  1
+constant                                               5
+design                                                 1
+initial                                                1
+module_inst                                            2
+sys_func_call                                          5
+=== UHDM Object Stats End ===
+[INF:UH0707] Elaborating UHDM...
+=== UHDM Object Stats Begin (Elaborated Model) ===
+begin                                                  2
+constant                                               5
+design                                                 1
+initial                                                2
+module_inst                                            2
+sys_func_call                                         10
+=== UHDM Object Stats End ===
+[INF:UH0708] Writing UHDM DB: ${SURELOG_DIR}/build/regression/MacroInString/slpp_all/surelog.uhdm ...
+[INF:UH0709] Writing UHDM Html Coverage: ${SURELOG_DIR}/build/regression/MacroInString/slpp_all/checker/surelog.chk.html ...
+[INF:UH0710] Loading UHDM DB: ${SURELOG_DIR}/build/regression/MacroInString/slpp_all/surelog.uhdm ...
+[INF:UH0711] Decompiling UHDM...
+====== UHDM =======
+design: (work@top)
+|vpiElaborated:1
+|vpiName:work@top
+|uhdmallModules:
+\_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/MacroInString/dut.sv, line:9:1, endln:17:10
+  |vpiParent:
+  \_design: (work@top)
+  |vpiFullName:work@top
+  |vpiDefName:work@top
+  |vpiProcess:
+  \_initial: , line:10:3, endln:16:6
+    |vpiParent:
+    \_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/MacroInString/dut.sv, line:9:1, endln:17:10
+    |vpiStmt:
+    \_begin: (work@top), line:10:11, endln:16:6
+      |vpiParent:
+      \_initial: , line:10:3, endln:16:6
+      |vpiFullName:work@top
+      |vpiStmt:
+      \_sys_func_call: ($display), line:11:5, endln:11:27
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:11:14, endln:11:26
+          |vpiParent:
+          \_sys_func_call: ($display), line:11:5, endln:11:27
+          |vpiDecompile:"`HI, world"
+          |vpiSize:80
+          |STRING:`HI, world
+          |vpiConstType:6
+        |vpiName:$display
+      |vpiStmt:
+      \_sys_func_call: ($display), line:12:5, endln:12:27
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:12:14, endln:12:26
+          |vpiParent:
+          \_sys_func_call: ($display), line:12:5, endln:12:27
+          |vpiDecompile:"`HI, world"
+          |vpiSize:80
+          |STRING:`HI, world
+          |vpiConstType:6
+        |vpiName:$display
+      |vpiStmt:
+      \_sys_func_call: ($display), line:13:5, endln:13:25
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:13:14, endln:13:24
+          |vpiParent:
+          \_sys_func_call: ($display), line:13:5, endln:13:25
+          |vpiDecompile:"Hello, x"
+          |vpiSize:64
+          |STRING:Hello, x
+          |vpiConstType:6
+        |vpiName:$display
+      |vpiStmt:
+      \_sys_func_call: ($display), line:14:5, endln:14:28
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:14:14, endln:14:27
+          |vpiParent:
+          \_sys_func_call: ($display), line:14:5, endln:14:28
+          |vpiDecompile:"there Hello"
+          |vpiSize:88
+          |STRING:there Hello
+          |vpiConstType:6
+        |vpiName:$display
+      |vpiStmt:
+      \_sys_func_call: ($display), line:15:5, endln:15:26
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:15:14, endln:15:25
+          |vpiParent:
+          \_sys_func_call: ($display), line:15:5, endln:15:26
+          |vpiDecompile:"a \"q\" b"
+          |vpiSize:72
+          |STRING:a \"q\" b
+          |vpiConstType:6
+        |vpiName:$display
+|uhdmtopModules:
+\_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/MacroInString/dut.sv, line:9:1, endln:17:10
+  |vpiParent:
+  \_design: (work@top)
+  |vpiName:work@top
+  |vpiDefName:work@top
+  |vpiTop:1
+  |vpiTopModule:1
+  |vpiProcess:
+  \_initial: , line:10:3, endln:16:6
+    |vpiParent:
+    \_module_inst: work@top (work@top), file:${SURELOG_DIR}/tests/MacroInString/dut.sv, line:9:1, endln:17:10
+    |vpiStmt:
+    \_begin: (work@top), line:10:11, endln:16:6
+      |vpiParent:
+      \_initial: , line:10:3, endln:16:6
+      |vpiFullName:work@top
+      |vpiStmt:
+      \_sys_func_call: ($display), line:11:5, endln:11:27
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:11:14, endln:11:26
+        |vpiName:$display
+      |vpiStmt:
+      \_sys_func_call: ($display), line:12:5, endln:12:27
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:12:14, endln:12:26
+        |vpiName:$display
+      |vpiStmt:
+      \_sys_func_call: ($display), line:13:5, endln:13:25
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:13:14, endln:13:24
+        |vpiName:$display
+      |vpiStmt:
+      \_sys_func_call: ($display), line:14:5, endln:14:28
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:14:14, endln:14:27
+        |vpiName:$display
+      |vpiStmt:
+      \_sys_func_call: ($display), line:15:5, endln:15:26
+        |vpiParent:
+        \_begin: (work@top), line:10:11, endln:16:6
+        |vpiArgument:
+        \_constant: , line:15:14, endln:15:25
+        |vpiName:$display
+===================
+[  FATAL] : 0
+[ SYNTAX] : 0
+[  ERROR] : 0
+[WARNING] : 2
+[   NOTE] : 5

@@ -178,6 +178,10 @@ class PreprocessFile final {
   static const char* const MacroNotDefined;
   static const char* const PP__Line__Marking;
   static const char* const PP__File__Marking;
+  // After the opening quote of a string that a macro body builds with `"
+  // (IEEE 1800-2023 22.5.1): its embedded macros are expanded, and those of
+  // a string literal are not.  The listener of the string removes it.
+  static constexpr char StringExpandMark = '\x02';
 
  private:
   PathId m_fileId;

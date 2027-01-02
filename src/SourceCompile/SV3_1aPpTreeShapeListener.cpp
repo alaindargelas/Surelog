@@ -1045,7 +1045,12 @@ void SV3_1aPpTreeShapeListener::enterString(
   if (m_inActiveBranch &&
       (!(m_filterProtectedRegions && m_inProtectedRegion)) &&
       (!m_inMacroDefinitionParsing)) {
-    if (stringContent.find('`') != std::string::npos) {
+    // Only a string that a macro body builds with `" expands its embedded
+    // macros; a string literal is as written (IEEE 1800-2023 22.5.1).
+    const bool built = stringContent.size() > 1 &&
+                       stringContent[1] == PreprocessFile::StringExpandMark;
+    if (built) stringContent.erase(1, 1);
+    if (built && stringContent.find('`') != std::string::npos) {
       std::string stringData = stringContent;
       stringData.erase(0, 1);
       stringData.erase(stringData.end() - 1, stringData.end());
