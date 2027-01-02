@@ -2185,6 +2185,8 @@ design: (work@test)
     |vpiLhs:
     \_parameter: (work@test.USER_READ_DATA), line:34:16, endln:34:30
   |vpiDefName:work@test
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@test.CLK), line:6:11, endln:6:14
     |vpiParent:
@@ -3489,6 +3491,8 @@ design: (work@test)
     |vpiLhs:
     \_parameter: (work@test.USER_READ_DATA), line:34:16, endln:34:30
   |vpiDefName:work@test
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@test.CLK), line:6:11, endln:6:14

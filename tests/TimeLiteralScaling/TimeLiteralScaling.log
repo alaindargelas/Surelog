@@ -51,6 +51,8 @@ design: (work@top)
   \_design: (work@top)
   |vpiFullName:work@top
   |vpiDefName:work@top
+  |vpiTimePrecision:-11
+  |vpiTimeUnit:-10
   |vpiNet:
   \_logic_net: (work@top.t_ns), line:6:32, endln:6:36
     |vpiParent:
@@ -292,6 +294,8 @@ design: (work@top)
   \_design: (work@top)
   |vpiFullName:work@unit_decl
   |vpiDefName:work@unit_decl
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@unit_decl.t_ns), line:14:38, endln:14:42
     |vpiParent:
@@ -392,6 +396,8 @@ design: (work@top)
   \_design: (work@top)
   |vpiName:work@top
   |vpiDefName:work@top
+  |vpiTimePrecision:-11
+  |vpiTimeUnit:-10
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@top.t_ns), line:6:32, endln:6:36
@@ -685,6 +691,8 @@ design: (work@top)
   \_design: (work@top)
   |vpiName:work@unit_decl
   |vpiDefName:work@unit_decl
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@unit_decl.t_ns), line:14:38, endln:14:42

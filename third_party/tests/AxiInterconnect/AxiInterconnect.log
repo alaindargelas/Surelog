@@ -881,6 +881,8 @@ design: (work@axi_interconnect_wrapper)
     \_parameter: (work@arbiter.ARB_LSB_HIGH_PRIORITY), line:44:15, endln:44:36
   |vpiDefName:work@arbiter
   |vpiCellInstance:1
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@arbiter.clk), line:47:37, endln:47:40
     |vpiParent:
@@ -3985,6 +3987,8 @@ design: (work@axi_interconnect_wrapper)
     \_parameter: (work@axi_interconnect.STATE_WAIT_IDLE), line:303:5, endln:303:20
   |vpiDefName:work@axi_interconnect
   |vpiCellInstance:1
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTaskFunc:
   \_function: (work@axi_interconnect.calcBaseAddrs), line:194:1, endln:216:12
     |vpiParent:
@@ -24674,6 +24678,8 @@ design: (work@axi_interconnect_wrapper)
   \_design: (work@axi_interconnect_wrapper)
   |vpiFullName:work@axi_interconnect_wrapper
   |vpiDefName:work@axi_interconnect_wrapper
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@axi_interconnect_wrapper.clk), line:23:26, endln:23:29
     |vpiParent:
@@ -50737,6 +50743,8 @@ design: (work@axi_interconnect_wrapper)
     \_parameter: (work@priority_encoder.W), line:48:11, endln:48:12
   |vpiDefName:work@priority_encoder
   |vpiCellInstance:1
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@priority_encoder.input_unencoded), line:41:37, endln:41:52
     |vpiParent:
@@ -52657,6 +52665,8 @@ design: (work@axi_interconnect_wrapper)
   \_design: (work@axi_interconnect_wrapper)
   |vpiName:work@axi_interconnect_wrapper
   |vpiDefName:work@axi_interconnect_wrapper
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@axi_interconnect_wrapper.clk), line:23:26, endln:23:29
@@ -71797,6 +71807,8 @@ design: (work@axi_interconnect_wrapper)
     |vpiCellInstance:1
     |vpiDefFile:${SURELOG_DIR}/third_party/tests/AxiInterconnect/axi_interconnect.v
     |vpiDefLineNo:34
+    |vpiTimePrecision:-12
+    |vpiTimeUnit:-9
     |vpiTaskFunc:
     \_function: (work@axi_interconnect_wrapper.axi_interconnect.calcBaseAddrs), line:194:1, endln:216:12
       |vpiParent:
@@ -87929,6 +87941,8 @@ design: (work@axi_interconnect_wrapper)
       |vpiCellInstance:1
       |vpiDefFile:${SURELOG_DIR}/third_party/tests/AxiInterconnect/arbiter.v
       |vpiDefLineNo:34
+      |vpiTimePrecision:-12
+      |vpiTimeUnit:-9
       |vpiNet:
       \_logic_net: (work@axi_interconnect_wrapper.axi_interconnect.arb_inst.clk), line:47:37, endln:47:40
         |vpiParent:
@@ -89572,6 +89586,8 @@ design: (work@axi_interconnect_wrapper)
         |vpiCellInstance:1
         |vpiDefFile:${SURELOG_DIR}/third_party/tests/AxiInterconnect/priority_encoder.v
         |vpiDefLineNo:34
+        |vpiTimePrecision:-12
+        |vpiTimeUnit:-9
         |vpiNet:
         \_logic_net: (work@axi_interconnect_wrapper.axi_interconnect.arb_inst.priority_encoder_inst.input_unencoded), line:41:37, endln:41:52
           |vpiParent:
@@ -91957,6 +91973,8 @@ design: (work@axi_interconnect_wrapper)
         |vpiCellInstance:1
         |vpiDefFile:${SURELOG_DIR}/third_party/tests/AxiInterconnect/priority_encoder.v
         |vpiDefLineNo:34
+        |vpiTimePrecision:-12
+        |vpiTimeUnit:-9
         |vpiNet:
         \_logic_net: (work@axi_interconnect_wrapper.axi_interconnect.arb_inst.priority_encoder_masked.input_unencoded), line:41:37, endln:41:52
           |vpiParent:
@@ -128190,29 +128208,6 @@ design: (work@axi_interconnect_wrapper)
       |vpiSize:64
       |UINT:0
       |vpiConstType:9
-\_int_typespec: , line:295:12, endln:295:17
-  |vpiParent:
-  \_ref_typespec: (work@axi_interconnect_wrapper.axi_interconnect)
-  |vpiRange:
-  \_range: , line:295:12, endln:295:17
-    |vpiParent:
-    \_int_typespec: , line:295:12, endln:295:17
-    |vpiLeftRange:
-    \_constant: , line:295:13, endln:295:14
-      |vpiParent:
-      \_range: , line:295:12, endln:295:17
-      |vpiDecompile:2
-      |vpiSize:64
-      |UINT:2
-      |vpiConstType:9
-    |vpiRightRange:
-    \_constant: , line:295:15, endln:295:16
-      |vpiParent:
-      \_range: , line:295:12, endln:295:17
-      |vpiDecompile:0
-      |vpiSize:64
-      |UINT:0
-      |vpiConstType:9
 \_logic_typespec: , line:307:1, endln:307:4
   |vpiParent:
   \_logic_net: (work@axi_interconnect_wrapper.axi_interconnect.match), line:307:5, endln:307:10
@@ -154602,6 +154597,29 @@ design: (work@axi_interconnect_wrapper)
 \_int_typespec: , line:295:12, endln:295:17
   |vpiParent:
   \_ref_typespec: (work@axi_interconnect_wrapper.axi_interconnect.STATE_WAIT_IDLE)
+  |vpiRange:
+  \_range: , line:295:12, endln:295:17
+    |vpiParent:
+    \_int_typespec: , line:295:12, endln:295:17
+    |vpiLeftRange:
+    \_constant: , line:295:13, endln:295:14
+      |vpiParent:
+      \_range: , line:295:12, endln:295:17
+      |vpiDecompile:2
+      |vpiSize:64
+      |UINT:2
+      |vpiConstType:9
+    |vpiRightRange:
+    \_constant: , line:295:15, endln:295:16
+      |vpiParent:
+      \_range: , line:295:12, endln:295:17
+      |vpiDecompile:0
+      |vpiSize:64
+      |UINT:0
+      |vpiConstType:9
+\_int_typespec: , line:295:12, endln:295:17
+  |vpiParent:
+  \_ref_typespec: (work@axi_interconnect_wrapper.axi_interconnect)
   |vpiRange:
   \_range: , line:295:12, endln:295:17
     |vpiParent:

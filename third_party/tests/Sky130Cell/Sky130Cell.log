@@ -3089,12 +3089,16 @@ design: (work@sky130_fd_sc_hd__tapvgnd2)
   \_design: (work@sky130_fd_sc_hd__tapvgnd2)
   |vpiFullName:work@sky130_fd_sc_hd__tapvgnd2
   |vpiDefName:work@sky130_fd_sc_hd__tapvgnd2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
 |uhdmtopModules:
 \_module_inst: work@sky130_fd_sc_hd__tapvgnd2 (work@sky130_fd_sc_hd__tapvgnd2), file:${SURELOG_DIR}/third_party/tests/Sky130Cell/cells/cells/sky130_fd_sc_hd__tapvgnd2.functional.v, line:34:1, endln:36:10
   |vpiParent:
   \_design: (work@sky130_fd_sc_hd__tapvgnd2)
   |vpiName:work@sky130_fd_sc_hd__tapvgnd2
   |vpiDefName:work@sky130_fd_sc_hd__tapvgnd2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiTopModule:1
 ===================
@@ -3237,6 +3241,8 @@ design: (work@sky130_fd_sc_hd__dfrtp)
   \_design: (work@sky130_fd_sc_hd__dfrtp)
   |vpiFullName:work@sky130_fd_sc_hd__dfrtp
   |vpiDefName:work@sky130_fd_sc_hd__dfrtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfrtp.buf_Q), line:50:10, endln:50:15
     |vpiParent:
@@ -3511,6 +3517,8 @@ design: (work@sky130_fd_sc_hd__dfrtp)
   \_design: (work@sky130_fd_sc_hd__dfrtp)
   |vpiName:work@sky130_fd_sc_hd__dfrtp
   |vpiDefName:work@sky130_fd_sc_hd__dfrtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfrtp.buf_Q), line:50:10, endln:50:15
@@ -4050,6 +4058,8 @@ design: (work@sky130_fd_sc_hd__sdfxbp)
   \_design: (work@sky130_fd_sc_hd__sdfxbp)
   |vpiFullName:work@sky130_fd_sc_hd__sdfxbp
   |vpiDefName:work@sky130_fd_sc_hd__sdfxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfxbp.buf_Q), line:55:10, endln:55:15
     |vpiParent:
@@ -4426,6 +4436,8 @@ design: (work@sky130_fd_sc_hd__sdfxbp)
   \_design: (work@sky130_fd_sc_hd__sdfxbp)
   |vpiName:work@sky130_fd_sc_hd__sdfxbp
   |vpiDefName:work@sky130_fd_sc_hd__sdfxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfxbp.buf_Q), line:55:10, endln:55:15
@@ -4899,12 +4911,16 @@ design: (work@sky130_fd_sc_hd__lpflow_decapkapwr)
   \_design: (work@sky130_fd_sc_hd__lpflow_decapkapwr)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_decapkapwr
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_decapkapwr
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
 |uhdmtopModules:
 \_module_inst: work@sky130_fd_sc_hd__lpflow_decapkapwr (work@sky130_fd_sc_hd__lpflow_decapkapwr), file:${SURELOG_DIR}/third_party/tests/Sky130Cell/cells/cells/sky130_fd_sc_hd__lpflow_decapkapwr.functional.v, line:34:1, endln:36:10
   |vpiParent:
   \_design: (work@sky130_fd_sc_hd__lpflow_decapkapwr)
   |vpiName:work@sky130_fd_sc_hd__lpflow_decapkapwr
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_decapkapwr
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiTopModule:1
 ===================
@@ -4923,6 +4939,8 @@ design: (work@sky130_fd_sc_hd__o41ai)
   \_design: (work@sky130_fd_sc_hd__o41ai)
   |vpiFullName:work@sky130_fd_sc_hd__o41ai
   |vpiDefName:work@sky130_fd_sc_hd__o41ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o41ai.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -5280,6 +5298,8 @@ design: (work@sky130_fd_sc_hd__o41ai)
   \_design: (work@sky130_fd_sc_hd__o41ai)
   |vpiName:work@sky130_fd_sc_hd__o41ai
   |vpiDefName:work@sky130_fd_sc_hd__o41ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o41ai.or0_out), line:53:10, endln:53:17
@@ -5730,6 +5750,8 @@ design: (work@sky130_fd_sc_hd__clkdlybuf4s15)
   \_design: (work@sky130_fd_sc_hd__clkdlybuf4s15)
   |vpiFullName:work@sky130_fd_sc_hd__clkdlybuf4s15
   |vpiDefName:work@sky130_fd_sc_hd__clkdlybuf4s15
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkdlybuf4s15.buf0_out_X), line:44:10, endln:44:20
     |vpiParent:
@@ -5874,6 +5896,8 @@ design: (work@sky130_fd_sc_hd__clkdlybuf4s15)
   \_design: (work@sky130_fd_sc_hd__clkdlybuf4s15)
   |vpiName:work@sky130_fd_sc_hd__clkdlybuf4s15
   |vpiDefName:work@sky130_fd_sc_hd__clkdlybuf4s15
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkdlybuf4s15.buf0_out_X), line:44:10, endln:44:20
@@ -6253,6 +6277,8 @@ design: (work@sky130_fd_sc_hd__sedfxtp)
   \_design: (work@sky130_fd_sc_hd__sedfxtp)
   |vpiFullName:work@sky130_fd_sc_hd__sedfxtp
   |vpiDefName:work@sky130_fd_sc_hd__sedfxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sedfxtp.buf_Q), line:56:10, endln:56:15
     |vpiParent:
@@ -6670,6 +6696,8 @@ design: (work@sky130_fd_sc_hd__sedfxtp)
   \_design: (work@sky130_fd_sc_hd__sedfxtp)
   |vpiName:work@sky130_fd_sc_hd__sedfxtp
   |vpiDefName:work@sky130_fd_sc_hd__sedfxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sedfxtp.buf_Q), line:56:10, endln:56:15
@@ -7190,6 +7218,8 @@ design: (work@sky130_fd_sc_hd__xor2)
   \_design: (work@sky130_fd_sc_hd__xor2)
   |vpiFullName:work@sky130_fd_sc_hd__xor2
   |vpiDefName:work@sky130_fd_sc_hd__xor2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__xor2.xor0_out_X), line:47:10, endln:47:20
     |vpiParent:
@@ -7375,6 +7405,8 @@ design: (work@sky130_fd_sc_hd__xor2)
   \_design: (work@sky130_fd_sc_hd__xor2)
   |vpiName:work@sky130_fd_sc_hd__xor2
   |vpiDefName:work@sky130_fd_sc_hd__xor2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__xor2.xor0_out_X), line:47:10, endln:47:20
@@ -7646,6 +7678,8 @@ design: (work@sky130_fd_sc_hd__macro_sparecell)
   \_design: (work@sky130_fd_sc_hd__macro_sparecell)
   |vpiFullName:work@sky130_fd_sc_hd__macro_sparecell
   |vpiDefName:work@sky130_fd_sc_hd__macro_sparecell
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__macro_sparecell.nor2left), line:49:10, endln:49:18
     |vpiParent:
@@ -8102,6 +8136,8 @@ design: (work@sky130_fd_sc_hd__macro_sparecell)
   \_design: (work@sky130_fd_sc_hd__macro_sparecell)
   |vpiName:work@sky130_fd_sc_hd__macro_sparecell
   |vpiDefName:work@sky130_fd_sc_hd__macro_sparecell
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__macro_sparecell.nor2left), line:49:10, endln:49:18
@@ -8636,12 +8672,16 @@ design: (work@sky130_fd_sc_hd__tapvgnd)
   \_design: (work@sky130_fd_sc_hd__tapvgnd)
   |vpiFullName:work@sky130_fd_sc_hd__tapvgnd
   |vpiDefName:work@sky130_fd_sc_hd__tapvgnd
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
 |uhdmtopModules:
 \_module_inst: work@sky130_fd_sc_hd__tapvgnd (work@sky130_fd_sc_hd__tapvgnd), file:${SURELOG_DIR}/third_party/tests/Sky130Cell/cells/cells/sky130_fd_sc_hd__tapvgnd.functional.v, line:34:1, endln:36:10
   |vpiParent:
   \_design: (work@sky130_fd_sc_hd__tapvgnd)
   |vpiName:work@sky130_fd_sc_hd__tapvgnd
   |vpiDefName:work@sky130_fd_sc_hd__tapvgnd
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiTopModule:1
 ===================
@@ -8660,6 +8700,8 @@ design: (work@sky130_fd_sc_hd__inv)
   \_design: (work@sky130_fd_sc_hd__inv)
   |vpiFullName:work@sky130_fd_sc_hd__inv
   |vpiDefName:work@sky130_fd_sc_hd__inv
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__inv.not0_out_Y), line:43:10, endln:43:20
     |vpiParent:
@@ -8804,6 +8846,8 @@ design: (work@sky130_fd_sc_hd__inv)
   \_design: (work@sky130_fd_sc_hd__inv)
   |vpiName:work@sky130_fd_sc_hd__inv
   |vpiDefName:work@sky130_fd_sc_hd__inv
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__inv.not0_out_Y), line:43:10, endln:43:20
@@ -8989,6 +9033,8 @@ design: (work@sky130_fd_sc_hd__lpflow_isobufsrc)
   \_design: (work@sky130_fd_sc_hd__lpflow_isobufsrc)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_isobufsrc
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_isobufsrc
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_isobufsrc.not0_out), line:47:10, endln:47:18
     |vpiParent:
@@ -9223,6 +9269,8 @@ design: (work@sky130_fd_sc_hd__lpflow_isobufsrc)
   \_design: (work@sky130_fd_sc_hd__lpflow_isobufsrc)
   |vpiName:work@sky130_fd_sc_hd__lpflow_isobufsrc
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_isobufsrc
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_isobufsrc.not0_out), line:47:10, endln:47:18
@@ -9514,6 +9562,8 @@ design: (work@sky130_fd_sc_hd__clkinvlp)
   \_design: (work@sky130_fd_sc_hd__clkinvlp)
   |vpiFullName:work@sky130_fd_sc_hd__clkinvlp
   |vpiDefName:work@sky130_fd_sc_hd__clkinvlp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkinvlp.not0_out_Y), line:43:10, endln:43:20
     |vpiParent:
@@ -9658,6 +9708,8 @@ design: (work@sky130_fd_sc_hd__clkinvlp)
   \_design: (work@sky130_fd_sc_hd__clkinvlp)
   |vpiName:work@sky130_fd_sc_hd__clkinvlp
   |vpiDefName:work@sky130_fd_sc_hd__clkinvlp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkinvlp.not0_out_Y), line:43:10, endln:43:20
@@ -9843,6 +9895,8 @@ design: (work@sky130_fd_sc_hd__bufinv)
   \_design: (work@sky130_fd_sc_hd__bufinv)
   |vpiFullName:work@sky130_fd_sc_hd__bufinv
   |vpiDefName:work@sky130_fd_sc_hd__bufinv
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__bufinv.not0_out_Y), line:43:10, endln:43:20
     |vpiParent:
@@ -9987,6 +10041,8 @@ design: (work@sky130_fd_sc_hd__bufinv)
   \_design: (work@sky130_fd_sc_hd__bufinv)
   |vpiName:work@sky130_fd_sc_hd__bufinv
   |vpiDefName:work@sky130_fd_sc_hd__bufinv
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__bufinv.not0_out_Y), line:43:10, endln:43:20
@@ -10172,6 +10228,8 @@ design: (work@sky130_fd_sc_hd__a32o)
   \_design: (work@sky130_fd_sc_hd__a32o)
   |vpiFullName:work@sky130_fd_sc_hd__a32o
   |vpiDefName:work@sky130_fd_sc_hd__a32o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a32o.and0_out), line:54:10, endln:54:18
     |vpiParent:
@@ -10578,6 +10636,8 @@ design: (work@sky130_fd_sc_hd__a32o)
   \_design: (work@sky130_fd_sc_hd__a32o)
   |vpiName:work@sky130_fd_sc_hd__a32o
   |vpiDefName:work@sky130_fd_sc_hd__a32o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a32o.and0_out), line:54:10, endln:54:18
@@ -11081,6 +11141,8 @@ design: (work@sky130_fd_sc_hd__fahcon)
   \_design: (work@sky130_fd_sc_hd__fahcon)
   |vpiFullName:work@sky130_fd_sc_hd__fahcon
   |vpiDefName:work@sky130_fd_sc_hd__fahcon
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fahcon.xor0_out_SUM), line:49:10, endln:49:22
     |vpiParent:
@@ -11635,6 +11697,8 @@ design: (work@sky130_fd_sc_hd__fahcon)
   \_design: (work@sky130_fd_sc_hd__fahcon)
   |vpiName:work@sky130_fd_sc_hd__fahcon
   |vpiDefName:work@sky130_fd_sc_hd__fahcon
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fahcon.xor0_out_SUM), line:49:10, endln:49:22
@@ -12282,6 +12346,8 @@ design: (work@sky130_fd_sc_hd__dlymetal6s2s)
   \_design: (work@sky130_fd_sc_hd__dlymetal6s2s)
   |vpiFullName:work@sky130_fd_sc_hd__dlymetal6s2s
   |vpiDefName:work@sky130_fd_sc_hd__dlymetal6s2s
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlymetal6s2s.buf0_out_X), line:44:10, endln:44:20
     |vpiParent:
@@ -12426,6 +12492,8 @@ design: (work@sky130_fd_sc_hd__dlymetal6s2s)
   \_design: (work@sky130_fd_sc_hd__dlymetal6s2s)
   |vpiName:work@sky130_fd_sc_hd__dlymetal6s2s
   |vpiDefName:work@sky130_fd_sc_hd__dlymetal6s2s
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlymetal6s2s.buf0_out_X), line:44:10, endln:44:20
@@ -12611,6 +12679,8 @@ design: (work@sky130_fd_sc_hd__o32a)
   \_design: (work@sky130_fd_sc_hd__o32a)
   |vpiFullName:work@sky130_fd_sc_hd__o32a
   |vpiDefName:work@sky130_fd_sc_hd__o32a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o32a.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -13017,6 +13087,8 @@ design: (work@sky130_fd_sc_hd__o32a)
   \_design: (work@sky130_fd_sc_hd__o32a)
   |vpiName:work@sky130_fd_sc_hd__o32a
   |vpiDefName:work@sky130_fd_sc_hd__o32a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o32a.or0_out), line:53:10, endln:53:17
@@ -13744,6 +13816,8 @@ design: (work@sky130_fd_sc_hd__sdfbbn)
   \_design: (work@sky130_fd_sc_hd__sdfbbn)
   |vpiFullName:work@sky130_fd_sc_hd__sdfbbn
   |vpiDefName:work@sky130_fd_sc_hd__sdfbbn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfbbn.RESET), line:60:10, endln:60:15
     |vpiParent:
@@ -14349,6 +14423,8 @@ design: (work@sky130_fd_sc_hd__sdfbbn)
   \_design: (work@sky130_fd_sc_hd__sdfbbn)
   |vpiName:work@sky130_fd_sc_hd__sdfbbn
   |vpiDefName:work@sky130_fd_sc_hd__sdfbbn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfbbn.RESET), line:60:10, endln:60:15
@@ -15187,6 +15263,8 @@ design: (work@sky130_fd_sc_hd__dfxbp)
   \_design: (work@sky130_fd_sc_hd__dfxbp)
   |vpiFullName:work@sky130_fd_sc_hd__dfxbp
   |vpiDefName:work@sky130_fd_sc_hd__dfxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfxbp.buf_Q), line:50:10, endln:50:15
     |vpiParent:
@@ -15433,6 +15511,8 @@ design: (work@sky130_fd_sc_hd__dfxbp)
   \_design: (work@sky130_fd_sc_hd__dfxbp)
   |vpiName:work@sky130_fd_sc_hd__dfxbp
   |vpiDefName:work@sky130_fd_sc_hd__dfxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfxbp.buf_Q), line:50:10, endln:50:15
@@ -15858,6 +15938,8 @@ design: (work@sky130_fd_sc_hd__dlrtn)
   \_design: (work@sky130_fd_sc_hd__dlrtn)
   |vpiFullName:work@sky130_fd_sc_hd__dlrtn
   |vpiDefName:work@sky130_fd_sc_hd__dlrtn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlrtn.RESET), line:50:10, endln:50:15
     |vpiParent:
@@ -16181,6 +16263,8 @@ design: (work@sky130_fd_sc_hd__dlrtn)
   \_design: (work@sky130_fd_sc_hd__dlrtn)
   |vpiName:work@sky130_fd_sc_hd__dlrtn
   |vpiDefName:work@sky130_fd_sc_hd__dlrtn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlrtn.RESET), line:50:10, endln:50:15
@@ -16673,6 +16757,8 @@ design: (work@sky130_fd_sc_hd__mux2i)
   \_design: (work@sky130_fd_sc_hd__mux2i)
   |vpiFullName:work@sky130_fd_sc_hd__mux2i
   |vpiDefName:work@sky130_fd_sc_hd__mux2i
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__mux2i.mux_2to1_n0_out_Y), line:50:10, endln:50:27
     |vpiParent:
@@ -16898,6 +16984,8 @@ design: (work@sky130_fd_sc_hd__mux2i)
   \_design: (work@sky130_fd_sc_hd__mux2i)
   |vpiName:work@sky130_fd_sc_hd__mux2i
   |vpiDefName:work@sky130_fd_sc_hd__mux2i
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__mux2i.mux_2to1_n0_out_Y), line:50:10, endln:50:27
@@ -17190,6 +17278,8 @@ design: (work@sky130_fd_sc_hd__o2111ai)
   \_design: (work@sky130_fd_sc_hd__o2111ai)
   |vpiFullName:work@sky130_fd_sc_hd__o2111ai
   |vpiDefName:work@sky130_fd_sc_hd__o2111ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o2111ai.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -17547,6 +17637,8 @@ design: (work@sky130_fd_sc_hd__o2111ai)
   \_design: (work@sky130_fd_sc_hd__o2111ai)
   |vpiName:work@sky130_fd_sc_hd__o2111ai
   |vpiDefName:work@sky130_fd_sc_hd__o2111ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o2111ai.or0_out), line:53:10, endln:53:17
@@ -17997,6 +18089,8 @@ design: (work@sky130_fd_sc_hd__a222oi)
   \_design: (work@sky130_fd_sc_hd__a222oi)
   |vpiFullName:work@sky130_fd_sc_hd__a222oi
   |vpiDefName:work@sky130_fd_sc_hd__a222oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a222oi.nand0_out), line:55:10, endln:55:19
     |vpiParent:
@@ -18493,6 +18587,8 @@ design: (work@sky130_fd_sc_hd__a222oi)
   \_design: (work@sky130_fd_sc_hd__a222oi)
   |vpiName:work@sky130_fd_sc_hd__a222oi
   |vpiDefName:work@sky130_fd_sc_hd__a222oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a222oi.nand0_out), line:55:10, endln:55:19
@@ -19102,6 +19198,8 @@ design: (work@sky130_fd_sc_hd__clkdlybuf4s25)
   \_design: (work@sky130_fd_sc_hd__clkdlybuf4s25)
   |vpiFullName:work@sky130_fd_sc_hd__clkdlybuf4s25
   |vpiDefName:work@sky130_fd_sc_hd__clkdlybuf4s25
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkdlybuf4s25.buf0_out_X), line:44:10, endln:44:20
     |vpiParent:
@@ -19246,6 +19344,8 @@ design: (work@sky130_fd_sc_hd__clkdlybuf4s25)
   \_design: (work@sky130_fd_sc_hd__clkdlybuf4s25)
   |vpiName:work@sky130_fd_sc_hd__clkdlybuf4s25
   |vpiDefName:work@sky130_fd_sc_hd__clkdlybuf4s25
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkdlybuf4s25.buf0_out_X), line:44:10, endln:44:20
@@ -19431,6 +19531,8 @@ design: (work@sky130_fd_sc_hd__or4bb)
   \_design: (work@sky130_fd_sc_hd__or4bb)
   |vpiFullName:work@sky130_fd_sc_hd__or4bb
   |vpiDefName:work@sky130_fd_sc_hd__or4bb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or4bb.nand0_out), line:49:10, endln:49:19
     |vpiParent:
@@ -19747,6 +19849,8 @@ design: (work@sky130_fd_sc_hd__or4bb)
   \_design: (work@sky130_fd_sc_hd__or4bb)
   |vpiName:work@sky130_fd_sc_hd__or4bb
   |vpiDefName:work@sky130_fd_sc_hd__or4bb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or4bb.nand0_out), line:49:10, endln:49:19
@@ -20144,6 +20248,8 @@ design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap)
   \_design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap.X), line:37:5, endln:37:6
     |vpiParent:
@@ -20239,6 +20345,8 @@ design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap)
   \_design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap)
   |vpiName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap.X), line:37:5, endln:37:6
@@ -20371,6 +20479,8 @@ design: (work@sky130_fd_sc_hd__nor4bb)
   \_design: (work@sky130_fd_sc_hd__nor4bb)
   |vpiFullName:work@sky130_fd_sc_hd__nor4bb
   |vpiDefName:work@sky130_fd_sc_hd__nor4bb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor4bb.nor0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -20687,6 +20797,8 @@ design: (work@sky130_fd_sc_hd__nor4bb)
   \_design: (work@sky130_fd_sc_hd__nor4bb)
   |vpiName:work@sky130_fd_sc_hd__nor4bb
   |vpiDefName:work@sky130_fd_sc_hd__nor4bb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor4bb.nor0_out), line:49:10, endln:49:18
@@ -21084,6 +21196,8 @@ design: (work@sky130_fd_sc_hd__nand3)
   \_design: (work@sky130_fd_sc_hd__nand3)
   |vpiFullName:work@sky130_fd_sc_hd__nand3
   |vpiDefName:work@sky130_fd_sc_hd__nand3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand3.nand0_out_Y), line:47:10, endln:47:21
     |vpiParent:
@@ -21310,6 +21424,8 @@ design: (work@sky130_fd_sc_hd__nand3)
   \_design: (work@sky130_fd_sc_hd__nand3)
   |vpiName:work@sky130_fd_sc_hd__nand3
   |vpiDefName:work@sky130_fd_sc_hd__nand3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand3.nand0_out_Y), line:47:10, endln:47:21
@@ -21731,6 +21847,8 @@ design: (work@sky130_fd_sc_hd__dfbbn)
   \_design: (work@sky130_fd_sc_hd__dfbbn)
   |vpiFullName:work@sky130_fd_sc_hd__dfbbn
   |vpiDefName:work@sky130_fd_sc_hd__dfbbn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfbbn.RESET), line:55:10, endln:55:15
     |vpiParent:
@@ -22206,6 +22324,8 @@ design: (work@sky130_fd_sc_hd__dfbbn)
   \_design: (work@sky130_fd_sc_hd__dfbbn)
   |vpiName:work@sky130_fd_sc_hd__dfbbn
   |vpiDefName:work@sky130_fd_sc_hd__dfbbn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfbbn.RESET), line:55:10, endln:55:15
@@ -22978,6 +23098,8 @@ design: (work@sky130_fd_sc_hd__sedfxbp)
   \_design: (work@sky130_fd_sc_hd__sedfxbp)
   |vpiFullName:work@sky130_fd_sc_hd__sedfxbp
   |vpiDefName:work@sky130_fd_sc_hd__sedfxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sedfxbp.buf_Q), line:58:10, endln:58:15
     |vpiParent:
@@ -23457,6 +23579,8 @@ design: (work@sky130_fd_sc_hd__sedfxbp)
   \_design: (work@sky130_fd_sc_hd__sedfxbp)
   |vpiName:work@sky130_fd_sc_hd__sedfxbp
   |vpiDefName:work@sky130_fd_sc_hd__sedfxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sedfxbp.buf_Q), line:58:10, endln:58:15
@@ -24051,6 +24175,8 @@ design: (work@sky130_fd_sc_hd__diode)
   \_design: (work@sky130_fd_sc_hd__diode)
   |vpiFullName:work@sky130_fd_sc_hd__diode
   |vpiDefName:work@sky130_fd_sc_hd__diode
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__diode.DIODE), line:34:5, endln:34:10
     |vpiParent:
@@ -24084,6 +24210,8 @@ design: (work@sky130_fd_sc_hd__diode)
   \_design: (work@sky130_fd_sc_hd__diode)
   |vpiName:work@sky130_fd_sc_hd__diode
   |vpiDefName:work@sky130_fd_sc_hd__diode
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__diode.DIODE), line:34:5, endln:34:10
@@ -24336,6 +24464,8 @@ design: (work@sky130_fd_sc_hd__sdfxtp)
   \_design: (work@sky130_fd_sc_hd__sdfxtp)
   |vpiFullName:work@sky130_fd_sc_hd__sdfxtp
   |vpiDefName:work@sky130_fd_sc_hd__sdfxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfxtp.buf_Q), line:53:10, endln:53:15
     |vpiParent:
@@ -24650,6 +24780,8 @@ design: (work@sky130_fd_sc_hd__sdfxtp)
   \_design: (work@sky130_fd_sc_hd__sdfxtp)
   |vpiName:work@sky130_fd_sc_hd__sdfxtp
   |vpiDefName:work@sky130_fd_sc_hd__sdfxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfxtp.buf_Q), line:53:10, endln:53:15
@@ -25049,6 +25181,8 @@ design: (work@sky130_fd_sc_hd__probec_p)
   \_design: (work@sky130_fd_sc_hd__probec_p)
   |vpiFullName:work@sky130_fd_sc_hd__probec_p
   |vpiDefName:work@sky130_fd_sc_hd__probec_p
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__probec_p.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -25193,6 +25327,8 @@ design: (work@sky130_fd_sc_hd__probec_p)
   \_design: (work@sky130_fd_sc_hd__probec_p)
   |vpiName:work@sky130_fd_sc_hd__probec_p
   |vpiDefName:work@sky130_fd_sc_hd__probec_p
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__probec_p.buf0_out_X), line:43:10, endln:43:20
@@ -25378,6 +25514,8 @@ design: (work@sky130_fd_sc_hd__a211oi)
   \_design: (work@sky130_fd_sc_hd__a211oi)
   |vpiFullName:work@sky130_fd_sc_hd__a211oi
   |vpiDefName:work@sky130_fd_sc_hd__a211oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a211oi.and0_out), line:51:10, endln:51:18
     |vpiParent:
@@ -25694,6 +25832,8 @@ design: (work@sky130_fd_sc_hd__a211oi)
   \_design: (work@sky130_fd_sc_hd__a211oi)
   |vpiName:work@sky130_fd_sc_hd__a211oi
   |vpiDefName:work@sky130_fd_sc_hd__a211oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a211oi.and0_out), line:51:10, endln:51:18
@@ -26091,6 +26231,8 @@ design: (work@sky130_fd_sc_hd__o22a)
   \_design: (work@sky130_fd_sc_hd__o22a)
   |vpiFullName:work@sky130_fd_sc_hd__o22a
   |vpiDefName:work@sky130_fd_sc_hd__o22a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o22a.or0_out), line:51:10, endln:51:17
     |vpiParent:
@@ -26456,6 +26598,8 @@ design: (work@sky130_fd_sc_hd__o22a)
   \_design: (work@sky130_fd_sc_hd__o22a)
   |vpiName:work@sky130_fd_sc_hd__o22a
   |vpiDefName:work@sky130_fd_sc_hd__o22a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o22a.or0_out), line:51:10, endln:51:17
@@ -27006,6 +27150,8 @@ design: (work@sky130_fd_sc_hd__dfxtp)
   \_design: (work@sky130_fd_sc_hd__dfxtp)
   |vpiFullName:work@sky130_fd_sc_hd__dfxtp
   |vpiDefName:work@sky130_fd_sc_hd__dfxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfxtp.buf_Q), line:48:10, endln:48:15
     |vpiParent:
@@ -27190,6 +27336,8 @@ design: (work@sky130_fd_sc_hd__dfxtp)
   \_design: (work@sky130_fd_sc_hd__dfxtp)
   |vpiName:work@sky130_fd_sc_hd__dfxtp
   |vpiDefName:work@sky130_fd_sc_hd__dfxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfxtp.buf_Q), line:48:10, endln:48:15
@@ -27429,6 +27577,8 @@ design: (work@sky130_fd_sc_hd__a21oi)
   \_design: (work@sky130_fd_sc_hd__a21oi)
   |vpiFullName:work@sky130_fd_sc_hd__a21oi
   |vpiDefName:work@sky130_fd_sc_hd__a21oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a21oi.and0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -27704,6 +27854,8 @@ design: (work@sky130_fd_sc_hd__a21oi)
   \_design: (work@sky130_fd_sc_hd__a21oi)
   |vpiName:work@sky130_fd_sc_hd__a21oi
   |vpiDefName:work@sky130_fd_sc_hd__a21oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a21oi.and0_out), line:49:10, endln:49:18
@@ -28048,6 +28200,8 @@ design: (work@sky130_fd_sc_hd__a22oi)
   \_design: (work@sky130_fd_sc_hd__a22oi)
   |vpiFullName:work@sky130_fd_sc_hd__a22oi
   |vpiDefName:work@sky130_fd_sc_hd__a22oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a22oi.nand0_out), line:51:10, endln:51:19
     |vpiParent:
@@ -28413,6 +28567,8 @@ design: (work@sky130_fd_sc_hd__a22oi)
   \_design: (work@sky130_fd_sc_hd__a22oi)
   |vpiName:work@sky130_fd_sc_hd__a22oi
   |vpiDefName:work@sky130_fd_sc_hd__a22oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a22oi.nand0_out), line:51:10, endln:51:19
@@ -28863,6 +29019,8 @@ design: (work@sky130_fd_sc_hd__lpflow_clkinvkapwr)
   \_design: (work@sky130_fd_sc_hd__lpflow_clkinvkapwr)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_clkinvkapwr
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_clkinvkapwr
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_clkinvkapwr.not0_out_Y), line:43:10, endln:43:20
     |vpiParent:
@@ -29007,6 +29165,8 @@ design: (work@sky130_fd_sc_hd__lpflow_clkinvkapwr)
   \_design: (work@sky130_fd_sc_hd__lpflow_clkinvkapwr)
   |vpiName:work@sky130_fd_sc_hd__lpflow_clkinvkapwr
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_clkinvkapwr
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_clkinvkapwr.not0_out_Y), line:43:10, endln:43:20
@@ -29192,12 +29352,16 @@ design: (work@sky130_fd_sc_hd__decap)
   \_design: (work@sky130_fd_sc_hd__decap)
   |vpiFullName:work@sky130_fd_sc_hd__decap
   |vpiDefName:work@sky130_fd_sc_hd__decap
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
 |uhdmtopModules:
 \_module_inst: work@sky130_fd_sc_hd__decap (work@sky130_fd_sc_hd__decap), file:${SURELOG_DIR}/third_party/tests/Sky130Cell/cells/cells/sky130_fd_sc_hd__decap.functional.v, line:33:1, endln:35:10
   |vpiParent:
   \_design: (work@sky130_fd_sc_hd__decap)
   |vpiName:work@sky130_fd_sc_hd__decap
   |vpiDefName:work@sky130_fd_sc_hd__decap
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiTopModule:1
 ===================
@@ -29216,6 +29380,8 @@ design: (work@sky130_fd_sc_hd__and3)
   \_design: (work@sky130_fd_sc_hd__and3)
   |vpiFullName:work@sky130_fd_sc_hd__and3
   |vpiDefName:work@sky130_fd_sc_hd__and3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and3.and0_out_X), line:47:10, endln:47:20
     |vpiParent:
@@ -29442,6 +29608,8 @@ design: (work@sky130_fd_sc_hd__and3)
   \_design: (work@sky130_fd_sc_hd__and3)
   |vpiName:work@sky130_fd_sc_hd__and3
   |vpiDefName:work@sky130_fd_sc_hd__and3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and3.and0_out_X), line:47:10, endln:47:20
@@ -29733,6 +29901,8 @@ design: (work@sky130_fd_sc_hd__o211ai)
   \_design: (work@sky130_fd_sc_hd__o211ai)
   |vpiFullName:work@sky130_fd_sc_hd__o211ai
   |vpiDefName:work@sky130_fd_sc_hd__o211ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o211ai.or0_out), line:51:10, endln:51:17
     |vpiParent:
@@ -30049,6 +30219,8 @@ design: (work@sky130_fd_sc_hd__o211ai)
   \_design: (work@sky130_fd_sc_hd__o211ai)
   |vpiName:work@sky130_fd_sc_hd__o211ai
   |vpiDefName:work@sky130_fd_sc_hd__o211ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o211ai.or0_out), line:51:10, endln:51:17
@@ -30446,6 +30618,8 @@ design: (work@sky130_fd_sc_hd__clkdlybuf4s18)
   \_design: (work@sky130_fd_sc_hd__clkdlybuf4s18)
   |vpiFullName:work@sky130_fd_sc_hd__clkdlybuf4s18
   |vpiDefName:work@sky130_fd_sc_hd__clkdlybuf4s18
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkdlybuf4s18.buf0_out_X), line:44:10, endln:44:20
     |vpiParent:
@@ -30590,6 +30764,8 @@ design: (work@sky130_fd_sc_hd__clkdlybuf4s18)
   \_design: (work@sky130_fd_sc_hd__clkdlybuf4s18)
   |vpiName:work@sky130_fd_sc_hd__clkdlybuf4s18
   |vpiDefName:work@sky130_fd_sc_hd__clkdlybuf4s18
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkdlybuf4s18.buf0_out_X), line:44:10, endln:44:20
@@ -30775,6 +30951,8 @@ design: (work@sky130_fd_sc_hd__or2b)
   \_design: (work@sky130_fd_sc_hd__or2b)
   |vpiFullName:work@sky130_fd_sc_hd__or2b
   |vpiDefName:work@sky130_fd_sc_hd__or2b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or2b.not0_out), line:45:10, endln:45:18
     |vpiParent:
@@ -31009,6 +31187,8 @@ design: (work@sky130_fd_sc_hd__or2b)
   \_design: (work@sky130_fd_sc_hd__or2b)
   |vpiName:work@sky130_fd_sc_hd__or2b
   |vpiDefName:work@sky130_fd_sc_hd__or2b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or2b.not0_out), line:45:10, endln:45:18
@@ -31518,6 +31698,8 @@ design: (work@sky130_fd_sc_hd__sdfrbp)
   \_design: (work@sky130_fd_sc_hd__sdfrbp)
   |vpiFullName:work@sky130_fd_sc_hd__sdfrbp
   |vpiDefName:work@sky130_fd_sc_hd__sdfrbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfrbp.buf_Q), line:58:10, endln:58:15
     |vpiParent:
@@ -31984,6 +32166,8 @@ design: (work@sky130_fd_sc_hd__sdfrbp)
   \_design: (work@sky130_fd_sc_hd__sdfrbp)
   |vpiName:work@sky130_fd_sc_hd__sdfrbp
   |vpiDefName:work@sky130_fd_sc_hd__sdfrbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfrbp.buf_Q), line:58:10, endln:58:15
@@ -32639,6 +32823,8 @@ design: (work@sky130_fd_sc_hd__dlclkp)
   \_design: (work@sky130_fd_sc_hd__dlclkp)
   |vpiFullName:work@sky130_fd_sc_hd__dlclkp
   |vpiDefName:work@sky130_fd_sc_hd__dlclkp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlclkp.m0), line:48:10, endln:48:12
     |vpiParent:
@@ -32886,6 +33072,8 @@ design: (work@sky130_fd_sc_hd__dlclkp)
   \_design: (work@sky130_fd_sc_hd__dlclkp)
   |vpiName:work@sky130_fd_sc_hd__dlclkp
   |vpiDefName:work@sky130_fd_sc_hd__dlclkp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlclkp.m0), line:48:10, endln:48:12
@@ -33192,6 +33380,8 @@ design: (work@sky130_fd_sc_hd__clkinv)
   \_design: (work@sky130_fd_sc_hd__clkinv)
   |vpiFullName:work@sky130_fd_sc_hd__clkinv
   |vpiDefName:work@sky130_fd_sc_hd__clkinv
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkinv.not0_out_Y), line:43:10, endln:43:20
     |vpiParent:
@@ -33336,6 +33526,8 @@ design: (work@sky130_fd_sc_hd__clkinv)
   \_design: (work@sky130_fd_sc_hd__clkinv)
   |vpiName:work@sky130_fd_sc_hd__clkinv
   |vpiDefName:work@sky130_fd_sc_hd__clkinv
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkinv.not0_out_Y), line:43:10, endln:43:20
@@ -33723,6 +33915,8 @@ design: (work@sky130_fd_sc_hd__mux4)
   \_design: (work@sky130_fd_sc_hd__mux4)
   |vpiFullName:work@sky130_fd_sc_hd__mux4
   |vpiDefName:work@sky130_fd_sc_hd__mux4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__mux4.mux_4to20_out_X), line:56:10, endln:56:25
     |vpiParent:
@@ -34071,6 +34265,8 @@ design: (work@sky130_fd_sc_hd__mux4)
   \_design: (work@sky130_fd_sc_hd__mux4)
   |vpiName:work@sky130_fd_sc_hd__mux4
   |vpiDefName:work@sky130_fd_sc_hd__mux4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__mux4.mux_4to20_out_X), line:56:10, endln:56:25
@@ -34522,6 +34718,8 @@ design: (work@sky130_fd_sc_hd__a21o)
   \_design: (work@sky130_fd_sc_hd__a21o)
   |vpiFullName:work@sky130_fd_sc_hd__a21o
   |vpiDefName:work@sky130_fd_sc_hd__a21o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a21o.and0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -34797,6 +34995,8 @@ design: (work@sky130_fd_sc_hd__a21o)
   \_design: (work@sky130_fd_sc_hd__a21o)
   |vpiName:work@sky130_fd_sc_hd__a21o
   |vpiDefName:work@sky130_fd_sc_hd__a21o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a21o.and0_out), line:49:10, endln:49:18
@@ -35141,6 +35341,8 @@ design: (work@sky130_fd_sc_hd__or4)
   \_design: (work@sky130_fd_sc_hd__or4)
   |vpiFullName:work@sky130_fd_sc_hd__or4
   |vpiDefName:work@sky130_fd_sc_hd__or4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or4.or0_out_X), line:49:10, endln:49:19
     |vpiParent:
@@ -35408,6 +35610,8 @@ design: (work@sky130_fd_sc_hd__or4)
   \_design: (work@sky130_fd_sc_hd__or4)
   |vpiName:work@sky130_fd_sc_hd__or4
   |vpiDefName:work@sky130_fd_sc_hd__or4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or4.or0_out_X), line:49:10, endln:49:19
@@ -35752,6 +35956,8 @@ design: (work@sky130_fd_sc_hd__dlygate4sd2)
   \_design: (work@sky130_fd_sc_hd__dlygate4sd2)
   |vpiFullName:work@sky130_fd_sc_hd__dlygate4sd2
   |vpiDefName:work@sky130_fd_sc_hd__dlygate4sd2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlygate4sd2.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -35896,6 +36102,8 @@ design: (work@sky130_fd_sc_hd__dlygate4sd2)
   \_design: (work@sky130_fd_sc_hd__dlygate4sd2)
   |vpiName:work@sky130_fd_sc_hd__dlygate4sd2
   |vpiDefName:work@sky130_fd_sc_hd__dlygate4sd2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlygate4sd2.buf0_out_X), line:43:10, endln:43:20
@@ -36081,6 +36289,8 @@ design: (work@sky130_fd_sc_hd__or3)
   \_design: (work@sky130_fd_sc_hd__or3)
   |vpiFullName:work@sky130_fd_sc_hd__or3
   |vpiDefName:work@sky130_fd_sc_hd__or3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or3.or0_out_X), line:47:10, endln:47:19
     |vpiParent:
@@ -36307,6 +36517,8 @@ design: (work@sky130_fd_sc_hd__or3)
   \_design: (work@sky130_fd_sc_hd__or3)
   |vpiName:work@sky130_fd_sc_hd__or3
   |vpiDefName:work@sky130_fd_sc_hd__or3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or3.or0_out_X), line:47:10, endln:47:19
@@ -36598,6 +36810,8 @@ design: (work@sky130_fd_sc_hd__probe_p)
   \_design: (work@sky130_fd_sc_hd__probe_p)
   |vpiFullName:work@sky130_fd_sc_hd__probe_p
   |vpiDefName:work@sky130_fd_sc_hd__probe_p
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__probe_p.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -36742,6 +36956,8 @@ design: (work@sky130_fd_sc_hd__probe_p)
   \_design: (work@sky130_fd_sc_hd__probe_p)
   |vpiName:work@sky130_fd_sc_hd__probe_p
   |vpiDefName:work@sky130_fd_sc_hd__probe_p
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__probe_p.buf0_out_X), line:43:10, endln:43:20
@@ -36927,6 +37143,8 @@ design: (work@sky130_fd_sc_hd__fahcin)
   \_design: (work@sky130_fd_sc_hd__fahcin)
   |vpiFullName:work@sky130_fd_sc_hd__fahcin
   |vpiDefName:work@sky130_fd_sc_hd__fahcin
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fahcin.ci), line:49:10, endln:49:12
     |vpiParent:
@@ -37530,6 +37748,8 @@ design: (work@sky130_fd_sc_hd__fahcin)
   \_design: (work@sky130_fd_sc_hd__fahcin)
   |vpiName:work@sky130_fd_sc_hd__fahcin
   |vpiDefName:work@sky130_fd_sc_hd__fahcin
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fahcin.ci), line:49:10, endln:49:12
@@ -38230,6 +38450,8 @@ design: (work@sky130_fd_sc_hd__a2111oi)
   \_design: (work@sky130_fd_sc_hd__a2111oi)
   |vpiFullName:work@sky130_fd_sc_hd__a2111oi
   |vpiDefName:work@sky130_fd_sc_hd__a2111oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a2111oi.and0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -38587,6 +38809,8 @@ design: (work@sky130_fd_sc_hd__a2111oi)
   \_design: (work@sky130_fd_sc_hd__a2111oi)
   |vpiName:work@sky130_fd_sc_hd__a2111oi
   |vpiDefName:work@sky130_fd_sc_hd__a2111oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a2111oi.and0_out), line:53:10, endln:53:18
@@ -39037,6 +39261,8 @@ design: (work@sky130_fd_sc_hd__o21ba)
   \_design: (work@sky130_fd_sc_hd__o21ba)
   |vpiFullName:work@sky130_fd_sc_hd__o21ba
   |vpiDefName:work@sky130_fd_sc_hd__o21ba
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o21ba.nor0_out), line:50:10, endln:50:18
     |vpiParent:
@@ -39312,6 +39538,8 @@ design: (work@sky130_fd_sc_hd__o21ba)
   \_design: (work@sky130_fd_sc_hd__o21ba)
   |vpiName:work@sky130_fd_sc_hd__o21ba
   |vpiDefName:work@sky130_fd_sc_hd__o21ba
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o21ba.nor0_out), line:50:10, endln:50:18
@@ -39656,6 +39884,8 @@ design: (work@sky130_fd_sc_hd__nand3b)
   \_design: (work@sky130_fd_sc_hd__nand3b)
   |vpiFullName:work@sky130_fd_sc_hd__nand3b
   |vpiDefName:work@sky130_fd_sc_hd__nand3b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand3b.not0_out), line:47:10, endln:47:18
     |vpiParent:
@@ -39931,6 +40161,8 @@ design: (work@sky130_fd_sc_hd__nand3b)
   \_design: (work@sky130_fd_sc_hd__nand3b)
   |vpiName:work@sky130_fd_sc_hd__nand3b
   |vpiDefName:work@sky130_fd_sc_hd__nand3b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand3b.not0_out), line:47:10, endln:47:18
@@ -40275,6 +40507,8 @@ design: (work@sky130_fd_sc_hd__clkbuf)
   \_design: (work@sky130_fd_sc_hd__clkbuf)
   |vpiFullName:work@sky130_fd_sc_hd__clkbuf
   |vpiDefName:work@sky130_fd_sc_hd__clkbuf
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkbuf.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -40419,6 +40653,8 @@ design: (work@sky130_fd_sc_hd__clkbuf)
   \_design: (work@sky130_fd_sc_hd__clkbuf)
   |vpiName:work@sky130_fd_sc_hd__clkbuf
   |vpiDefName:work@sky130_fd_sc_hd__clkbuf
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkbuf.buf0_out_X), line:43:10, endln:43:20
@@ -40604,6 +40840,8 @@ design: (work@sky130_fd_sc_hd__o221a)
   \_design: (work@sky130_fd_sc_hd__o221a)
   |vpiFullName:work@sky130_fd_sc_hd__o221a
   |vpiDefName:work@sky130_fd_sc_hd__o221a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o221a.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -41010,6 +41248,8 @@ design: (work@sky130_fd_sc_hd__o221a)
   \_design: (work@sky130_fd_sc_hd__o221a)
   |vpiName:work@sky130_fd_sc_hd__o221a
   |vpiDefName:work@sky130_fd_sc_hd__o221a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o221a.or0_out), line:53:10, endln:53:17
@@ -41513,6 +41753,8 @@ design: (work@sky130_fd_sc_hd__o32ai)
   \_design: (work@sky130_fd_sc_hd__o32ai)
   |vpiFullName:work@sky130_fd_sc_hd__o32ai
   |vpiDefName:work@sky130_fd_sc_hd__o32ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o32ai.nor0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -41919,6 +42161,8 @@ design: (work@sky130_fd_sc_hd__o32ai)
   \_design: (work@sky130_fd_sc_hd__o32ai)
   |vpiName:work@sky130_fd_sc_hd__o32ai
   |vpiDefName:work@sky130_fd_sc_hd__o32ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o32ai.nor0_out), line:53:10, endln:53:18
@@ -42422,6 +42666,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputiso1n)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputiso1n)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_inputiso1n
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputiso1n
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputiso1n.SLEEP), line:47:10, endln:47:15
     |vpiParent:
@@ -42607,6 +42853,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputiso1n)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputiso1n)
   |vpiName:work@sky130_fd_sc_hd__lpflow_inputiso1n
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputiso1n
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputiso1n.SLEEP), line:47:10, endln:47:15
@@ -43063,6 +43311,8 @@ design: (work@sky130_fd_sc_hd__sdfrtn)
   \_design: (work@sky130_fd_sc_hd__sdfrtn)
   |vpiFullName:work@sky130_fd_sc_hd__sdfrtn
   |vpiDefName:work@sky130_fd_sc_hd__sdfrtn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfrtn.buf_Q), line:56:10, endln:56:15
     |vpiParent:
@@ -43516,6 +43766,8 @@ design: (work@sky130_fd_sc_hd__sdfrtn)
   \_design: (work@sky130_fd_sc_hd__sdfrtn)
   |vpiName:work@sky130_fd_sc_hd__sdfrtn
   |vpiDefName:work@sky130_fd_sc_hd__sdfrtn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfrtn.buf_Q), line:56:10, endln:56:15
@@ -44074,6 +44326,8 @@ design: (work@sky130_fd_sc_hd__nor4b)
   \_design: (work@sky130_fd_sc_hd__nor4b)
   |vpiFullName:work@sky130_fd_sc_hd__nor4b
   |vpiDefName:work@sky130_fd_sc_hd__nor4b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor4b.not0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -44390,6 +44644,8 @@ design: (work@sky130_fd_sc_hd__nor4b)
   \_design: (work@sky130_fd_sc_hd__nor4b)
   |vpiName:work@sky130_fd_sc_hd__nor4b
   |vpiDefName:work@sky130_fd_sc_hd__nor4b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor4b.not0_out), line:49:10, endln:49:18
@@ -44787,6 +45043,8 @@ design: (work@sky130_fd_sc_hd__a2111o)
   \_design: (work@sky130_fd_sc_hd__a2111o)
   |vpiFullName:work@sky130_fd_sc_hd__a2111o
   |vpiDefName:work@sky130_fd_sc_hd__a2111o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a2111o.and0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -45144,6 +45402,8 @@ design: (work@sky130_fd_sc_hd__a2111o)
   \_design: (work@sky130_fd_sc_hd__a2111o)
   |vpiName:work@sky130_fd_sc_hd__a2111o
   |vpiDefName:work@sky130_fd_sc_hd__a2111o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a2111o.and0_out), line:53:10, endln:53:18
@@ -45594,6 +45854,8 @@ design: (work@sky130_fd_sc_hd__nand4)
   \_design: (work@sky130_fd_sc_hd__nand4)
   |vpiFullName:work@sky130_fd_sc_hd__nand4
   |vpiDefName:work@sky130_fd_sc_hd__nand4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand4.nand0_out_Y), line:49:10, endln:49:21
     |vpiParent:
@@ -45861,6 +46123,8 @@ design: (work@sky130_fd_sc_hd__nand4)
   \_design: (work@sky130_fd_sc_hd__nand4)
   |vpiName:work@sky130_fd_sc_hd__nand4
   |vpiDefName:work@sky130_fd_sc_hd__nand4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand4.nand0_out_Y), line:49:10, endln:49:21
@@ -46299,6 +46563,8 @@ design: (work@sky130_fd_sc_hd__mux2)
   \_design: (work@sky130_fd_sc_hd__mux2)
   |vpiFullName:work@sky130_fd_sc_hd__mux2
   |vpiDefName:work@sky130_fd_sc_hd__mux2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__mux2.mux_2to10_out_X), line:50:10, endln:50:25
     |vpiParent:
@@ -46524,6 +46790,8 @@ design: (work@sky130_fd_sc_hd__mux2)
   \_design: (work@sky130_fd_sc_hd__mux2)
   |vpiName:work@sky130_fd_sc_hd__mux2
   |vpiDefName:work@sky130_fd_sc_hd__mux2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__mux2.mux_2to10_out_X), line:50:10, endln:50:25
@@ -46816,6 +47084,8 @@ design: (work@sky130_fd_sc_hd__nand2)
   \_design: (work@sky130_fd_sc_hd__nand2)
   |vpiFullName:work@sky130_fd_sc_hd__nand2
   |vpiDefName:work@sky130_fd_sc_hd__nand2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand2.nand0_out_Y), line:45:10, endln:45:21
     |vpiParent:
@@ -47001,6 +47271,8 @@ design: (work@sky130_fd_sc_hd__nand2)
   \_design: (work@sky130_fd_sc_hd__nand2)
   |vpiName:work@sky130_fd_sc_hd__nand2
   |vpiDefName:work@sky130_fd_sc_hd__nand2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand2.nand0_out_Y), line:45:10, endln:45:21
@@ -47351,6 +47623,8 @@ design: (work@sky130_fd_sc_hd__dlrbp)
   \_design: (work@sky130_fd_sc_hd__dlrbp)
   |vpiFullName:work@sky130_fd_sc_hd__dlrbp
   |vpiDefName:work@sky130_fd_sc_hd__dlrbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlrbp.RESET), line:53:10, endln:53:15
     |vpiParent:
@@ -47687,6 +47961,8 @@ design: (work@sky130_fd_sc_hd__dlrbp)
   \_design: (work@sky130_fd_sc_hd__dlrbp)
   |vpiName:work@sky130_fd_sc_hd__dlrbp
   |vpiDefName:work@sky130_fd_sc_hd__dlrbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlrbp.RESET), line:53:10, endln:53:15
@@ -48106,6 +48382,8 @@ design: (work@sky130_fd_sc_hd__o2bb2a)
   \_design: (work@sky130_fd_sc_hd__o2bb2a)
   |vpiFullName:work@sky130_fd_sc_hd__o2bb2a
   |vpiDefName:work@sky130_fd_sc_hd__o2bb2a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o2bb2a.nand0_out), line:51:10, endln:51:19
     |vpiParent:
@@ -48471,6 +48749,8 @@ design: (work@sky130_fd_sc_hd__o2bb2a)
   \_design: (work@sky130_fd_sc_hd__o2bb2a)
   |vpiName:work@sky130_fd_sc_hd__o2bb2a
   |vpiDefName:work@sky130_fd_sc_hd__o2bb2a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o2bb2a.nand0_out), line:51:10, endln:51:19
@@ -49115,6 +49395,8 @@ design: (work@sky130_fd_sc_hd__edfxtp)
   \_design: (work@sky130_fd_sc_hd__edfxtp)
   |vpiFullName:work@sky130_fd_sc_hd__edfxtp
   |vpiDefName:work@sky130_fd_sc_hd__edfxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__edfxtp.buf_Q), line:52:10, endln:52:15
     |vpiParent:
@@ -49402,6 +49684,8 @@ design: (work@sky130_fd_sc_hd__edfxtp)
   \_design: (work@sky130_fd_sc_hd__edfxtp)
   |vpiName:work@sky130_fd_sc_hd__edfxtp
   |vpiDefName:work@sky130_fd_sc_hd__edfxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__edfxtp.buf_Q), line:52:10, endln:52:15
@@ -49986,6 +50270,8 @@ design: (work@sky130_fd_sc_hd__sdfbbp)
   \_design: (work@sky130_fd_sc_hd__sdfbbp)
   |vpiFullName:work@sky130_fd_sc_hd__sdfbbp
   |vpiDefName:work@sky130_fd_sc_hd__sdfbbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfbbp.RESET), line:60:10, endln:60:15
     |vpiParent:
@@ -50542,6 +50828,8 @@ design: (work@sky130_fd_sc_hd__sdfbbp)
   \_design: (work@sky130_fd_sc_hd__sdfbbp)
   |vpiName:work@sky130_fd_sc_hd__sdfbbp
   |vpiDefName:work@sky130_fd_sc_hd__sdfbbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfbbp.RESET), line:60:10, endln:60:15
@@ -51445,6 +51733,8 @@ design: (work@sky130_fd_sc_hd__sdfrtp)
   \_design: (work@sky130_fd_sc_hd__sdfrtp)
   |vpiFullName:work@sky130_fd_sc_hd__sdfrtp
   |vpiDefName:work@sky130_fd_sc_hd__sdfrtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfrtp.buf_Q), line:56:10, endln:56:15
     |vpiParent:
@@ -51849,6 +52139,8 @@ design: (work@sky130_fd_sc_hd__sdfrtp)
   \_design: (work@sky130_fd_sc_hd__sdfrtp)
   |vpiName:work@sky130_fd_sc_hd__sdfrtp
   |vpiDefName:work@sky130_fd_sc_hd__sdfrtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfrtp.buf_Q), line:56:10, endln:56:15
@@ -52354,12 +52646,16 @@ design: (work@sky130_fd_sc_hd__tap)
   \_design: (work@sky130_fd_sc_hd__tap)
   |vpiFullName:work@sky130_fd_sc_hd__tap
   |vpiDefName:work@sky130_fd_sc_hd__tap
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
 |uhdmtopModules:
 \_module_inst: work@sky130_fd_sc_hd__tap (work@sky130_fd_sc_hd__tap), file:${SURELOG_DIR}/third_party/tests/Sky130Cell/cells/cells/sky130_fd_sc_hd__tap.functional.v, line:33:1, endln:35:10
   |vpiParent:
   \_design: (work@sky130_fd_sc_hd__tap)
   |vpiName:work@sky130_fd_sc_hd__tap
   |vpiDefName:work@sky130_fd_sc_hd__tap
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiTopModule:1
 ===================
@@ -52596,6 +52892,8 @@ design: (work@sky130_fd_sc_hd__sdfstp)
   \_design: (work@sky130_fd_sc_hd__sdfstp)
   |vpiFullName:work@sky130_fd_sc_hd__sdfstp
   |vpiDefName:work@sky130_fd_sc_hd__sdfstp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfstp.buf_Q), line:56:10, endln:56:15
     |vpiParent:
@@ -53000,6 +53298,8 @@ design: (work@sky130_fd_sc_hd__sdfstp)
   \_design: (work@sky130_fd_sc_hd__sdfstp)
   |vpiName:work@sky130_fd_sc_hd__sdfstp
   |vpiDefName:work@sky130_fd_sc_hd__sdfstp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfstp.buf_Q), line:56:10, endln:56:15
@@ -53505,6 +53805,8 @@ design: (work@sky130_fd_sc_hd__a22o)
   \_design: (work@sky130_fd_sc_hd__a22o)
   |vpiFullName:work@sky130_fd_sc_hd__a22o
   |vpiDefName:work@sky130_fd_sc_hd__a22o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a22o.and0_out), line:51:10, endln:51:18
     |vpiParent:
@@ -53870,6 +54172,8 @@ design: (work@sky130_fd_sc_hd__a22o)
   \_design: (work@sky130_fd_sc_hd__a22o)
   |vpiName:work@sky130_fd_sc_hd__a22o
   |vpiDefName:work@sky130_fd_sc_hd__a22o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a22o.and0_out), line:51:10, endln:51:18
@@ -54320,12 +54624,16 @@ design: (work@sky130_fd_sc_hd__tapvpwrvgnd)
   \_design: (work@sky130_fd_sc_hd__tapvpwrvgnd)
   |vpiFullName:work@sky130_fd_sc_hd__tapvpwrvgnd
   |vpiDefName:work@sky130_fd_sc_hd__tapvpwrvgnd
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
 |uhdmtopModules:
 \_module_inst: work@sky130_fd_sc_hd__tapvpwrvgnd (work@sky130_fd_sc_hd__tapvpwrvgnd), file:${SURELOG_DIR}/third_party/tests/Sky130Cell/cells/cells/sky130_fd_sc_hd__tapvpwrvgnd.functional.v, line:33:1, endln:35:10
   |vpiParent:
   \_design: (work@sky130_fd_sc_hd__tapvpwrvgnd)
   |vpiName:work@sky130_fd_sc_hd__tapvpwrvgnd
   |vpiDefName:work@sky130_fd_sc_hd__tapvpwrvgnd
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiTopModule:1
 ===================
@@ -54344,6 +54652,8 @@ design: (work@sky130_fd_sc_hd__o31a)
   \_design: (work@sky130_fd_sc_hd__o31a)
   |vpiFullName:work@sky130_fd_sc_hd__o31a
   |vpiDefName:work@sky130_fd_sc_hd__o31a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o31a.or0_out), line:51:10, endln:51:17
     |vpiParent:
@@ -54660,6 +54970,8 @@ design: (work@sky130_fd_sc_hd__o31a)
   \_design: (work@sky130_fd_sc_hd__o31a)
   |vpiName:work@sky130_fd_sc_hd__o31a
   |vpiDefName:work@sky130_fd_sc_hd__o31a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o31a.or0_out), line:51:10, endln:51:17
@@ -55057,6 +55369,8 @@ design: (work@sky130_fd_sc_hd__lpflow_clkbufkapwr)
   \_design: (work@sky130_fd_sc_hd__lpflow_clkbufkapwr)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_clkbufkapwr
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_clkbufkapwr
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_clkbufkapwr.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -55201,6 +55515,8 @@ design: (work@sky130_fd_sc_hd__lpflow_clkbufkapwr)
   \_design: (work@sky130_fd_sc_hd__lpflow_clkbufkapwr)
   |vpiName:work@sky130_fd_sc_hd__lpflow_clkbufkapwr
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_clkbufkapwr
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_clkbufkapwr.buf0_out_X), line:43:10, endln:43:20
@@ -55386,6 +55702,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputiso0n)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputiso0n)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_inputiso0n
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputiso0n
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputiso0n.X), line:36:5, endln:36:6
     |vpiParent:
@@ -55522,6 +55840,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputiso0n)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputiso0n)
   |vpiName:work@sky130_fd_sc_hd__lpflow_inputiso0n
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputiso0n
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputiso0n.X), line:36:5, endln:36:6
@@ -55707,6 +56027,8 @@ design: (work@sky130_fd_sc_hd__fill)
   \_design: (work@sky130_fd_sc_hd__fill)
   |vpiFullName:work@sky130_fd_sc_hd__fill
   |vpiDefName:work@sky130_fd_sc_hd__fill
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fill.VPWR), line:36:13, endln:36:17
     |vpiParent:
@@ -55769,6 +56091,8 @@ design: (work@sky130_fd_sc_hd__fill)
   \_design: (work@sky130_fd_sc_hd__fill)
   |vpiName:work@sky130_fd_sc_hd__fill
   |vpiDefName:work@sky130_fd_sc_hd__fill
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fill.VPWR), line:36:13, endln:36:17
@@ -55860,6 +56184,8 @@ design: (work@sky130_fd_sc_hd__or2)
   \_design: (work@sky130_fd_sc_hd__or2)
   |vpiFullName:work@sky130_fd_sc_hd__or2
   |vpiDefName:work@sky130_fd_sc_hd__or2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or2.or0_out_X), line:45:10, endln:45:19
     |vpiParent:
@@ -56045,6 +56371,8 @@ design: (work@sky130_fd_sc_hd__or2)
   \_design: (work@sky130_fd_sc_hd__or2)
   |vpiName:work@sky130_fd_sc_hd__or2
   |vpiDefName:work@sky130_fd_sc_hd__or2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or2.or0_out_X), line:45:10, endln:45:19
@@ -56283,6 +56611,8 @@ design: (work@sky130_fd_sc_hd__a221o)
   \_design: (work@sky130_fd_sc_hd__a221o)
   |vpiFullName:work@sky130_fd_sc_hd__a221o
   |vpiDefName:work@sky130_fd_sc_hd__a221o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a221o.and0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -56689,6 +57019,8 @@ design: (work@sky130_fd_sc_hd__a221o)
   \_design: (work@sky130_fd_sc_hd__a221o)
   |vpiName:work@sky130_fd_sc_hd__a221o
   |vpiDefName:work@sky130_fd_sc_hd__a221o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a221o.and0_out), line:53:10, endln:53:18
@@ -57192,6 +57524,8 @@ design: (work@sky130_fd_sc_hd__and4)
   \_design: (work@sky130_fd_sc_hd__and4)
   |vpiFullName:work@sky130_fd_sc_hd__and4
   |vpiDefName:work@sky130_fd_sc_hd__and4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and4.and0_out_X), line:49:10, endln:49:20
     |vpiParent:
@@ -57459,6 +57793,8 @@ design: (work@sky130_fd_sc_hd__and4)
   \_design: (work@sky130_fd_sc_hd__and4)
   |vpiName:work@sky130_fd_sc_hd__and4
   |vpiDefName:work@sky130_fd_sc_hd__and4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and4.and0_out_X), line:49:10, endln:49:20
@@ -57803,6 +58139,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputiso0p)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputiso0p)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_inputiso0p
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputiso0p
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputiso0p.sleepn), line:47:10, endln:47:16
     |vpiParent:
@@ -57988,6 +58326,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputiso0p)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputiso0p)
   |vpiName:work@sky130_fd_sc_hd__lpflow_inputiso0p
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputiso0p
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputiso0p.sleepn), line:47:10, endln:47:16
@@ -58226,6 +58566,8 @@ design: (work@sky130_fd_sc_hd__buf)
   \_design: (work@sky130_fd_sc_hd__buf)
   |vpiFullName:work@sky130_fd_sc_hd__buf
   |vpiDefName:work@sky130_fd_sc_hd__buf
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__buf.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -58370,6 +58712,8 @@ design: (work@sky130_fd_sc_hd__buf)
   \_design: (work@sky130_fd_sc_hd__buf)
   |vpiName:work@sky130_fd_sc_hd__buf
   |vpiDefName:work@sky130_fd_sc_hd__buf
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__buf.buf0_out_X), line:43:10, endln:43:20
@@ -58555,6 +58899,8 @@ design: (work@sky130_fd_sc_hd__o21a)
   \_design: (work@sky130_fd_sc_hd__o21a)
   |vpiFullName:work@sky130_fd_sc_hd__o21a
   |vpiDefName:work@sky130_fd_sc_hd__o21a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o21a.or0_out), line:49:10, endln:49:17
     |vpiParent:
@@ -58830,6 +59176,8 @@ design: (work@sky130_fd_sc_hd__o21a)
   \_design: (work@sky130_fd_sc_hd__o21a)
   |vpiName:work@sky130_fd_sc_hd__o21a
   |vpiDefName:work@sky130_fd_sc_hd__o21a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o21a.or0_out), line:49:10, endln:49:17
@@ -59174,6 +59522,8 @@ design: (work@sky130_fd_sc_hd__xnor3)
   \_design: (work@sky130_fd_sc_hd__xnor3)
   |vpiFullName:work@sky130_fd_sc_hd__xnor3
   |vpiDefName:work@sky130_fd_sc_hd__xnor3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__xnor3.xnor0_out_X), line:47:10, endln:47:21
     |vpiParent:
@@ -59400,6 +59750,8 @@ design: (work@sky130_fd_sc_hd__xnor3)
   \_design: (work@sky130_fd_sc_hd__xnor3)
   |vpiName:work@sky130_fd_sc_hd__xnor3
   |vpiDefName:work@sky130_fd_sc_hd__xnor3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__xnor3.xnor0_out_X), line:47:10, endln:47:21
@@ -59691,6 +60043,8 @@ design: (work@sky130_fd_sc_hd__and3b)
   \_design: (work@sky130_fd_sc_hd__and3b)
   |vpiFullName:work@sky130_fd_sc_hd__and3b
   |vpiDefName:work@sky130_fd_sc_hd__and3b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and3b.not0_out), line:47:10, endln:47:18
     |vpiParent:
@@ -59966,6 +60320,8 @@ design: (work@sky130_fd_sc_hd__and3b)
   \_design: (work@sky130_fd_sc_hd__and3b)
   |vpiName:work@sky130_fd_sc_hd__and3b
   |vpiDefName:work@sky130_fd_sc_hd__and3b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and3b.not0_out), line:47:10, endln:47:18
@@ -60310,6 +60666,8 @@ design: (work@sky130_fd_sc_hd__o22ai)
   \_design: (work@sky130_fd_sc_hd__o22ai)
   |vpiFullName:work@sky130_fd_sc_hd__o22ai
   |vpiDefName:work@sky130_fd_sc_hd__o22ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o22ai.nor0_out), line:51:10, endln:51:18
     |vpiParent:
@@ -60675,6 +61033,8 @@ design: (work@sky130_fd_sc_hd__o22ai)
   \_design: (work@sky130_fd_sc_hd__o22ai)
   |vpiName:work@sky130_fd_sc_hd__o22ai
   |vpiDefName:work@sky130_fd_sc_hd__o22ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o22ai.nor0_out), line:51:10, endln:51:18
@@ -61125,6 +61485,8 @@ design: (work@sky130_fd_sc_hd__o21ai)
   \_design: (work@sky130_fd_sc_hd__o21ai)
   |vpiFullName:work@sky130_fd_sc_hd__o21ai
   |vpiDefName:work@sky130_fd_sc_hd__o21ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o21ai.or0_out), line:49:10, endln:49:17
     |vpiParent:
@@ -61400,6 +61762,8 @@ design: (work@sky130_fd_sc_hd__o21ai)
   \_design: (work@sky130_fd_sc_hd__o21ai)
   |vpiName:work@sky130_fd_sc_hd__o21ai
   |vpiDefName:work@sky130_fd_sc_hd__o21ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o21ai.or0_out), line:49:10, endln:49:17
@@ -61744,6 +62108,8 @@ design: (work@sky130_fd_sc_hd__o41a)
   \_design: (work@sky130_fd_sc_hd__o41a)
   |vpiFullName:work@sky130_fd_sc_hd__o41a
   |vpiDefName:work@sky130_fd_sc_hd__o41a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o41a.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -62101,6 +62467,8 @@ design: (work@sky130_fd_sc_hd__o41a)
   \_design: (work@sky130_fd_sc_hd__o41a)
   |vpiName:work@sky130_fd_sc_hd__o41a
   |vpiDefName:work@sky130_fd_sc_hd__o41a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o41a.or0_out), line:53:10, endln:53:17
@@ -62551,6 +62919,8 @@ design: (work@sky130_fd_sc_hd__einvn)
   \_design: (work@sky130_fd_sc_hd__einvn)
   |vpiFullName:work@sky130_fd_sc_hd__einvn
   |vpiDefName:work@sky130_fd_sc_hd__einvn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__einvn.Z), line:34:5, endln:34:6
     |vpiParent:
@@ -62687,6 +63057,8 @@ design: (work@sky130_fd_sc_hd__einvn)
   \_design: (work@sky130_fd_sc_hd__einvn)
   |vpiName:work@sky130_fd_sc_hd__einvn
   |vpiDefName:work@sky130_fd_sc_hd__einvn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__einvn.Z), line:34:5, endln:34:6
@@ -62872,6 +63244,8 @@ design: (work@sky130_fd_sc_hd__clkdlybuf4s50)
   \_design: (work@sky130_fd_sc_hd__clkdlybuf4s50)
   |vpiFullName:work@sky130_fd_sc_hd__clkdlybuf4s50
   |vpiDefName:work@sky130_fd_sc_hd__clkdlybuf4s50
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkdlybuf4s50.buf0_out_X), line:44:10, endln:44:20
     |vpiParent:
@@ -63016,6 +63390,8 @@ design: (work@sky130_fd_sc_hd__clkdlybuf4s50)
   \_design: (work@sky130_fd_sc_hd__clkdlybuf4s50)
   |vpiName:work@sky130_fd_sc_hd__clkdlybuf4s50
   |vpiDefName:work@sky130_fd_sc_hd__clkdlybuf4s50
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__clkdlybuf4s50.buf0_out_X), line:44:10, endln:44:20
@@ -63201,6 +63577,8 @@ design: (work@sky130_fd_sc_hd__or4b)
   \_design: (work@sky130_fd_sc_hd__or4b)
   |vpiFullName:work@sky130_fd_sc_hd__or4b
   |vpiDefName:work@sky130_fd_sc_hd__or4b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or4b.not0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -63517,6 +63895,8 @@ design: (work@sky130_fd_sc_hd__or4b)
   \_design: (work@sky130_fd_sc_hd__or4b)
   |vpiName:work@sky130_fd_sc_hd__or4b
   |vpiDefName:work@sky130_fd_sc_hd__or4b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or4b.not0_out), line:49:10, endln:49:18
@@ -63914,6 +64294,8 @@ design: (work@sky130_fd_sc_hd__dlymetal6s4s)
   \_design: (work@sky130_fd_sc_hd__dlymetal6s4s)
   |vpiFullName:work@sky130_fd_sc_hd__dlymetal6s4s
   |vpiDefName:work@sky130_fd_sc_hd__dlymetal6s4s
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlymetal6s4s.buf0_out_X), line:44:10, endln:44:20
     |vpiParent:
@@ -64058,6 +64440,8 @@ design: (work@sky130_fd_sc_hd__dlymetal6s4s)
   \_design: (work@sky130_fd_sc_hd__dlymetal6s4s)
   |vpiName:work@sky130_fd_sc_hd__dlymetal6s4s
   |vpiDefName:work@sky130_fd_sc_hd__dlymetal6s4s
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlymetal6s4s.buf0_out_X), line:44:10, endln:44:20
@@ -64253,6 +64637,8 @@ design: (work@sky130_fd_sc_hd__a2bb2o)
   \_design: (work@sky130_fd_sc_hd__a2bb2o)
   |vpiFullName:work@sky130_fd_sc_hd__a2bb2o
   |vpiDefName:work@sky130_fd_sc_hd__a2bb2o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a2bb2o.and0_out), line:52:10, endln:52:18
     |vpiParent:
@@ -64618,6 +65004,8 @@ design: (work@sky130_fd_sc_hd__a2bb2o)
   \_design: (work@sky130_fd_sc_hd__a2bb2o)
   |vpiName:work@sky130_fd_sc_hd__a2bb2o
   |vpiDefName:work@sky130_fd_sc_hd__a2bb2o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a2bb2o.and0_out), line:52:10, endln:52:18
@@ -65262,6 +65650,8 @@ design: (work@sky130_fd_sc_hd__edfxbp)
   \_design: (work@sky130_fd_sc_hd__edfxbp)
   |vpiFullName:work@sky130_fd_sc_hd__edfxbp
   |vpiDefName:work@sky130_fd_sc_hd__edfxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__edfxbp.buf_Q), line:54:10, endln:54:15
     |vpiParent:
@@ -65611,6 +66001,8 @@ design: (work@sky130_fd_sc_hd__edfxbp)
   \_design: (work@sky130_fd_sc_hd__edfxbp)
   |vpiName:work@sky130_fd_sc_hd__edfxbp
   |vpiDefName:work@sky130_fd_sc_hd__edfxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__edfxbp.buf_Q), line:54:10, endln:54:15
@@ -66169,6 +66561,8 @@ design: (work@sky130_fd_sc_hd__dfrbp)
   \_design: (work@sky130_fd_sc_hd__dfrbp)
   |vpiFullName:work@sky130_fd_sc_hd__dfrbp
   |vpiDefName:work@sky130_fd_sc_hd__dfrbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfrbp.buf_Q), line:52:10, endln:52:15
     |vpiParent:
@@ -66505,6 +66899,8 @@ design: (work@sky130_fd_sc_hd__dfrbp)
   \_design: (work@sky130_fd_sc_hd__dfrbp)
   |vpiName:work@sky130_fd_sc_hd__dfrbp
   |vpiDefName:work@sky130_fd_sc_hd__dfrbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfrbp.buf_Q), line:52:10, endln:52:15
@@ -67000,6 +67396,8 @@ design: (work@sky130_fd_sc_hd__sdlclkp)
   \_design: (work@sky130_fd_sc_hd__sdlclkp)
   |vpiFullName:work@sky130_fd_sc_hd__sdlclkp
   |vpiDefName:work@sky130_fd_sc_hd__sdlclkp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdlclkp.m0), line:50:10, endln:50:12
     |vpiParent:
@@ -67386,6 +67784,8 @@ design: (work@sky130_fd_sc_hd__sdlclkp)
   \_design: (work@sky130_fd_sc_hd__sdlclkp)
   |vpiName:work@sky130_fd_sc_hd__sdlclkp
   |vpiDefName:work@sky130_fd_sc_hd__sdlclkp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdlclkp.m0), line:50:10, endln:50:12
@@ -67851,6 +68251,8 @@ design: (work@sky130_fd_sc_hd__o311ai)
   \_design: (work@sky130_fd_sc_hd__o311ai)
   |vpiFullName:work@sky130_fd_sc_hd__o311ai
   |vpiDefName:work@sky130_fd_sc_hd__o311ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o311ai.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -68208,6 +68610,8 @@ design: (work@sky130_fd_sc_hd__o311ai)
   \_design: (work@sky130_fd_sc_hd__o311ai)
   |vpiName:work@sky130_fd_sc_hd__o311ai
   |vpiDefName:work@sky130_fd_sc_hd__o311ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o311ai.or0_out), line:53:10, endln:53:17
@@ -68658,6 +69062,8 @@ design: (work@sky130_fd_sc_hd__fah)
   \_design: (work@sky130_fd_sc_hd__fah)
   |vpiFullName:work@sky130_fd_sc_hd__fah
   |vpiDefName:work@sky130_fd_sc_hd__fah
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fah.xor0_out_SUM), line:49:10, endln:49:22
     |vpiParent:
@@ -69212,6 +69618,8 @@ design: (work@sky130_fd_sc_hd__fah)
   \_design: (work@sky130_fd_sc_hd__fah)
   |vpiName:work@sky130_fd_sc_hd__fah
   |vpiDefName:work@sky130_fd_sc_hd__fah
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fah.xor0_out_SUM), line:49:10, endln:49:22
@@ -69859,6 +70267,8 @@ design: (work@sky130_fd_sc_hd__nand4bb)
   \_design: (work@sky130_fd_sc_hd__nand4bb)
   |vpiFullName:work@sky130_fd_sc_hd__nand4bb
   |vpiDefName:work@sky130_fd_sc_hd__nand4bb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand4bb.nand0_out), line:49:10, endln:49:19
     |vpiParent:
@@ -70175,6 +70585,8 @@ design: (work@sky130_fd_sc_hd__nand4bb)
   \_design: (work@sky130_fd_sc_hd__nand4bb)
   |vpiName:work@sky130_fd_sc_hd__nand4bb
   |vpiDefName:work@sky130_fd_sc_hd__nand4bb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand4bb.nand0_out), line:49:10, endln:49:19
@@ -70572,6 +70984,8 @@ design: (work@sky130_fd_sc_hd__nand2b)
   \_design: (work@sky130_fd_sc_hd__nand2b)
   |vpiFullName:work@sky130_fd_sc_hd__nand2b
   |vpiDefName:work@sky130_fd_sc_hd__nand2b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand2b.not0_out), line:45:10, endln:45:18
     |vpiParent:
@@ -70806,6 +71220,8 @@ design: (work@sky130_fd_sc_hd__nand2b)
   \_design: (work@sky130_fd_sc_hd__nand2b)
   |vpiName:work@sky130_fd_sc_hd__nand2b
   |vpiDefName:work@sky130_fd_sc_hd__nand2b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand2b.not0_out), line:45:10, endln:45:18
@@ -71097,6 +71513,8 @@ design: (work@sky130_fd_sc_hd__nor3)
   \_design: (work@sky130_fd_sc_hd__nor3)
   |vpiFullName:work@sky130_fd_sc_hd__nor3
   |vpiDefName:work@sky130_fd_sc_hd__nor3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor3.nor0_out_Y), line:49:10, endln:49:20
     |vpiParent:
@@ -71323,6 +71741,8 @@ design: (work@sky130_fd_sc_hd__nor3)
   \_design: (work@sky130_fd_sc_hd__nor3)
   |vpiName:work@sky130_fd_sc_hd__nor3
   |vpiDefName:work@sky130_fd_sc_hd__nor3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor3.nor0_out_Y), line:49:10, endln:49:20
@@ -71614,6 +72034,8 @@ design: (work@sky130_fd_sc_hd__a211o)
   \_design: (work@sky130_fd_sc_hd__a211o)
   |vpiFullName:work@sky130_fd_sc_hd__a211o
   |vpiDefName:work@sky130_fd_sc_hd__a211o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a211o.and0_out), line:51:10, endln:51:18
     |vpiParent:
@@ -71930,6 +72352,8 @@ design: (work@sky130_fd_sc_hd__a211o)
   \_design: (work@sky130_fd_sc_hd__a211o)
   |vpiName:work@sky130_fd_sc_hd__a211o
   |vpiDefName:work@sky130_fd_sc_hd__a211o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a211o.and0_out), line:51:10, endln:51:18
@@ -72403,6 +72827,8 @@ design: (work@sky130_fd_sc_hd__dlxbn)
   \_design: (work@sky130_fd_sc_hd__dlxbn)
   |vpiFullName:work@sky130_fd_sc_hd__dlxbn
   |vpiDefName:work@sky130_fd_sc_hd__dlxbn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlxbn.GATE), line:50:10, endln:50:14
     |vpiParent:
@@ -72698,6 +73124,8 @@ design: (work@sky130_fd_sc_hd__dlxbn)
   \_design: (work@sky130_fd_sc_hd__dlxbn)
   |vpiName:work@sky130_fd_sc_hd__dlxbn
   |vpiDefName:work@sky130_fd_sc_hd__dlxbn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlxbn.GATE), line:50:10, endln:50:14
@@ -73064,6 +73492,8 @@ design: (work@sky130_fd_sc_hd__maj3)
   \_design: (work@sky130_fd_sc_hd__maj3)
   |vpiFullName:work@sky130_fd_sc_hd__maj3
   |vpiDefName:work@sky130_fd_sc_hd__maj3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__maj3.or0_out), line:47:10, endln:47:17
     |vpiParent:
@@ -73465,6 +73895,8 @@ design: (work@sky130_fd_sc_hd__maj3)
   \_design: (work@sky130_fd_sc_hd__maj3)
   |vpiName:work@sky130_fd_sc_hd__maj3
   |vpiDefName:work@sky130_fd_sc_hd__maj3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__maj3.or0_out), line:47:10, endln:47:17
@@ -73943,6 +74375,8 @@ design: (work@sky130_fd_sc_hd__a21bo)
   \_design: (work@sky130_fd_sc_hd__a21bo)
   |vpiFullName:work@sky130_fd_sc_hd__a21bo
   |vpiDefName:work@sky130_fd_sc_hd__a21bo
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a21bo.nand0_out), line:50:10, endln:50:19
     |vpiParent:
@@ -74218,6 +74652,8 @@ design: (work@sky130_fd_sc_hd__a21bo)
   \_design: (work@sky130_fd_sc_hd__a21bo)
   |vpiName:work@sky130_fd_sc_hd__a21bo
   |vpiDefName:work@sky130_fd_sc_hd__a21bo
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a21bo.nand0_out), line:50:10, endln:50:19
@@ -74674,6 +75110,8 @@ design: (work@sky130_fd_sc_hd__dlrbn)
   \_design: (work@sky130_fd_sc_hd__dlrbn)
   |vpiFullName:work@sky130_fd_sc_hd__dlrbn
   |vpiDefName:work@sky130_fd_sc_hd__dlrbn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlrbn.RESET), line:53:10, endln:53:15
     |vpiParent:
@@ -75059,6 +75497,8 @@ design: (work@sky130_fd_sc_hd__dlrbn)
   \_design: (work@sky130_fd_sc_hd__dlrbn)
   |vpiName:work@sky130_fd_sc_hd__dlrbn
   |vpiDefName:work@sky130_fd_sc_hd__dlrbn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlrbn.RESET), line:53:10, endln:53:15
@@ -75607,6 +76047,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputisolatch)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputisolatch)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_inputisolatch
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputisolatch
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputisolatch.buf_Q), line:48:10, endln:48:15
     |vpiParent:
@@ -75791,6 +76233,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputisolatch)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputisolatch)
   |vpiName:work@sky130_fd_sc_hd__lpflow_inputisolatch
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputisolatch
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputisolatch.buf_Q), line:48:10, endln:48:15
@@ -76030,6 +76474,8 @@ design: (work@sky130_fd_sc_hd__o221ai)
   \_design: (work@sky130_fd_sc_hd__o221ai)
   |vpiFullName:work@sky130_fd_sc_hd__o221ai
   |vpiDefName:work@sky130_fd_sc_hd__o221ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o221ai.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -76436,6 +76882,8 @@ design: (work@sky130_fd_sc_hd__o221ai)
   \_design: (work@sky130_fd_sc_hd__o221ai)
   |vpiName:work@sky130_fd_sc_hd__o221ai
   |vpiDefName:work@sky130_fd_sc_hd__o221ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o221ai.or0_out), line:53:10, endln:53:17
@@ -76939,6 +77387,8 @@ design: (work@sky130_fd_sc_hd__o2111a)
   \_design: (work@sky130_fd_sc_hd__o2111a)
   |vpiFullName:work@sky130_fd_sc_hd__o2111a
   |vpiDefName:work@sky130_fd_sc_hd__o2111a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o2111a.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -77296,6 +77746,8 @@ design: (work@sky130_fd_sc_hd__o2111a)
   \_design: (work@sky130_fd_sc_hd__o2111a)
   |vpiName:work@sky130_fd_sc_hd__o2111a
   |vpiDefName:work@sky130_fd_sc_hd__o2111a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o2111a.or0_out), line:53:10, endln:53:17
@@ -77746,6 +78198,8 @@ design: (work@sky130_fd_sc_hd__and4b)
   \_design: (work@sky130_fd_sc_hd__and4b)
   |vpiFullName:work@sky130_fd_sc_hd__and4b
   |vpiDefName:work@sky130_fd_sc_hd__and4b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and4b.not0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -78062,6 +78516,8 @@ design: (work@sky130_fd_sc_hd__and4b)
   \_design: (work@sky130_fd_sc_hd__and4b)
   |vpiName:work@sky130_fd_sc_hd__and4b
   |vpiDefName:work@sky130_fd_sc_hd__and4b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and4b.not0_out), line:49:10, endln:49:18
@@ -78459,6 +78915,8 @@ design: (work@sky130_fd_sc_hd__and2)
   \_design: (work@sky130_fd_sc_hd__and2)
   |vpiFullName:work@sky130_fd_sc_hd__and2
   |vpiDefName:work@sky130_fd_sc_hd__and2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and2.and0_out_X), line:45:10, endln:45:20
     |vpiParent:
@@ -78644,6 +79102,8 @@ design: (work@sky130_fd_sc_hd__and2)
   \_design: (work@sky130_fd_sc_hd__and2)
   |vpiName:work@sky130_fd_sc_hd__and2
   |vpiDefName:work@sky130_fd_sc_hd__and2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and2.and0_out_X), line:45:10, endln:45:20
@@ -78882,6 +79342,8 @@ design: (work@sky130_fd_sc_hd__o21bai)
   \_design: (work@sky130_fd_sc_hd__o21bai)
   |vpiFullName:work@sky130_fd_sc_hd__o21bai
   |vpiDefName:work@sky130_fd_sc_hd__o21bai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o21bai.b), line:50:10, endln:50:11
     |vpiParent:
@@ -79206,6 +79668,8 @@ design: (work@sky130_fd_sc_hd__o21bai)
   \_design: (work@sky130_fd_sc_hd__o21bai)
   |vpiName:work@sky130_fd_sc_hd__o21bai
   |vpiDefName:work@sky130_fd_sc_hd__o21bai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o21bai.b), line:50:10, endln:50:11
@@ -79603,6 +80067,8 @@ design: (work@sky130_fd_sc_hd__fa)
   \_design: (work@sky130_fd_sc_hd__fa)
   |vpiFullName:work@sky130_fd_sc_hd__fa
   |vpiDefName:work@sky130_fd_sc_hd__fa
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fa.or0_out), line:49:10, endln:49:17
     |vpiParent:
@@ -80332,6 +80798,8 @@ design: (work@sky130_fd_sc_hd__fa)
   \_design: (work@sky130_fd_sc_hd__fa)
   |vpiName:work@sky130_fd_sc_hd__fa
   |vpiDefName:work@sky130_fd_sc_hd__fa
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__fa.or0_out), line:49:10, endln:49:17
@@ -81166,6 +81634,8 @@ design: (work@sky130_fd_sc_hd__a31oi)
   \_design: (work@sky130_fd_sc_hd__a31oi)
   |vpiFullName:work@sky130_fd_sc_hd__a31oi
   |vpiDefName:work@sky130_fd_sc_hd__a31oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a31oi.and0_out), line:51:10, endln:51:18
     |vpiParent:
@@ -81482,6 +81952,8 @@ design: (work@sky130_fd_sc_hd__a31oi)
   \_design: (work@sky130_fd_sc_hd__a31oi)
   |vpiName:work@sky130_fd_sc_hd__a31oi
   |vpiDefName:work@sky130_fd_sc_hd__a31oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a31oi.and0_out), line:51:10, endln:51:18
@@ -81879,6 +82351,8 @@ design: (work@sky130_fd_sc_hd__nor2b)
   \_design: (work@sky130_fd_sc_hd__nor2b)
   |vpiFullName:work@sky130_fd_sc_hd__nor2b
   |vpiDefName:work@sky130_fd_sc_hd__nor2b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor2b.not0_out), line:47:10, endln:47:18
     |vpiParent:
@@ -82113,6 +82587,8 @@ design: (work@sky130_fd_sc_hd__nor2b)
   \_design: (work@sky130_fd_sc_hd__nor2b)
   |vpiName:work@sky130_fd_sc_hd__nor2b
   |vpiDefName:work@sky130_fd_sc_hd__nor2b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor2b.not0_out), line:47:10, endln:47:18
@@ -82404,6 +82880,8 @@ design: (work@sky130_fd_sc_hd__ebufn)
   \_design: (work@sky130_fd_sc_hd__ebufn)
   |vpiFullName:work@sky130_fd_sc_hd__ebufn
   |vpiDefName:work@sky130_fd_sc_hd__ebufn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__ebufn.Z), line:34:5, endln:34:6
     |vpiParent:
@@ -82540,6 +83018,8 @@ design: (work@sky130_fd_sc_hd__ebufn)
   \_design: (work@sky130_fd_sc_hd__ebufn)
   |vpiName:work@sky130_fd_sc_hd__ebufn
   |vpiDefName:work@sky130_fd_sc_hd__ebufn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__ebufn.Z), line:34:5, endln:34:6
@@ -82849,6 +83329,8 @@ design: (work@sky130_fd_sc_hd__dfsbp)
   \_design: (work@sky130_fd_sc_hd__dfsbp)
   |vpiFullName:work@sky130_fd_sc_hd__dfsbp
   |vpiDefName:work@sky130_fd_sc_hd__dfsbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfsbp.buf_Q), line:52:10, endln:52:15
     |vpiParent:
@@ -83185,6 +83667,8 @@ design: (work@sky130_fd_sc_hd__dfsbp)
   \_design: (work@sky130_fd_sc_hd__dfsbp)
   |vpiName:work@sky130_fd_sc_hd__dfsbp
   |vpiDefName:work@sky130_fd_sc_hd__dfsbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfsbp.buf_Q), line:52:10, endln:52:15
@@ -83604,6 +84088,8 @@ design: (work@sky130_fd_sc_hd__a2bb2oi)
   \_design: (work@sky130_fd_sc_hd__a2bb2oi)
   |vpiFullName:work@sky130_fd_sc_hd__a2bb2oi
   |vpiDefName:work@sky130_fd_sc_hd__a2bb2oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a2bb2oi.and0_out), line:52:10, endln:52:18
     |vpiParent:
@@ -83969,6 +84455,8 @@ design: (work@sky130_fd_sc_hd__a2bb2oi)
   \_design: (work@sky130_fd_sc_hd__a2bb2oi)
   |vpiName:work@sky130_fd_sc_hd__a2bb2oi
   |vpiDefName:work@sky130_fd_sc_hd__a2bb2oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a2bb2oi.and0_out), line:52:10, endln:52:18
@@ -84543,6 +85031,8 @@ design: (work@sky130_fd_sc_hd__dfrtn)
   \_design: (work@sky130_fd_sc_hd__dfrtn)
   |vpiFullName:work@sky130_fd_sc_hd__dfrtn
   |vpiDefName:work@sky130_fd_sc_hd__dfrtn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfrtn.buf_Q), line:51:10, endln:51:15
     |vpiParent:
@@ -84866,6 +85356,8 @@ design: (work@sky130_fd_sc_hd__dfrtn)
   \_design: (work@sky130_fd_sc_hd__dfrtn)
   |vpiName:work@sky130_fd_sc_hd__dfrtn
   |vpiDefName:work@sky130_fd_sc_hd__dfrtn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfrtn.buf_Q), line:51:10, endln:51:15
@@ -85376,6 +85868,8 @@ design: (work@sky130_fd_sc_hd__dlrtp)
   \_design: (work@sky130_fd_sc_hd__dlrtp)
   |vpiFullName:work@sky130_fd_sc_hd__dlrtp
   |vpiDefName:work@sky130_fd_sc_hd__dlrtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlrtp.RESET), line:51:10, endln:51:15
     |vpiParent:
@@ -85650,6 +86144,8 @@ design: (work@sky130_fd_sc_hd__dlrtp)
   \_design: (work@sky130_fd_sc_hd__dlrtp)
   |vpiName:work@sky130_fd_sc_hd__dlrtp
   |vpiDefName:work@sky130_fd_sc_hd__dlrtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlrtp.RESET), line:51:10, endln:51:15
@@ -85995,6 +86491,8 @@ design: (work@sky130_fd_sc_hd__and4bb)
   \_design: (work@sky130_fd_sc_hd__and4bb)
   |vpiFullName:work@sky130_fd_sc_hd__and4bb
   |vpiDefName:work@sky130_fd_sc_hd__and4bb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and4bb.nor0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -86311,6 +86809,8 @@ design: (work@sky130_fd_sc_hd__and4bb)
   \_design: (work@sky130_fd_sc_hd__and4bb)
   |vpiName:work@sky130_fd_sc_hd__and4bb
   |vpiDefName:work@sky130_fd_sc_hd__and4bb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and4bb.nor0_out), line:49:10, endln:49:18
@@ -86708,6 +87208,8 @@ design: (work@sky130_fd_sc_hd__a41o)
   \_design: (work@sky130_fd_sc_hd__a41o)
   |vpiFullName:work@sky130_fd_sc_hd__a41o
   |vpiDefName:work@sky130_fd_sc_hd__a41o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a41o.and0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -87065,6 +87567,8 @@ design: (work@sky130_fd_sc_hd__a41o)
   \_design: (work@sky130_fd_sc_hd__a41o)
   |vpiName:work@sky130_fd_sc_hd__a41o
   |vpiDefName:work@sky130_fd_sc_hd__a41o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a41o.and0_out), line:53:10, endln:53:18
@@ -87515,6 +88019,8 @@ design: (work@sky130_fd_sc_hd__ha)
   \_design: (work@sky130_fd_sc_hd__ha)
   |vpiFullName:work@sky130_fd_sc_hd__ha
   |vpiDefName:work@sky130_fd_sc_hd__ha
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__ha.and0_out_COUT), line:47:10, endln:47:23
     |vpiParent:
@@ -87825,6 +88331,8 @@ design: (work@sky130_fd_sc_hd__ha)
   \_design: (work@sky130_fd_sc_hd__ha)
   |vpiName:work@sky130_fd_sc_hd__ha
   |vpiDefName:work@sky130_fd_sc_hd__ha
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__ha.and0_out_COUT), line:47:10, endln:47:23
@@ -88334,6 +88842,8 @@ design: (work@sky130_fd_sc_hd__dfbbp)
   \_design: (work@sky130_fd_sc_hd__dfbbp)
   |vpiFullName:work@sky130_fd_sc_hd__dfbbp
   |vpiDefName:work@sky130_fd_sc_hd__dfbbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfbbp.RESET), line:55:10, endln:55:15
     |vpiParent:
@@ -88760,6 +89270,8 @@ design: (work@sky130_fd_sc_hd__dfbbp)
   \_design: (work@sky130_fd_sc_hd__dfbbp)
   |vpiName:work@sky130_fd_sc_hd__dfbbp
   |vpiDefName:work@sky130_fd_sc_hd__dfbbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfbbp.RESET), line:55:10, endln:55:15
@@ -89285,6 +89797,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputiso1p)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputiso1p)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_inputiso1p
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputiso1p
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputiso1p.X), line:36:5, endln:36:6
     |vpiParent:
@@ -89421,6 +89935,8 @@ design: (work@sky130_fd_sc_hd__lpflow_inputiso1p)
   \_design: (work@sky130_fd_sc_hd__lpflow_inputiso1p)
   |vpiName:work@sky130_fd_sc_hd__lpflow_inputiso1p
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_inputiso1p
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_inputiso1p.X), line:36:5, endln:36:6
@@ -89606,6 +90122,8 @@ design: (work@sky130_fd_sc_hd__a311o)
   \_design: (work@sky130_fd_sc_hd__a311o)
   |vpiFullName:work@sky130_fd_sc_hd__a311o
   |vpiDefName:work@sky130_fd_sc_hd__a311o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a311o.and0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -89963,6 +90481,8 @@ design: (work@sky130_fd_sc_hd__a311o)
   \_design: (work@sky130_fd_sc_hd__a311o)
   |vpiName:work@sky130_fd_sc_hd__a311o
   |vpiDefName:work@sky130_fd_sc_hd__a311o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a311o.and0_out), line:53:10, endln:53:18
@@ -90489,6 +91009,8 @@ design: (work@sky130_fd_sc_hd__dlxtn)
   \_design: (work@sky130_fd_sc_hd__dlxtn)
   |vpiFullName:work@sky130_fd_sc_hd__dlxtn
   |vpiDefName:work@sky130_fd_sc_hd__dlxtn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlxtn.GATE), line:48:10, endln:48:14
     |vpiParent:
@@ -90722,6 +91244,8 @@ design: (work@sky130_fd_sc_hd__dlxtn)
   \_design: (work@sky130_fd_sc_hd__dlxtn)
   |vpiName:work@sky130_fd_sc_hd__dlxtn
   |vpiDefName:work@sky130_fd_sc_hd__dlxtn
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlxtn.GATE), line:48:10, endln:48:14
@@ -91014,6 +91538,8 @@ design: (work@sky130_fd_sc_hd__a41oi)
   \_design: (work@sky130_fd_sc_hd__a41oi)
   |vpiFullName:work@sky130_fd_sc_hd__a41oi
   |vpiDefName:work@sky130_fd_sc_hd__a41oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a41oi.and0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -91371,6 +91897,8 @@ design: (work@sky130_fd_sc_hd__a41oi)
   \_design: (work@sky130_fd_sc_hd__a41oi)
   |vpiName:work@sky130_fd_sc_hd__a41oi
   |vpiDefName:work@sky130_fd_sc_hd__a41oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a41oi.and0_out), line:53:10, endln:53:18
@@ -92039,6 +92567,8 @@ design: (work@sky130_fd_sc_hd__sdfsbp)
   \_design: (work@sky130_fd_sc_hd__sdfsbp)
   |vpiFullName:work@sky130_fd_sc_hd__sdfsbp
   |vpiDefName:work@sky130_fd_sc_hd__sdfsbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfsbp.buf_Q), line:58:10, endln:58:15
     |vpiParent:
@@ -92505,6 +93035,8 @@ design: (work@sky130_fd_sc_hd__sdfsbp)
   \_design: (work@sky130_fd_sc_hd__sdfsbp)
   |vpiName:work@sky130_fd_sc_hd__sdfsbp
   |vpiDefName:work@sky130_fd_sc_hd__sdfsbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__sdfsbp.buf_Q), line:58:10, endln:58:15
@@ -93084,6 +93616,8 @@ design: (work@sky130_fd_sc_hd__einvp)
   \_design: (work@sky130_fd_sc_hd__einvp)
   |vpiFullName:work@sky130_fd_sc_hd__einvp
   |vpiDefName:work@sky130_fd_sc_hd__einvp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__einvp.Z), line:34:5, endln:34:6
     |vpiParent:
@@ -93220,6 +93754,8 @@ design: (work@sky130_fd_sc_hd__einvp)
   \_design: (work@sky130_fd_sc_hd__einvp)
   |vpiName:work@sky130_fd_sc_hd__einvp
   |vpiDefName:work@sky130_fd_sc_hd__einvp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__einvp.Z), line:34:5, endln:34:6
@@ -93405,6 +93941,8 @@ design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell)
   \_design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell.X), line:36:5, endln:36:6
     |vpiParent:
@@ -93500,6 +94038,8 @@ design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell)
   \_design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell)
   |vpiName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell.X), line:36:5, endln:36:6
@@ -93632,6 +94172,8 @@ design: (work@sky130_fd_sc_hd__bufbuf)
   \_design: (work@sky130_fd_sc_hd__bufbuf)
   |vpiFullName:work@sky130_fd_sc_hd__bufbuf
   |vpiDefName:work@sky130_fd_sc_hd__bufbuf
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__bufbuf.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -93776,6 +94318,8 @@ design: (work@sky130_fd_sc_hd__bufbuf)
   \_design: (work@sky130_fd_sc_hd__bufbuf)
   |vpiName:work@sky130_fd_sc_hd__bufbuf
   |vpiDefName:work@sky130_fd_sc_hd__bufbuf
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__bufbuf.buf0_out_X), line:43:10, endln:43:20
@@ -93961,6 +94505,8 @@ design: (work@sky130_fd_sc_hd__xor3)
   \_design: (work@sky130_fd_sc_hd__xor3)
   |vpiFullName:work@sky130_fd_sc_hd__xor3
   |vpiDefName:work@sky130_fd_sc_hd__xor3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__xor3.xor0_out_X), line:49:10, endln:49:20
     |vpiParent:
@@ -94187,6 +94733,8 @@ design: (work@sky130_fd_sc_hd__xor3)
   \_design: (work@sky130_fd_sc_hd__xor3)
   |vpiName:work@sky130_fd_sc_hd__xor3
   |vpiDefName:work@sky130_fd_sc_hd__xor3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__xor3.xor0_out_X), line:49:10, endln:49:20
@@ -94478,6 +95026,8 @@ design: (work@sky130_fd_sc_hd__o2bb2ai)
   \_design: (work@sky130_fd_sc_hd__o2bb2ai)
   |vpiFullName:work@sky130_fd_sc_hd__o2bb2ai
   |vpiDefName:work@sky130_fd_sc_hd__o2bb2ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o2bb2ai.nand0_out), line:51:10, endln:51:19
     |vpiParent:
@@ -94843,6 +95393,8 @@ design: (work@sky130_fd_sc_hd__o2bb2ai)
   \_design: (work@sky130_fd_sc_hd__o2bb2ai)
   |vpiName:work@sky130_fd_sc_hd__o2bb2ai
   |vpiDefName:work@sky130_fd_sc_hd__o2bb2ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o2bb2ai.nand0_out), line:51:10, endln:51:19
@@ -95293,6 +95845,8 @@ design: (work@sky130_fd_sc_hd__nor2)
   \_design: (work@sky130_fd_sc_hd__nor2)
   |vpiFullName:work@sky130_fd_sc_hd__nor2
   |vpiDefName:work@sky130_fd_sc_hd__nor2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor2.nor0_out_Y), line:45:10, endln:45:20
     |vpiParent:
@@ -95478,6 +96032,8 @@ design: (work@sky130_fd_sc_hd__nor2)
   \_design: (work@sky130_fd_sc_hd__nor2)
   |vpiName:work@sky130_fd_sc_hd__nor2
   |vpiDefName:work@sky130_fd_sc_hd__nor2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor2.nor0_out_Y), line:45:10, endln:45:20
@@ -95792,6 +96348,8 @@ design: (work@sky130_fd_sc_hd__dlxbp)
   \_design: (work@sky130_fd_sc_hd__dlxbp)
   |vpiFullName:work@sky130_fd_sc_hd__dlxbp
   |vpiDefName:work@sky130_fd_sc_hd__dlxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlxbp.buf_Q), line:50:10, endln:50:15
     |vpiParent:
@@ -96038,6 +96596,8 @@ design: (work@sky130_fd_sc_hd__dlxbp)
   \_design: (work@sky130_fd_sc_hd__dlxbp)
   |vpiName:work@sky130_fd_sc_hd__dlxbp
   |vpiDefName:work@sky130_fd_sc_hd__dlxbp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlxbp.buf_Q), line:50:10, endln:50:15
@@ -96351,6 +96911,8 @@ design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap)
   \_design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap.X), line:36:5, endln:36:6
     |vpiParent:
@@ -96446,6 +97008,8 @@ design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap)
   \_design: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap)
   |vpiName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap.X), line:36:5, endln:36:6
@@ -96578,6 +97142,8 @@ design: (work@sky130_fd_sc_hd__or3b)
   \_design: (work@sky130_fd_sc_hd__or3b)
   |vpiFullName:work@sky130_fd_sc_hd__or3b
   |vpiDefName:work@sky130_fd_sc_hd__or3b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or3b.not0_out), line:47:10, endln:47:18
     |vpiParent:
@@ -96853,6 +97419,8 @@ design: (work@sky130_fd_sc_hd__or3b)
   \_design: (work@sky130_fd_sc_hd__or3b)
   |vpiName:work@sky130_fd_sc_hd__or3b
   |vpiDefName:work@sky130_fd_sc_hd__or3b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__or3b.not0_out), line:47:10, endln:47:18
@@ -97197,6 +97765,8 @@ design: (work@sky130_fd_sc_hd__xnor2)
   \_design: (work@sky130_fd_sc_hd__xnor2)
   |vpiFullName:work@sky130_fd_sc_hd__xnor2
   |vpiDefName:work@sky130_fd_sc_hd__xnor2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__xnor2.xnor0_out_Y), line:47:10, endln:47:21
     |vpiParent:
@@ -97382,6 +97952,8 @@ design: (work@sky130_fd_sc_hd__xnor2)
   \_design: (work@sky130_fd_sc_hd__xnor2)
   |vpiName:work@sky130_fd_sc_hd__xnor2
   |vpiDefName:work@sky130_fd_sc_hd__xnor2
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__xnor2.xnor0_out_Y), line:47:10, endln:47:21
@@ -97620,6 +98192,8 @@ design: (work@sky130_fd_sc_hd__o211a)
   \_design: (work@sky130_fd_sc_hd__o211a)
   |vpiFullName:work@sky130_fd_sc_hd__o211a
   |vpiDefName:work@sky130_fd_sc_hd__o211a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o211a.or0_out), line:51:10, endln:51:17
     |vpiParent:
@@ -97936,6 +98510,8 @@ design: (work@sky130_fd_sc_hd__o211a)
   \_design: (work@sky130_fd_sc_hd__o211a)
   |vpiName:work@sky130_fd_sc_hd__o211a
   |vpiDefName:work@sky130_fd_sc_hd__o211a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o211a.or0_out), line:51:10, endln:51:17
@@ -98333,6 +98909,8 @@ design: (work@sky130_fd_sc_hd__nor3b)
   \_design: (work@sky130_fd_sc_hd__nor3b)
   |vpiFullName:work@sky130_fd_sc_hd__nor3b
   |vpiDefName:work@sky130_fd_sc_hd__nor3b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor3b.nor0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -98608,6 +99186,8 @@ design: (work@sky130_fd_sc_hd__nor3b)
   \_design: (work@sky130_fd_sc_hd__nor3b)
   |vpiName:work@sky130_fd_sc_hd__nor3b
   |vpiDefName:work@sky130_fd_sc_hd__nor3b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor3b.nor0_out), line:49:10, endln:49:18
@@ -98952,6 +99532,8 @@ design: (work@sky130_fd_sc_hd__o31ai)
   \_design: (work@sky130_fd_sc_hd__o31ai)
   |vpiFullName:work@sky130_fd_sc_hd__o31ai
   |vpiDefName:work@sky130_fd_sc_hd__o31ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o31ai.or0_out), line:51:10, endln:51:17
     |vpiParent:
@@ -99268,6 +99850,8 @@ design: (work@sky130_fd_sc_hd__o31ai)
   \_design: (work@sky130_fd_sc_hd__o31ai)
   |vpiName:work@sky130_fd_sc_hd__o31ai
   |vpiDefName:work@sky130_fd_sc_hd__o31ai
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o31ai.or0_out), line:51:10, endln:51:17
@@ -99665,6 +100249,8 @@ design: (work@sky130_fd_sc_hd__dlymetal6s6s)
   \_design: (work@sky130_fd_sc_hd__dlymetal6s6s)
   |vpiFullName:work@sky130_fd_sc_hd__dlymetal6s6s
   |vpiDefName:work@sky130_fd_sc_hd__dlymetal6s6s
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlymetal6s6s.buf0_out_X), line:44:10, endln:44:20
     |vpiParent:
@@ -99809,6 +100395,8 @@ design: (work@sky130_fd_sc_hd__dlymetal6s6s)
   \_design: (work@sky130_fd_sc_hd__dlymetal6s6s)
   |vpiName:work@sky130_fd_sc_hd__dlymetal6s6s
   |vpiDefName:work@sky130_fd_sc_hd__dlymetal6s6s
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlymetal6s6s.buf0_out_X), line:44:10, endln:44:20
@@ -99994,6 +100582,8 @@ design: (work@sky130_fd_sc_hd__a311oi)
   \_design: (work@sky130_fd_sc_hd__a311oi)
   |vpiFullName:work@sky130_fd_sc_hd__a311oi
   |vpiDefName:work@sky130_fd_sc_hd__a311oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a311oi.and0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -100351,6 +100941,8 @@ design: (work@sky130_fd_sc_hd__a311oi)
   \_design: (work@sky130_fd_sc_hd__a311oi)
   |vpiName:work@sky130_fd_sc_hd__a311oi
   |vpiDefName:work@sky130_fd_sc_hd__a311oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a311oi.and0_out), line:53:10, endln:53:18
@@ -100801,6 +101393,8 @@ design: (work@sky130_fd_sc_hd__a31o)
   \_design: (work@sky130_fd_sc_hd__a31o)
   |vpiFullName:work@sky130_fd_sc_hd__a31o
   |vpiDefName:work@sky130_fd_sc_hd__a31o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a31o.and0_out), line:51:10, endln:51:18
     |vpiParent:
@@ -101117,6 +101711,8 @@ design: (work@sky130_fd_sc_hd__a31o)
   \_design: (work@sky130_fd_sc_hd__a31o)
   |vpiName:work@sky130_fd_sc_hd__a31o
   |vpiDefName:work@sky130_fd_sc_hd__a31o
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a31o.and0_out), line:51:10, endln:51:18
@@ -101514,6 +102110,8 @@ design: (work@sky130_fd_sc_hd__nand4b)
   \_design: (work@sky130_fd_sc_hd__nand4b)
   |vpiFullName:work@sky130_fd_sc_hd__nand4b
   |vpiDefName:work@sky130_fd_sc_hd__nand4b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand4b.not0_out), line:49:10, endln:49:18
     |vpiParent:
@@ -101830,6 +102428,8 @@ design: (work@sky130_fd_sc_hd__nand4b)
   \_design: (work@sky130_fd_sc_hd__nand4b)
   |vpiName:work@sky130_fd_sc_hd__nand4b
   |vpiDefName:work@sky130_fd_sc_hd__nand4b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nand4b.not0_out), line:49:10, endln:49:18
@@ -102227,6 +102827,8 @@ design: (work@sky130_fd_sc_hd__lpflow_isobufsrckapwr)
   \_design: (work@sky130_fd_sc_hd__lpflow_isobufsrckapwr)
   |vpiFullName:work@sky130_fd_sc_hd__lpflow_isobufsrckapwr
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_isobufsrckapwr
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_isobufsrckapwr.not0_out), line:48:10, endln:48:18
     |vpiParent:
@@ -102461,6 +103063,8 @@ design: (work@sky130_fd_sc_hd__lpflow_isobufsrckapwr)
   \_design: (work@sky130_fd_sc_hd__lpflow_isobufsrckapwr)
   |vpiName:work@sky130_fd_sc_hd__lpflow_isobufsrckapwr
   |vpiDefName:work@sky130_fd_sc_hd__lpflow_isobufsrckapwr
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__lpflow_isobufsrckapwr.not0_out), line:48:10, endln:48:18
@@ -102752,6 +103356,8 @@ design: (work@sky130_fd_sc_hd__a21boi)
   \_design: (work@sky130_fd_sc_hd__a21boi)
   |vpiFullName:work@sky130_fd_sc_hd__a21boi
   |vpiDefName:work@sky130_fd_sc_hd__a21boi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a21boi.b), line:50:10, endln:50:11
     |vpiParent:
@@ -103076,6 +103682,8 @@ design: (work@sky130_fd_sc_hd__a21boi)
   \_design: (work@sky130_fd_sc_hd__a21boi)
   |vpiName:work@sky130_fd_sc_hd__a21boi
   |vpiDefName:work@sky130_fd_sc_hd__a21boi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a21boi.b), line:50:10, endln:50:11
@@ -103473,6 +104081,8 @@ design: (work@sky130_fd_sc_hd__dlygate4sd1)
   \_design: (work@sky130_fd_sc_hd__dlygate4sd1)
   |vpiFullName:work@sky130_fd_sc_hd__dlygate4sd1
   |vpiDefName:work@sky130_fd_sc_hd__dlygate4sd1
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlygate4sd1.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -103617,6 +104227,8 @@ design: (work@sky130_fd_sc_hd__dlygate4sd1)
   \_design: (work@sky130_fd_sc_hd__dlygate4sd1)
   |vpiName:work@sky130_fd_sc_hd__dlygate4sd1
   |vpiDefName:work@sky130_fd_sc_hd__dlygate4sd1
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlygate4sd1.buf0_out_X), line:43:10, endln:43:20
@@ -103802,6 +104414,8 @@ design: (work@sky130_fd_sc_hd__a32oi)
   \_design: (work@sky130_fd_sc_hd__a32oi)
   |vpiFullName:work@sky130_fd_sc_hd__a32oi
   |vpiDefName:work@sky130_fd_sc_hd__a32oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a32oi.nand0_out), line:54:10, endln:54:19
     |vpiParent:
@@ -104208,6 +104822,8 @@ design: (work@sky130_fd_sc_hd__a32oi)
   \_design: (work@sky130_fd_sc_hd__a32oi)
   |vpiName:work@sky130_fd_sc_hd__a32oi
   |vpiDefName:work@sky130_fd_sc_hd__a32oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a32oi.nand0_out), line:54:10, endln:54:19
@@ -104711,6 +105327,8 @@ design: (work@sky130_fd_sc_hd__o311a)
   \_design: (work@sky130_fd_sc_hd__o311a)
   |vpiFullName:work@sky130_fd_sc_hd__o311a
   |vpiDefName:work@sky130_fd_sc_hd__o311a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o311a.or0_out), line:53:10, endln:53:17
     |vpiParent:
@@ -105068,6 +105686,8 @@ design: (work@sky130_fd_sc_hd__o311a)
   \_design: (work@sky130_fd_sc_hd__o311a)
   |vpiName:work@sky130_fd_sc_hd__o311a
   |vpiDefName:work@sky130_fd_sc_hd__o311a
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__o311a.or0_out), line:53:10, endln:53:17
@@ -105518,6 +106138,8 @@ design: (work@sky130_fd_sc_hd__and2b)
   \_design: (work@sky130_fd_sc_hd__and2b)
   |vpiFullName:work@sky130_fd_sc_hd__and2b
   |vpiDefName:work@sky130_fd_sc_hd__and2b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and2b.not0_out), line:45:10, endln:45:18
     |vpiParent:
@@ -105752,6 +106374,8 @@ design: (work@sky130_fd_sc_hd__and2b)
   \_design: (work@sky130_fd_sc_hd__and2b)
   |vpiName:work@sky130_fd_sc_hd__and2b
   |vpiDefName:work@sky130_fd_sc_hd__and2b
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__and2b.not0_out), line:45:10, endln:45:18
@@ -106043,6 +106667,8 @@ design: (work@sky130_fd_sc_hd__a221oi)
   \_design: (work@sky130_fd_sc_hd__a221oi)
   |vpiFullName:work@sky130_fd_sc_hd__a221oi
   |vpiDefName:work@sky130_fd_sc_hd__a221oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a221oi.and0_out), line:53:10, endln:53:18
     |vpiParent:
@@ -106449,6 +107075,8 @@ design: (work@sky130_fd_sc_hd__a221oi)
   \_design: (work@sky130_fd_sc_hd__a221oi)
   |vpiName:work@sky130_fd_sc_hd__a221oi
   |vpiDefName:work@sky130_fd_sc_hd__a221oi
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__a221oi.and0_out), line:53:10, endln:53:18
@@ -107028,6 +107656,8 @@ design: (work@sky130_fd_sc_hd__dlxtp)
   \_design: (work@sky130_fd_sc_hd__dlxtp)
   |vpiFullName:work@sky130_fd_sc_hd__dlxtp
   |vpiDefName:work@sky130_fd_sc_hd__dlxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlxtp.buf_Q), line:48:10, endln:48:15
     |vpiParent:
@@ -107212,6 +107842,8 @@ design: (work@sky130_fd_sc_hd__dlxtp)
   \_design: (work@sky130_fd_sc_hd__dlxtp)
   |vpiName:work@sky130_fd_sc_hd__dlxtp
   |vpiDefName:work@sky130_fd_sc_hd__dlxtp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlxtp.buf_Q), line:48:10, endln:48:15
@@ -107575,6 +108207,8 @@ design: (work@sky130_fd_sc_hd__dfstp)
   \_design: (work@sky130_fd_sc_hd__dfstp)
   |vpiFullName:work@sky130_fd_sc_hd__dfstp
   |vpiDefName:work@sky130_fd_sc_hd__dfstp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfstp.buf_Q), line:50:10, endln:50:15
     |vpiParent:
@@ -107849,6 +108483,8 @@ design: (work@sky130_fd_sc_hd__dfstp)
   \_design: (work@sky130_fd_sc_hd__dfstp)
   |vpiName:work@sky130_fd_sc_hd__dfstp
   |vpiDefName:work@sky130_fd_sc_hd__dfstp
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dfstp.buf_Q), line:50:10, endln:50:15
@@ -108194,6 +108830,8 @@ design: (work@sky130_fd_sc_hd__conb)
   \_design: (work@sky130_fd_sc_hd__conb)
   |vpiFullName:work@sky130_fd_sc_hd__conb
   |vpiDefName:work@sky130_fd_sc_hd__conb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__conb.HI), line:34:5, endln:34:7
     |vpiParent:
@@ -108296,6 +108934,8 @@ design: (work@sky130_fd_sc_hd__conb)
   \_design: (work@sky130_fd_sc_hd__conb)
   |vpiName:work@sky130_fd_sc_hd__conb
   |vpiDefName:work@sky130_fd_sc_hd__conb
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__conb.HI), line:34:5, endln:34:7
@@ -108435,6 +109075,8 @@ design: (work@sky130_fd_sc_hd__nor4)
   \_design: (work@sky130_fd_sc_hd__nor4)
   |vpiFullName:work@sky130_fd_sc_hd__nor4
   |vpiDefName:work@sky130_fd_sc_hd__nor4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor4.nor0_out_Y), line:51:10, endln:51:20
     |vpiParent:
@@ -108702,6 +109344,8 @@ design: (work@sky130_fd_sc_hd__nor4)
   \_design: (work@sky130_fd_sc_hd__nor4)
   |vpiName:work@sky130_fd_sc_hd__nor4
   |vpiDefName:work@sky130_fd_sc_hd__nor4
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__nor4.nor0_out_Y), line:51:10, endln:51:20
@@ -109046,6 +109690,8 @@ design: (work@sky130_fd_sc_hd__dlygate4sd3)
   \_design: (work@sky130_fd_sc_hd__dlygate4sd3)
   |vpiFullName:work@sky130_fd_sc_hd__dlygate4sd3
   |vpiDefName:work@sky130_fd_sc_hd__dlygate4sd3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlygate4sd3.buf0_out_X), line:43:10, endln:43:20
     |vpiParent:
@@ -109190,6 +109836,8 @@ design: (work@sky130_fd_sc_hd__dlygate4sd3)
   \_design: (work@sky130_fd_sc_hd__dlygate4sd3)
   |vpiName:work@sky130_fd_sc_hd__dlygate4sd3
   |vpiDefName:work@sky130_fd_sc_hd__dlygate4sd3
+  |vpiTimePrecision:-12
+  |vpiTimeUnit:-9
   |vpiTop:1
   |vpiNet:
   \_logic_net: (work@sky130_fd_sc_hd__dlygate4sd3.buf0_out_X), line:43:10, endln:43:20

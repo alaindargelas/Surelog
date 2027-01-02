@@ -60,6 +60,7 @@
 #include "Surelog/Design/Netlist.h"
 #include "Surelog/Design/Parameter.h"
 #include "Surelog/Design/Signal.h"
+#include "Surelog/Design/TimeInfo.h"
 #include "Surelog/Design/ValuedComponentI.h"
 #include "Surelog/DesignCompile/CompileDesign.h"
 #include "Surelog/DesignCompile/CompileHelper.h"
@@ -1249,6 +1250,46 @@ void reInstanceTypespec(Serializer& serializer, any* root, package* p) {
 }
 
 static NodeId netDeclAssignExpr(const FileContent* fC, const Signal* sig);
+
+// The time unit and precision of a module, as VPI gives them (IEEE
+// 1800-2023 38.3.1: the exponent of ten of the time in seconds, 1 ns is -9);
+// none when it declares neither.
+static void setTimeInfo(const DesignComponent* mod, module_inst* m) {
+  const DesignElement* elem = mod ? mod->getDesignElement() : nullptr;
+  if (elem == nullptr || elem->m_timeInfo.m_type == TimeInfo::Type::None)
+    return;
+  auto exponent = [](TimeInfo::Unit u, double value) {
+    int32_t e = 0;
+    switch (u) {
+      case TimeInfo::Unit::Second:
+        e = 0;
+        break;
+      case TimeInfo::Unit::Millisecond:
+        e = -3;
+        break;
+      case TimeInfo::Unit::Microsecond:
+        e = -6;
+        break;
+      case TimeInfo::Unit::Nanosecond:
+        e = -9;
+        break;
+      case TimeInfo::Unit::Picosecond:
+        e = -12;
+        break;
+      case TimeInfo::Unit::Femtosecond:
+        e = -15;
+        break;
+    }
+    if (value >= 100)
+      e += 2;
+    else if (value >= 10)
+      e += 1;
+    return e;
+  };
+  const TimeInfo& ti = elem->m_timeInfo;
+  m->VpiTimeUnit(exponent(ti.m_timeUnit, ti.m_timeUnitValue));
+  m->VpiTimePrecision(exponent(ti.m_timePrecision, ti.m_timePrecisionValue));
+}
 
 void UhdmWriter::writePackage(Package* pack, package* p, Serializer& s,
                               bool elaborated) {
@@ -4937,6 +4978,7 @@ void UhdmWriter::writeInstance(ModuleDefinition* mod, ModuleInstance* instance,
         sm->VpiName(child->getInstanceName());
         sm->VpiDefName(child->getModuleName());
         sm->VpiFullName(child->getFullPathName());
+        setTimeInfo(mm, sm);
         const FileContent* defFile = mm->getFileContents()[0];
         sm->VpiDefFile(fileSystem->toPath(defFile->getFileId()));
         sm->VpiDefLineNo(defFile->Line(mm->getNodeIds()[0]));
@@ -5852,6 +5894,7 @@ vpiHandle UhdmWriter::write(PathId uhdmFileId) {
         std::string_view modName = mod->getName();
         moduleMap.emplace(modName, m);
         m->VpiDefName(modName);
+        setTimeInfo(mod, m);
         if (modName.find("::") == std::string_view::npos) {
           m->VpiParent(d);
         } else {
@@ -5943,6 +5986,7 @@ vpiHandle UhdmWriter::write(PathId uhdmFileId) {
       m->VpiTop(true);
       module_inst* def = (module_inst*)itr->second;
       m->VpiDefName(def->VpiDefName());
+      setTimeInfo(mod, m);
       m->VpiName(def->VpiDefName());  // Top's instance name is module name
       m->VpiFullName(
           def->VpiDefName());  // Top's full instance name is module name
