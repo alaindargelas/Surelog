@@ -3733,10 +3733,19 @@ void UhdmWriter::lateBinding(Serializer& s, DesignComponent* mod, scope* m) {
     // is not bound yet (still a reference): the elaborator binds it later,
     // so the name is neither undefined nor an implicit net.
     bool foreachLoopVar = false;
+    // A parameter of the module hides the `$unit` one of its name: the
+    // module's is bound below (bindDefinitionParameters).
+    bool ownParam = false;
+    if (m && m->Param_assigns())
+      for (const param_assign* pa : *m->Param_assigns())
+        if (pa->Lhs() && pa->Lhs()->VpiName() == name) ownParam = true;
+    if (m && m->Parameters())
+      for (const any* p : *m->Parameters())
+        if (p->VpiName() == name) ownParam = true;
     while (parent) {
       if (parent->UhdmType() == uhdmdesign) {
         design* d = (design*)parent;
-        if (auto params = d->Parameters()) {
+        if (auto params = d->Parameters(); params && !ownParam) {
           for (auto decl : *params) {
             if (decl->VpiName() == name) {
               ref->Actual_group(decl);

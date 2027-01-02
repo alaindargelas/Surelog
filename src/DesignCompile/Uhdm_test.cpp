@@ -274,6 +274,41 @@ endmodule
                        "u1: A=3 T=type", "u2: A=4 T=type B=5", "u3: A=6",
                        "u4: L=7", "u5: B=8", "u6:"));
 }
+// In a definition, a module's reference to its parameter is bound to it,
+// not to the `$unit` parameter of its name, which it hides (IEEE 1800-2023
+// 23.9); a name the module does not declare is the `$unit` one (#5073).
+TEST(Uhdm, UnitParameterHiddenByModuleParameter) {
+  ElaboratorHarness eharness;
+  Design* design;
+  FileContent* fC;
+  CompileDesign* compileDesign;
+  std::tie(design, fC, compileDesign) = eharness.elaborate(R"(
+parameter P = 3;
+parameter Q = 5;
+module u #(parameter P = 1) (output logic [7:0] pv, output logic [7:0] qv);
+  assign pv = P;
+  assign qv = Q;
+endmodule
+)");
+  Compiler* compiler = compileDesign->getCompiler();
+  UHDM::design* udesign = UhdmDesignFromVpiHandle(compiler->getUhdmDesign());
+  ASSERT_NE(udesign->AllModules(), nullptr);
+  std::map<std::string, const UHDM::any*> scopeOf;
+  for (const UHDM::module_inst* m : *udesign->AllModules()) {
+    if (m->VpiDefName() != "UnitTest@u") continue;
+    ASSERT_NE(m->Cont_assigns(), nullptr);
+    for (const UHDM::cont_assign* ca : *m->Cont_assigns()) {
+      const UHDM::ref_obj* r = any_cast<const UHDM::ref_obj*>(ca->Rhs());
+      ASSERT_NE(r, nullptr);
+      ASSERT_NE(r->Actual_group(), nullptr) << r->VpiName();
+      scopeOf[std::string(r->VpiName())] = r->Actual_group()->VpiParent();
+      if (r->VpiName() == "P") EXPECT_EQ(r->Actual_group()->VpiParent(), m);
+    }
+  }
+  ASSERT_EQ(scopeOf.size(), 2);
+  ASSERT_NE(scopeOf["Q"], nullptr);
+  EXPECT_EQ(scopeOf["Q"]->UhdmType(), UHDM::uhdmdesign);
+}
 // An instance in a generate block (if, else, for, case, a block of no
 // condition) holds its positional overrides by name too.
 TEST(Uhdm, DefinitionParameterOverridesInGenerate) {
